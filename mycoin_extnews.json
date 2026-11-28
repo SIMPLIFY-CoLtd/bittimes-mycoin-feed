@@ -1,26 +1,35 @@
 {
-  "generated_at": "2026-11-28T17:27:43+00:00",
+  "generated_at": "2026-11-28T23:32:06+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
-    "BTC": [],
+    "BTC": [
+      {
+        "source": "CoinDesk",
+        "title_ja": "ラトビア中央銀行、国家ビットコイン準備やトークン化債券構想の検討を見送り",
+        "title_en": "Latvia's central bank cools talk of national bitcoin reserve, 2027 tokenized bonds",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEdRbmNKVkU0Mm1WQTR5SEVYaDBfTUR1NDJVd0Vha25tQ1JNY3RyWXlJYnN4M1NsMFhLelliTG9zQURfNmxtejV0b21Dd2d6X09naE4yUk13Q2VVTzdIUTFBOGVXTzF4dUZzVUs0QUtTZkxfMHlsVDl0M3RZYTRxTjJTTGJLX3B2U1cyMzducWVWSHRNc3VPTGt3UjZRYmpjV0hGNTRCNHhaeDVDMHdrbHh4azlzS05MLUxxWHBIQ3prV2JtV18xN0xMbDhMeWM3cUxBZEJR?oc=5",
+        "published": "Sat, 28 Nov 2026 19:06:11 GMT",
+        "category": "規制"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "ラトビア中央銀行、国家ビットコイン準備や2027年トークン化債券の話題を冷やす",
+        "title_en": "ラトビア中央銀行、国家ビットコイン準備や2027年トークン化債券の話題を冷やす",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQT2NjVThfNGUzWFNfXzZXd0F3TTgyQUQxU2pTWnNWZS13LTV4UlY1cUJ1S0h2UmdpeEhsbDNTb2Rka0pHVnhKcHhSdDNUNjFZWXdOcWpnWXl6YjZUOXgxZDRBa2JkN1pxWFgyQkZXSW80Yk9mMEhIYXkyOEI3Qnk4NHM1V3puWkxBZC1JX1VSMW9BNmJZX05oUmtvblE5NmlFOTJ0bUJVOFJWY1dGZXhfM0NfNEFhWUN2TjNZWGlWa1hRdERkdHA1VVNZVy1GcnpWWDVDSlNwN3JYUQ?oc=5",
+        "published": "Sat, 28 Nov 2026 19:06:11 GMT",
+        "category": "規制"
+      }
+    ],
     "ETH": [],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "XRP Ledgerレンディングがバリデーター投票に勝利―XRP保有者の収益機会は",
+        "title_ja": "XRPレジャー融資、バリデーター投票に合格：XRP保有者の利益見通し",
         "title_en": "XRP Ledger Lending Has Won Its Validator Vote: What Could XRP Holders Earn?",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObTY0NnBpS0N1QkxpeGw4NVA5V3g1R2h1STdPLThyT2oyS0xLRS1lS3ZHVldHd1hXeVU5dnY5OU9oSlJyNkZTeWV2V2NNWWVKUXlyVWJ1QkM3OGdzY21QaktUUWRwSXhlRW5RS0tzNFFYb3ZjUGZGVXJVeGhtLVNRUnlLcWtEWUdqeHBRM2pPeVotbG5xRnhBQjdLU1hwUQ?oc=5",
         "published": "Sat, 28 Nov 2026 13:15:34 GMT",
         "category": "採用"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "リップルのステーブルコイン人気が急上昇。なぜXRP価格は1ドル以下に下落したのか",
-        "title_en": "Ripple's Stablecoin Is Surging in Popularity. So Why Has the Price of XRP Dipped Below $1?",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNeUZRQWUxVVZaZkg4U0VhTHNBbHptV2NVSzYyT3hEUWVGRTJwVGVzMFJOSWRoRUhDNWFtSjRrTTJaaDU3MGZOUWJjTmVicUJOcEN2anFOLVNqS0NYSnpQc3cycEJXZFRSbEt0NnZUZnNhLWVIUFRGWXRtdzB6Mnc1QTVqWW9teFFtaTNHblkzTnRyV3dueHFjeGZoSktxRksteFVNQk14N3V1Zw?oc=5",
-        "published": "Sat, 28 Nov 2026 11:20:02 GMT",
-        "category": "その他"
       }
     ],
     "SOL": [],
