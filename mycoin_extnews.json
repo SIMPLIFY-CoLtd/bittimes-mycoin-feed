@@ -1,24 +1,16 @@
 {
-  "generated_at": "2026-11-29T17:36:44+00:00",
+  "generated_at": "2026-11-29T23:55:08+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
         "source": "Decrypt",
-        "title_ja": "ビットコインETFが11月に55億ドルの流出で月間最大規模の資金流出を記録",
+        "title_ja": "ビットコインETF、11月の月間流出額が55億ドルの記録を達成",
         "title_en": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
         "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajNmVElVS2VZSFF2R3RDeE9wTmJJSWc3UzEtV2gycFVIeU1aNE5YdFZXdmFSYzF6RU84ZHBzdEZMUnU4SG9yVF83TWdtRUE1ZXpSM3hCb3Q2RG9JYW5pVW9FZFpzOFRhS3BYUF8tUEZyMUREWVcxV3htb3JMNGZfM0tQdUU?oc=5",
         "published": "Sun, 29 Nov 2026 17:01:02 GMT",
-        "category": "その他"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "Coinbase、AIが最新暗号化技術を破ったという「噂」の中でクライアント資産は安全と声明",
-        "title_en": "Coinbase Says Client Assets Are Safe Amid 'Rumors' That AI Cracked Modern Encryption",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmgxOC1xX3hWR1pfeDFVYVZqeV9OajREb0VSQzREUVRqM21HNFgzS2pfTWxYNTVFOGliMmRsR0VvWUJfY3E4OGk5MVJiQXRQS1BDNktRd2twcGZvdnpnc2xYMnlhNno3RDBMTGppTjdEemhXRnA5TzBXcWVMMi1GaUdhQkdobzExRnlBTUVIVmhtVGRLLXgyMVFIN252UQ?oc=5",
-        "published": "Sun, 29 Nov 2026 10:23:46 GMT",
-        "category": "その他"
+        "category": "大口"
       }
     ],
     "ETH": [],
@@ -27,16 +19,7 @@
     "ADA": [],
     "DOGE": [],
     "SUI": [],
-    "LINK": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "Chainlinkがトークン化資産向け24/7価格フィードをローンチ",
-        "title_en": "Chainlink launches 24/7 pricing feeds for tokenized assets",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaS1GclVQSHFTdVdkclB1blgzbHlNcEdFOEl1R2lFbmo1R1RMcVFTb0lReFJwQzRxSUg4RW5mU2dkdmw2VWhJQkJTa2lsWUVuQ29QeVlnOTBVeHJCck5YRTBpNmRHZDJjMVdZQjJlVTlSRVJnTEhHUXBMMUpad0RNYXNDM0xfMllwTjlsbXNQSEoxSVhhVXVMWXZ3aWU?oc=5",
-        "published": "Sat, 28 Nov 2026 23:21:14 GMT",
-        "category": "その他"
-      }
-    ],
+    "LINK": [],
     "SHIB": [],
     "AVAX": []
   }
