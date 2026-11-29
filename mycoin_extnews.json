@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-28T23:32:06+00:00",
+  "generated_at": "2026-11-29T06:57:36+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
         "source": "CoinDesk",
-        "title_ja": "ラトビア中央銀行、国家ビットコイン準備やトークン化債券構想の検討を見送り",
+        "title_ja": "ラトビア中央銀行、国家ビットコイン準備の構想を縮小",
         "title_en": "Latvia's central bank cools talk of national bitcoin reserve, 2027 tokenized bonds",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPOEdRbmNKVkU0Mm1WQTR5SEVYaDBfTUR1NDJVd0Vha25tQ1JNY3RyWXlJYnN4M1NsMFhLelliTG9zQURfNmxtejV0b21Dd2d6X09naE4yUk13Q2VVTzdIUTFBOGVXTzF4dUZzVUs0QUtTZkxfMHlsVDl0M3RZYTRxTjJTTGJLX3B2U1cyMzducWVWSHRNc3VPTGt3UjZRYmpjV0hGNTRCNHhaeDVDMHdrbHh4azlzS05MLUxxWHBIQ3prV2JtV18xN0xMbDhMeWM3cUxBZEJR?oc=5",
         "published": "Sat, 28 Nov 2026 19:06:11 GMT",
@@ -25,7 +25,7 @@
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "XRPレジャー融資、バリデーター投票に合格：XRP保有者の利益見通し",
+        "title_ja": "XRPレジャー融資がバリデータ投票に勝利、XRP保有者の収益可能性は",
         "title_en": "XRP Ledger Lending Has Won Its Validator Vote: What Could XRP Holders Earn?",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxObTY0NnBpS0N1QkxpeGw4NVA5V3g1R2h1STdPLThyT2oyS0xLRS1lS3ZHVldHd1hXeVU5dnY5OU9oSlJyNkZTeWV2V2NNWWVKUXlyVWJ1QkM3OGdzY21QaktUUWRwSXhlRW5RS0tzNFFYb3ZjUGZGVXJVeGhtLVNRUnlLcWtEWUdqeHBRM2pPeVotbG5xRnhBQjdLU1hwUQ?oc=5",
         "published": "Sat, 28 Nov 2026 13:15:34 GMT",
@@ -36,7 +36,16 @@
     "ADA": [],
     "DOGE": [],
     "SUI": [],
-    "LINK": [],
+    "LINK": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "チェーンリンク、トークン化資産向け24時間対応プライシングフィードをローンチ",
+        "title_en": "Chainlink launches 24/7 pricing feeds for tokenized assets",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaS1GclVQSHFTdVdkclB1blgzbHlNcEdFOEl1R2lFbmo1R1RMcVFTb0lReFJwQzRxSUg4RW5mU2dkdmw2VWhJQkJTa2lsWUVuQ29QeVlnOTBVeHJCck5YRTBpNmRHZDJjMVdZQjJlVTlSRVJnTEhHUXBMMUpad0RNYXNDM0xfMllwTjlsbXNQSEoxSVhhVXVMWXZ3aWU?oc=5",
+        "published": "Sat, 28 Nov 2026 23:21:14 GMT",
+        "category": "採用"
+      }
+    ],
     "SHIB": [],
     "AVAX": []
   }
