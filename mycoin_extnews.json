@@ -1,46 +1,72 @@
 {
-  "generated_at": "2026-11-30T07:44:28+00:00",
+  "generated_at": "2026-11-30T22:17:38+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "BTC、ETH、SOL価格ニュース：ビットコインが再び60,000ドル超えに回復",
-        "title_en": "BTC, ETH, SOL price news: Bitcoin climbs back above $60,000",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5",
-        "published": "Mon, 30 Nov 2026 04:15:00 GMT",
-        "category": "その他"
+        "source": "Decrypt",
+        "title_ja": "ビットコイン、11月は2022年6月以来の最大下げ月へ－25%暴落",
+        "title_en": "Bitcoin Heads for Worst Month Since June 2022 as Price Crashes 25% in November",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUTBfWFZWblUyZTFNUC03dk5ydHIzZ2ZKYVUxMG5BWXBZMTJXTl9CSl9SNi1qMnBkNk5TN1poN1BVWG5qeUlINkozVUxQNXNYeUY4TVljY0U1eFlya3JqS0hzTndWQm9jU0ZLWWdEUzlzV2MwQ0xXSkpTV0MxSk5Odg?oc=5",
+        "published": "Mon, 30 Nov 2026 20:26:02 GMT",
+        "category": "マクロ"
+      },
+      {
+        "source": "Bloomberg.com",
+        "title_ja": "ビットコイン、11月は2022年以来の大幅下落へ－時価総額56兆円消失",
+        "title_en": "ビットコイン、11月は2022年以来の大幅下落へ－時価総額56兆円消失",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMmFnV0xNYzhoYmRRc1V2bVZwRk9vaHRHUHg4cUdzZ0NEbUtia21feUJwY2pFRTVSWUNZWjlpbTB1NkpVaFYtRW83YnRJTlU5a1FXME1zMElZYUloZGdPc3UzSW1PNlFraEFtYmdJYWJBUWdyZWtaTlBCTjA1N0RCN1hOakVWT0M2NmhSWVNB?oc=5",
+        "published": "Mon, 30 Nov 2026 19:34:11 GMT",
+        "category": "マクロ"
+      }
+    ],
+    "ETH": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "トム・リーのBitmine、暗号化脅威の懸念からイーサリアムに1250万ドル追加投資",
+        "title_en": "Tom Lee’s Bitmine Adds $12.5M in Ethereum, Citing Fears Encryption May Be Cracked",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWERNX0I4UV8wUm1IUTM5VnpNSkI1VVYwd2xlSldtdkcwa2JaOGl6U1lVNGJJdjhNYnozcEpoRXYtQTFDYlFJWktqLThUM25DU1pMa2c4dExic0M2enZZTzZUaUtxbmdRVk1lcmxiX0VCcjJFckRVemxxbXZsbGZRa3lqTTB5NnROVkM4N0UwSWhEZw?oc=5",
+        "published": "Mon, 30 Nov 2026 17:46:02 GMT",
+        "category": "大口"
+      },
+      {
+        "source": "The Block",
+        "title_ja": "Bitmineが7,640ETHを追加、トム・リーがAI脅威がブロックチェーン移行を加速させる可能性を警告",
+        "title_en": "Bitmine adds 7,640 ETH as Tom Lee warns AI threats could speed blockchain shift",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdElXcXNfQWZiNDhEWmhKazJ4N09mb0s4VFdMUjdSaGtNYklVNWd2by1kczhCSG1aLVc0VmRsS0E3MU5fMklfWWxtRXhFSzg4WGVsQTRFZy1vZlhqMFlMWG54UE5ZY1dhQ3NKWnE2cTAxZWpEZjh4UHVhcEVZeDVIazRXekRSZEIxa3dZY083X0RyUW9iZE43RERBdnliTlpjSXluLVJHUkZQU2R3RzF4OVpRM0N2ZHFJY0w3WURLd2FHbkE?oc=5",
+        "published": "Mon, 30 Nov 2026 14:47:00 GMT",
+        "category": "大口"
+      }
+    ],
+    "XRP": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "XRP追従は『イライラさせられる』とリップル弁護士ジョン・ディートン、Ledgerが貸付ローンチ間近",
+        "title_en": "XRP Following Bitcoin Is ‘Frustrating,' Says Ripple Lawyer John Deaton as Ledger Nears Lending Launch",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQalM4VVVrUDh5UFFqTzNWRURudUFKcl9xdXZxd2VqaWF1ZWxORlQ2a3djYjByamNKU0hjTnpLNUMzeWt0ei1CUlI5N3VCZGN0YkZ3dmJvdGx5alUxdV9GRHp0ZHd3N1FmUFMwQnM0RnFhMFlkaEtFTVpMV2RsQWtwd3JvSjJDckZGakFGZzZNbVdyZXZuRTFMaWhCOHhPbXNXMkk3THlB?oc=5",
+        "published": "Mon, 30 Nov 2026 09:02:15 GMT",
+        "category": "採用"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "BTC、ETH、SOL価格ニュース：ビットコインが再び60,000ドル超えに回復",
-        "title_en": "BTC、ETH、SOL価格ニュース：ビットコインが再び60,000ドル超えに回復",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlRTVmw4Wkk1Nk1nR2h3Ym5uVTFiUmI4Q2ZvOGtrMnZSck8zZjJVaGY1bkktczZmWkNsU200YmN4Z2hqQ3NPaENLNGllTGx6UUltLTdwV2pXdWRJLWg3cXdNdTBWOTVXOGF0ckYtVTNxbGVvV0t4QzJIM1BxcGFSWlRSd1Y4UnExb1djMzR1RGtHc3BwMTVOMDVxYnNlMGo4N19IeFoyVGpNRkJVVXlOVVYzc0d3dw?oc=5",
-        "published": "Mon, 30 Nov 2026 04:15:00 GMT",
-        "category": "その他"
-      }
-    ],
-    "ETH": [],
-    "XRP": [
-      {
-        "source": "CoinDesk",
-        "title_ja": "リップルニュース：XRP Ledger上での直接利息獲得機能が間もなく実現へ",
+        "title_ja": "リップルニュース：まもなくXRP Ledger上で直接利息を獲得できる可能性",
         "title_en": "Ripple news: You could soon earn interest directly on XRP Ledger",
         "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1pPSG9NRjJMcS1wTkVxQXhNMWtScmNmMTNKWVJDNXBNTm1IREkzWkRERUJMTmpDajJfblJ4bUtNQlBxMjlXQVRJS1huN01KRGY3dVhXRzBJek5hYU5VcFdfMjVIOEN5R09nMVFnbnRGT3pOSXFqSXMza2ptR3NFNkM2ZWRpMmJZN2dIWDVRdm1ETXNQeEp3S1hBNERaR0pRSlFjdVhRbHRXNGlFaGNXNm1ERWcxQ1NzanZPVDljMU4?oc=5",
         "published": "Mon, 30 Nov 2026 05:13:26 GMT",
         "category": "採用"
-      },
-      {
-        "source": "CoinDesk",
-        "title_ja": "リップルニュース：XRP Ledger上での直接利息獲得機能が間もなく実現へ",
-        "title_en": "リップルニュース：まもなくXRP Ledger上で直接利息を獲得できる可能性",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc0RVbXlScUc2UzRrckNWM3VEczNiNkpZNDJTSnd5amZXZGwtaFlUVS1DVms1dXlPVTBNZTFKenk3WnFoUUs4OXRVQjRxOXBVMVZVdTM3MFJzWkxhVXJXRFFIUTgwRTJ6SERmMkdzSENmWW12aEVnTGV1dHBYQmdNVG4yRHpmZnZiQUk2Z05vbDdBQnVlSTN1cFhSUkh6VkhHZnFleTBoS08wcURFQjA2b0pWbGR2NHNWTVdWbnA4eFRhWEl0?oc=5",
-        "published": "Mon, 30 Nov 2026 05:13:26 GMT",
-        "category": "採用"
       }
     ],
-    "SOL": [],
+    "SOL": [
+      {
+        "source": "The Block",
+        "title_ja": "DeFi Development、4,308SOLを追加、ソラナ財務買い入れ連続12週間を継続",
+        "title_en": "DeFi Development adds 4,308 SOL, extends Solana treasury buying streak to 12 weeks",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTG5xcDBhVkxmUmQyUVhVQVRyeEtPVXJvUlFHY3laeHlmS0xQMjRoZTVMaHJpU0ZDZkxCRkFXd25fZS1sYXRWNEpMeEhWekdHWGNHS3B3MktSblNkTzd6b3JSUk0ycldfeThfdlBuaE05c0VQQVl1QXhYOTliVUVwZ19UU2lSSzExRDZSSUNrZXIwdkRESkFIc0ZaOFRTTUk?oc=5",
+        "published": "Mon, 30 Nov 2026 15:50:00 GMT",
+        "category": "大口"
+      }
+    ],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
