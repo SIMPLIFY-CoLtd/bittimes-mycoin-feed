@@ -1,20 +1,45 @@
 {
-  "generated_at": "2026-11-29T23:55:08+00:00",
+  "generated_at": "2026-11-30T07:44:28+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Decrypt",
-        "title_ja": "ビットコインETF、11月の月間流出額が55億ドルの記録を達成",
-        "title_en": "Bitcoin ETFs Shatter Monthly Outflow Record With $5.5 Billion Exit in November",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajNmVElVS2VZSFF2R3RDeE9wTmJJSWc3UzEtV2gycFVIeU1aNE5YdFZXdmFSYzF6RU84ZHBzdEZMUnU4SG9yVF83TWdtRUE1ZXpSM3hCb3Q2RG9JYW5pVW9FZFpzOFRhS3BYUF8tUEZyMUREWVcxV3htb3JMNGZfM0tQdUU?oc=5",
-        "published": "Sun, 29 Nov 2026 17:01:02 GMT",
-        "category": "大口"
+        "source": "CoinDesk",
+        "title_ja": "BTC、ETH、SOL価格ニュース：ビットコインが再び60,000ドル超えに回復",
+        "title_en": "BTC, ETH, SOL price news: Bitcoin climbs back above $60,000",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOZmFPUmtwYVVxQUMwTDdEN2JDYXpGR0d6cjljeEkyZ3BRaEV6Ym1BN2Q4QmFZc19SbXNkR1ZmM2N6bUNEV0FKLWpYQmVmejlqdEhncGw5ZENJeVVob1NENDZPYVhRWFo2eHFCemsxNldyMlZTd21ROVN0SGZSUVhTNzNCYURDbkFHbWI3aG5ydWlEOEhObENLcncyVVN4WHM3VGVrQmE5a2NCZXR1OElCQzJB?oc=5",
+        "published": "Mon, 30 Nov 2026 04:15:00 GMT",
+        "category": "その他"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "BTC、ETH、SOL価格ニュース：ビットコインが再び60,000ドル超えに回復",
+        "title_en": "BTC、ETH、SOL価格ニュース：ビットコインが再び60,000ドル超えに回復",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRlRTVmw4Wkk1Nk1nR2h3Ym5uVTFiUmI4Q2ZvOGtrMnZSck8zZjJVaGY1bkktczZmWkNsU200YmN4Z2hqQ3NPaENLNGllTGx6UUltLTdwV2pXdWRJLWg3cXdNdTBWOTVXOGF0ckYtVTNxbGVvV0t4QzJIM1BxcGFSWlRSd1Y4UnExb1djMzR1RGtHc3BwMTVOMDVxYnNlMGo4N19IeFoyVGpNRkJVVXlOVVYzc0d3dw?oc=5",
+        "published": "Mon, 30 Nov 2026 04:15:00 GMT",
+        "category": "その他"
       }
     ],
     "ETH": [],
-    "XRP": [],
+    "XRP": [
+      {
+        "source": "CoinDesk",
+        "title_ja": "リップルニュース：XRP Ledger上での直接利息獲得機能が間もなく実現へ",
+        "title_en": "Ripple news: You could soon earn interest directly on XRP Ledger",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1pPSG9NRjJMcS1wTkVxQXhNMWtScmNmMTNKWVJDNXBNTm1IREkzWkRERUJMTmpDajJfblJ4bUtNQlBxMjlXQVRJS1huN01KRGY3dVhXRzBJek5hYU5VcFdfMjVIOEN5R09nMVFnbnRGT3pOSXFqSXMza2ptR3NFNkM2ZWRpMmJZN2dIWDVRdm1ETXNQeEp3S1hBNERaR0pRSlFjdVhRbHRXNGlFaGNXNm1ERWcxQ1NzanZPVDljMU4?oc=5",
+        "published": "Mon, 30 Nov 2026 05:13:26 GMT",
+        "category": "採用"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "リップルニュース：XRP Ledger上での直接利息獲得機能が間もなく実現へ",
+        "title_en": "リップルニュース：まもなくXRP Ledger上で直接利息を獲得できる可能性",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc0RVbXlScUc2UzRrckNWM3VEczNiNkpZNDJTSnd5amZXZGwtaFlUVS1DVms1dXlPVTBNZTFKenk3WnFoUUs4OXRVQjRxOXBVMVZVdTM3MFJzWkxhVXJXRFFIUTgwRTJ6SERmMkdzSENmWW12aEVnTGV1dHBYQmdNVG4yRHpmZnZiQUk2Z05vbDdBQnVlSTN1cFhSUkh6VkhHZnFleTBoS08wcURFQjA2b0pWbGR2NHNWTVdWbnA4eFRhWEl0?oc=5",
+        "published": "Mon, 30 Nov 2026 05:13:26 GMT",
+        "category": "採用"
+      }
+    ],
     "SOL": [],
     "ADA": [],
     "DOGE": [],
