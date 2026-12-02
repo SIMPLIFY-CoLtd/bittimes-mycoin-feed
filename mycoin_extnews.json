@@ -1,72 +1,55 @@
 {
-  "generated_at": "2026-12-01T15:38:26+00:00",
+  "generated_at": "2026-12-02T15:00:22+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "Hut 8がアメリカン・ビットコインの暗号資産マイニング施設を買収",
-        "title_en": "Hut 8 To Takeover American Bitcoin’s Crypto Mining Sites",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQX0lPUnpuT2ZFUVZrX2pVZFA3WWoyZ2l3R0xUUzdZczBVR09YUk5faUpqNVZSSVBNUWxqUVdYN3hOYTZKVV9GbmVETXQydzFBWEZyejJ0amFTbXNtbEx3N2lyM0ZyemlDb0tsNjU3TXgwdkRFcEhla2VmUk5BdDJwM3hMdEJyRjNIUVVRVENxeFZFZUFBRlJubjZHZ0o?oc=5",
-        "published": "Tue, 01 Dec 2026 14:39:00 GMT",
-        "category": "採用"
+        "source": "CoinDesk",
+        "title_ja": "米10年債利回りが5％超え、ビットコイン価格は上値重く、ナスダックとNVDAは安定",
+        "title_en": "米10年債利回りが5％を超え、BTC価格は上値重く ナスダックとエヌビディア（NVDA）株は安定：クリプト・デイリー",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVhTU3hOMWthSXdyN0RyemNrZTJ4YmxMNkhsNWE2Wk16MFdCYmlrcTBTekxyY0dXeW1GcFd0LTRrbDdRXzdTZHpTUGo1ZExZTGlPbzFLRGVjRXB4M3NydzI0bU83Qk0tTDBBSUlIclllN2xMeWZUenhMaDBDbnJ6WVhxVXNHTnFIakVBdVB0MEtiaEJPVUhUOGVCVldCZHBZckR0QUFXX05XS2FiekotV3BoWlk4eklx?oc=5",
+        "published": "Wed, 02 Dec 2026 12:55:15 GMT",
+        "category": "マクロ"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "トランプ・メディアがビットコイン担保に4億5000万ドルを借入、債務返済に充当",
-        "title_en": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOc0pLbE5KU3hMMS01TDFzWGx6bEduY3BvLVdBaEtfMjdTRHRudk1LUU9rcWlrNi1KMVNQaEl2cWI4dHF3bDlTTVZZNDNLMzZPUzFKbE1DWFBEeWNTS3ViWm90Wm45SnM2RjJVOGdwaU1ZMFRNMldFNkdNZmRGc2YxTG9ESWhqMXAyTl9mZEo2ZnFrWnBSUnppbzdBcTRHMG5YVkRLTDAtSjZxNDYtTy1BOWwyaGhvenFSaFg0VTBKZ2JMWmpiTUhOeGl3?oc=5",
-        "published": "Tue, 01 Dec 2026 13:11:52 GMT",
+        "title_ja": "ヘッジファンド、ビットコイン空売りポジションを一掃、必ずしも上値材料とは限らず",
+        "title_en": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnEtOUQ1Uk01WFY4bWxxYUlEVkp2d2FOOFhnNURpQndKbF9RWWVsVnZ6SkdIQXY5WHVqLUhUQUVOekhJUkZMTWdMU1VJYXhCYXRLajFsMTNzMThMdnN5bWhlWVlVeFRDWFZXN2gtRFB5UWozR2pWa2h5X3QwcVVKdmlRWUVrNzJTb0E5eGNxbGotUGdfTkhDXzlmX0NTV2Q5SG9Zb2ViX284QmJhWFd0UWJpbFhKQ2RsU0pMbg?oc=5",
+        "published": "Wed, 02 Dec 2026 12:35:57 GMT",
         "category": "大口"
       }
     ],
     "ETH": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "Bitmine が7640 ETH を追加取得、Tom Leeが AI セキュリティ懸念によるブロックチェーン移行加速を指摘",
-        "title_en": "Bitmine Adds 7,640 ETH as Tom Lee Says AI Security Fears Could Speed Move to Blockchain",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZk1oSmhJVDBUZVZKTnRjaFFKV000UmlJaDJ3SkFQU2tXeExtOXNNWlpZb2NYT3B3LUVZU0pFYndBeVo1dUlUTkthMHlfYjNQSzBYQjdiR1hRSGRWTGQ1RFYzWnUwMkR3QWh5S0pRV1pBWHhCTWJyOV8zdDhpTW1Fd3NSQTVhSWVsSldJdGgxbDI?oc=5",
-        "published": "Mon, 30 Nov 2026 22:57:00 GMT",
-        "category": "大口"
+        "title_ja": "コインベース、ビットコインとイーサリアムは量子脅威に備えていると指摘、一方の方がさらに先行",
+        "title_en": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3RSbHlUazcwNWViUmpOYVVCeDJhYjZBM3dtUzY4eW8wc1puWnVxeVgya1B2YXhCYk1yYW9UaF9CTmNlR2lHUDNBcmxfTzM4bTJFVjVkMW9MZnNURTJ3VS1kZThyVDVjbVZnbE84SENjd3RGajk0SExmd1NaLTYwS3JqMmx2VndXNnBXTmNfNFlSdGVyR1N4aVZQZWFiMjhnX3JyZVdWV3M?oc=5",
+        "published": "Wed, 02 Dec 2026 07:23:00 GMT",
+        "category": "発言"
       }
     ],
     "XRP": [
       {
-        "source": "CoinDesk",
-        "title_ja": "Rippleのドルステーブルコイン、トランプ関連の同等品を上回り2億8000万ドルのリード確保",
-        "title_en": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNX2tvLXFuM1NjTF9rTmdLMnpza20xcGhzYXFOTUktbGhfTlBwNmNJMl9Cdk5kZ0U0dUJXdm4yWk13dGlZcmVRWHctVVczUjdQa2s3c0lweEh5UVBKYU5MbTVuTHR4VVdRYUVHdkJZbC1ROXJvdHVXUGFqUWwyTm15NElBd2ptUFpnaEVWdGprTDV2OUota2RIRXd1YzF6OUJoUHhSOVZKM09mYkxtWW9UZGJ5QUdEVWtpUmN1OGl4MFhOLTJmajlUR1VMcVZZQQ?oc=5",
-        "published": "Tue, 01 Dec 2026 15:06:18 GMT",
-        "category": "採用"
+        "source": "Yahoo Finance",
+        "title_ja": "リップル、XRPレジャー・レンディングのサポート撤回の理由",
+        "title_en": "Why Ripple Withdrew Support for XRP Ledger Lending Before Launch",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0gxaXUxS3hMV29mMzl6U1FmR2txVnB3S0haUzd4LW5nV1VaOU9RRlpWR3dGTEgyVDYtMFRpNlNyWlY1WnR5VE1nRUxlTjZlWk5CVkhzSE1kVk5mUWJkN2VwV3MwaGR6N2o1RXR4ODNDMTdQck1zMTlrcGFMRnhJX0hwWjFSbjgwLW11NWNibFdScE5nd2FzdUJQTEM?oc=5",
+        "published": "Wed, 02 Dec 2026 14:21:24 GMT",
+        "category": "その他"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "Rippleニュース：XRP Ledger上で直接利息を得られる機能が間もなく実装",
-        "title_en": "Ripple news: You could soon earn interest directly on XRP Ledger",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNU1pPSG9NRjJMcS1wTkVxQXhNMWtScmNmMTNKWVJDNXBNTm1IREkzWkRERUJMTmpDajJfblJ4bUtNQlBxMjlXQVRJS1huN01KRGY3dVhXRzBJek5hYU5VcFdfMjVIOEN5R09nMVFnbnRGT3pOSXFqSXMza2ptR3NFNkM2ZWRpMmJZN2dIWDVRdm1ETXNQeEp3S1hBNERaR0pRSlFjdVhRbHRXNGlFaGNXNm1ERWcxQ1NzanZPVDljMU4?oc=5",
-        "published": "Tue, 01 Dec 2026 04:11:00 GMT",
-        "category": "採用"
+        "title_ja": "リップルとXRPレジャーのバリデーター、直前の確認によりレンディング機能の提供開始を延期",
+        "title_en": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU1Y0REQ1TzhQQl91X2JLeFNqTWRVVFJWQ0g3Zjd4bDh4SFhLbHFFTXlEejJtSmwtSm83N2tXRUUtOFR4ci1LcVNTNWVxNFRMOHNvM0VXSXdIR08wNWdwR2lRTkRQSTlRMV9WVWRDUEdyLS1HZ0ZZWmVEWEZaOE84T0U3NnJOejR1bC1rZ3ZYZERENmNpN3ZzaDkydmI4QXRzQ3hzZ0U2V0h4dGNYY1RFRHZUMzVLSFRZNEtn?oc=5",
+        "published": "Wed, 02 Dec 2026 04:39:00 GMT",
+        "category": "その他"
       }
     ],
-    "SOL": [
-      {
-        "source": "The Block",
-        "title_ja": "MoonPayのDFlow、Solanaでトークン化株式取引を拡大するAPIをリリース",
-        "title_en": "MoonPay's DFlow launches API to expand tokenized stock trading on Solana",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQb2l5ZGlpeGZnUlhDd0FJOFZuaTZGRUFldWpwNEhaSHEtZEpURHJfUzVEdVJzbUhFalhibkRSREZDVVBocGoxblZxX1NzeERNTGJqbjhUbTJQOGNqMTlEa3ZQM2lBcGtWaFNCSjFaZ2pZZVctTS11SzVCUF9pRDJVNGgtTExFWWVVYktTcGptM09qaHZNQl94Q0NoRVI3MVItVERr?oc=5",
-        "published": "Tue, 01 Dec 2026 14:46:00 GMT",
-        "category": "提携"
-      },
-      {
-        "source": "CoinDesk",
-        "title_ja": "SolanaはFTXから生き残りウォール街を獲得、Tolyはすべての市場の株式をオンチェーン化を目指す",
-        "title_en": "Solana survived FTX to win over Wall Street. Now Toly wants every market’s stocks onchain | CoinDesk Videos",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNN2V4Y29EX2cxeXNnWVVFdF9kemZUNXpjc1NITV9HNlgwa1M0dTFIVkNBcmRacl8yTnd2bTloeHNfSEM2S3N3cEN2aS1LZllzYmQ4Vk1nMEJDYWQxb0ZYWmlKOEF3ZDZxbjlwN19PaW1JRGxPUU03TklwOWl6cUhvemdqTGMydWhMcEtmRTcxQk5fTUFZa1ZHNmhqR3AwZ2RmQ2lDZ0UxLXl1Rkl4SUMwZ2JjQlVzUXdoRXc?oc=5",
-        "published": "Mon, 30 Nov 2026 18:18:25 GMT",
-        "category": "採用"
-      }
-    ],
+    "SOL": [],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
