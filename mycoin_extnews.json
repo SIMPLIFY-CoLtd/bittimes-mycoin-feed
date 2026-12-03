@@ -1,52 +1,44 @@
 {
-  "generated_at": "2026-12-02T15:00:22+00:00",
+  "generated_at": "2026-12-03T19:25:56+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "米10年債利回りが5％超え、ビットコイン価格は上値重く、ナスダックとNVDAは安定",
-        "title_en": "米10年債利回りが5％を超え、BTC価格は上値重く ナスダックとエヌビディア（NVDA）株は安定：クリプト・デイリー",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeVhTU3hOMWthSXdyN0RyemNrZTJ4YmxMNkhsNWE2Wk16MFdCYmlrcTBTekxyY0dXeW1GcFd0LTRrbDdRXzdTZHpTUGo1ZExZTGlPbzFLRGVjRXB4M3NydzI0bU83Qk0tTDBBSUlIclllN2xMeWZUenhMaDBDbnJ6WVhxVXNHTnFIakVBdVB0MEtiaEJPVUhUOGVCVldCZHBZckR0QUFXX05XS2FiekotV3BoWlk4eklx?oc=5",
-        "published": "Wed, 02 Dec 2026 12:55:15 GMT",
-        "category": "マクロ"
+        "source": "Yahoo Finance",
+        "title_ja": "サトシ時代のビットコイン動く：最古の休眠コイン移動、市場パニックの中",
+        "title_en": "Satoshi-Era Bitcoin Stirs: Oldest-Ever Dormant Coins Move as Market Panics",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMWlJWWJhem5ZMWhZMFBLb2dsTVJBeEFTNWFqa2d5M3lYWGFTUWpRUXJUTzJBWUdIc0p6RlBrQUZtbjR2aXl6LW9XcERhMUZ5UGVsZjRPLWhrZDNWZVV5QWhCMlRMU0JyeWV0LXhCUVNZVFEzWDBxSkl5QUN0NDBUek52Nk1pdk9ybWVuYnoyb1hsT3lCeVdtT2FDaVlHdw?oc=5",
+        "published": "Thu, 03 Dec 2026 18:04:54 GMT",
+        "category": "大口"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "ヘッジファンド、ビットコイン空売りポジションを一掃、必ずしも上値材料とは限らず",
-        "title_en": "Hedge funds have dumped their bitcoin shorts and it's not necessarily bullish",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnEtOUQ1Uk01WFY4bWxxYUlEVkp2d2FOOFhnNURpQndKbF9RWWVsVnZ6SkdIQXY5WHVqLUhUQUVOekhJUkZMTWdMU1VJYXhCYXRLajFsMTNzMThMdnN5bWhlWVlVeFRDWFZXN2gtRFB5UWozR2pWa2h5X3QwcVVKdmlRWUVrNzJTb0E5eGNxbGotUGdfTkhDXzlmX0NTV2Q5SG9Zb2ViX284QmJhWFd0UWJpbFhKQ2RsU0pMbg?oc=5",
-        "published": "Wed, 02 Dec 2026 12:35:57 GMT",
-        "category": "大口"
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン下落が1.5兆ドル超の損失に接近、ワシントンとビッグテックが暗号化警告",
+        "title_en": "Bitcoin crash nears $1.5T wipeout as Washington and Big Tech sound an encryption alarm",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQeTJwM1BqVDhpcEdnbG1lY3RkOEo5NDJPcTI4eXU2ZTJqaW15SHllUTVTMTZPTFY5VUpFTmZHa0V0cVRtdUVZR0ppZGRPeEhzQkRXVGRUQVJOQ0VGUVVYQmhaTEV1Uk9UOG02RTh0dnBudlREUS0xOEZvVTNTRXNyUVVPcnpyY3pUblRqa1VTSi16MV9tcUN6YlVsVUxGaEo4elhLeGdPMlVyRkxmVkRHQmR2d3hOWkxLTl9Tb3U4U3gtYm9xSmZUUnpCekU2MTlJWGd6Ym15aUR2Nklo?oc=5",
+        "published": "Thu, 03 Dec 2026 18:00:56 GMT",
+        "category": "規制"
       }
     ],
     "ETH": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "コインベース、ビットコインとイーサリアムは量子脅威に備えていると指摘、一方の方がさらに先行",
-        "title_en": "Coinbase Says Bitcoin And Ethereum Are Preparing For Quantum Threat, But One Network Is Further Ahead",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPd3RSbHlUazcwNWViUmpOYVVCeDJhYjZBM3dtUzY4eW8wc1puWnVxeVgya1B2YXhCYk1yYW9UaF9CTmNlR2lHUDNBcmxfTzM4bTJFVjVkMW9MZnNURTJ3VS1kZThyVDVjbVZnbE84SENjd3RGajk0SExmd1NaLTYwS3JqMmx2VndXNnBXTmNfNFlSdGVyR1N4aVZQZWFiMjhnX3JyZVdWV3M?oc=5",
-        "published": "Wed, 02 Dec 2026 07:23:00 GMT",
-        "category": "発言"
+        "source": "日本経済新聞",
+        "title_ja": "スピーイー[4499]：イーサリアム財団傘下のプライバシーチームが設立したEthSystemsとMOU締結、日本・アジア金融機関のオンチェーンプライバシー導入で協業",
+        "title_en": "Ｓｐｅｅｅ[4499]：イーサリアム財団の機関向けプライバシーチームが設立したEthSystemsとMOUを締結、日本・アジアの金融機関のオンチェーンプライバシー導入で協業 2026年12月3日(適時開示) ：日経会社情報DIGITAL",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxObjhqdFpsemFyLVIyWk0ta3FicTY2NnViNlcyMkNuMklVUWZIUGpKV1VxWk1OSE8zSzctNlpjTVp6UmhhQkRiNmRtMlg2UlJXUEIwZEdBTHo0SEpXSWY3R0RpeFNVVjY5cGxtWUV1RjdLQWlHMFl6b1IxX2dibFpVT05ZdnF6NTBSNkNQZTFOUnhLa25YZ2FDMVIzZjliYm1LLUxHSDQxMmlhcWxJOUF0V0N6cWx1YTY3SExzVmtyaEN0M3hQUUtxU2Vndlg?oc=5",
+        "published": "Thu, 03 Dec 2026 02:30:00 GMT",
+        "category": "提携"
       }
     ],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "リップル、XRPレジャー・レンディングのサポート撤回の理由",
-        "title_en": "Why Ripple Withdrew Support for XRP Ledger Lending Before Launch",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPY0gxaXUxS3hMV29mMzl6U1FmR2txVnB3S0haUzd4LW5nV1VaOU9RRlpWR3dGTEgyVDYtMFRpNlNyWlY1WnR5VE1nRUxlTjZlWk5CVkhzSE1kVk5mUWJkN2VwV3MwaGR6N2o1RXR4ODNDMTdQck1zMTlrcGFMRnhJX0hwWjFSbjgwLW11NWNibFdScE5nd2FzdUJQTEM?oc=5",
-        "published": "Wed, 02 Dec 2026 14:21:24 GMT",
-        "category": "その他"
-      },
-      {
-        "source": "CoinDesk",
-        "title_ja": "リップルとXRPレジャーのバリデーター、直前の確認によりレンディング機能の提供開始を延期",
-        "title_en": "Ripple and XRP Ledger validators pause lending launch after last-minute checks",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU1Y0REQ1TzhQQl91X2JLeFNqTWRVVFJWQ0g3Zjd4bDh4SFhLbHFFTXlEejJtSmwtSm83N2tXRUUtOFR4ci1LcVNTNWVxNFRMOHNvM0VXSXdIR08wNWdwR2lRTkRQSTlRMV9WVWRDUEdyLS1HZ0ZZWmVEWEZaOE84T0U3NnJOejR1bC1rZ3ZYZERENmNpN3ZzaDkydmI4QXRzQ3hzZ0U2V0h4dGNYY1RFRHZUMzVLSFRZNEtn?oc=5",
-        "published": "Wed, 02 Dec 2026 04:39:00 GMT",
-        "category": "その他"
+        "title_ja": "リップル幹部がSECに陳情、CLARITY法が停滞する中で600ドルのXRP目標に焦点",
+        "title_en": "Ripple Exec Turns to SEC as CLARITY Act Stalls With $600 XRP Call in Focus",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON012TWlNbUxWRFByR2dMWWJhbTNQVzd4SjBXZ1Y0OW5PWXJTeGtzNG9WaUpkdDJzT21XQ0R0OFhJT2dEOTdKSnZpVDNtaV9ydllNNHZoUkRBbjJOcUgtd2JpNk9ZZUcyd0hEdE5CR1hqMVhSTFVjazJTUWFiQUo5ODU3UkE4OGIyRDNOTHhIVUJQS1F6WmVXRkZR?oc=5",
+        "published": "Thu, 03 Dec 2026 13:12:57 GMT",
+        "category": "規制"
       }
     ],
     "SOL": [],
