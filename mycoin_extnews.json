@@ -1,52 +1,60 @@
 {
-  "generated_at": "2026-12-04T10:35:07+00:00",
+  "generated_at": "2026-12-04T20:38:14+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "ビットコイン下落時の買い推奨を受けて、イーロン・マスク「BTC『極めて優れたエンジニアリングの希少性』」と評価",
-        "title_en": "Asked to Buy the Bitcoin Dip, Elon Musk Calls BTC ‘Extremely Good Engineered Scarcity’",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNmVZYXlLbVNGN3ZSSkt0NXlSbWlKMndCZkF3TDhoWmx5UEQ3aUxocnd1VGlsRUk3UjRxOTQxSFZuRFlNSXJIb3Q0enZOREM0aXZEQVpjcFcxc0Y2Rm90dG9vM2Q5Ql9DaFV4RlJQWUJTMXUzVFVmZjRGeFJCaE1oQjZZejVNNGxOWG5wYThxaVE4UkVCUVE?oc=5",
-        "published": "Fri, 04 Dec 2026 10:00:50 GMT",
-        "category": "発言"
+        "title_ja": "ビットコイン、量子コンピューティング懸念で5万ドル下回る",
+        "title_en": "Bitcoin breaks below $50,000 as quantum computing fears test investor confidence",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGd1YWlYLWZPdTFKUEZhbV8zc2xNZHZwRjBpSjlyaThGY3hCUVNOaGRrYy1nYk1pN0VycnpWY0JhYkU5UHZBMm9wYTBhMU9PYUpzV0haYVhYZnh4QkNFTXlUUG11cklBZUJpMHVSeHdpaExBeVBEZWxfcnU2Z1RKNVNzZldkX3NUZVNIQTBqaU5zR2lhT292TkNyMlFUOGFTN3A2Rk5CT2JJQmZuWlNaTnI1OUZSQktISUN4aDRBTVJ5OGt3UWxKcWFQNjJzRl9OZHJvTmNWUlFZUQ?oc=5",
+        "published": "Fri, 04 Dec 2026 20:32:22 GMT",
+        "category": "マクロ"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "チャールズ・ホスキンソン「サトシのビットコインは盗まれる」と主張。BTC価格への影響は",
-        "title_en": "Charles Hoskinson Says Satoshi's Bitcoin Will Be Stolen. What Happens to BTC Price?",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUlQyZnBQdENUNFliRlRIMDhTM0lvRTVhT05yQ3o4ZWpiWS1RSUxzRzMtVXJsYzJGbkwyMzhzcWNmR1RueVkydXI0VTZjaXpMLWVNMFVoVmNFOUJMcWpkajhjWDFtWGRfc3d5STF0cGxzTHdMOHFLTHFNWi1IQmdudEFveEN3Q2o1RUlQbmRkX1VrSldGYUZpZ1BKZDZxbzBpZTNwd0FUSQ?oc=5",
-        "published": "Fri, 04 Dec 2026 09:36:43 GMT",
-        "category": "発言"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン急落、トランプ・メディアの2億ドル融資で清算リスク高まる",
+        "title_en": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pTWVdsMDItdDlmamJlMjVaWlVTSUdxTjBua2JmekZmRWQxNHVnVXRQRDZIQWo0dFFzLXRyQmstWnJDNU50dTB1dktaeFNUN05VekZZQklOLXBGMHlqWG5jcWJBTUIyeHJTbUY1c3pzdzZRb3JWaDVOMDJ2NzJmRExLUEh3OVVBemFjVWF6Z3RJRjlIWXV1SGx3QlRUaXQ3eE9DSDk0MGVSdnZzeldxaE4zWnpiLTkzWkE0eHhsbw?oc=5",
+        "published": "Fri, 04 Dec 2026 20:22:40 GMT",
+        "category": "大口"
       }
     ],
     "ETH": [
       {
         "source": "The Block",
-        "title_ja": "リドが貸付事業に進出、盗まれた暗号資産の担保チェック機能を追加",
-        "title_en": "Lido expands into lending with checks for stolen crypto collateral",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUmJyX3JhVWVONzl1N2l0R1V6a2FYTDduc1hqLTBiOTZYNlJ1S0ozM2JtVFBrTDlXalBmX3FIVExLVHVBNzdHNU1tLVRla2I5RHd1a1NjRUh0UnRxRVdHZkR5WHlmRldjdEpqVThHWEd6cG0zdWpTZExjamVaZFBCMFFsbGRYX1E2M2xwOFhBMUlkeWIyN00xMg?oc=5",
-        "published": "Thu, 03 Dec 2026 14:00:00 GMT",
-        "category": "採用"
+        "title_ja": "EthLabs研究者、イーサリアムでは不透明な量子警告は許されないと指摘",
+        "title_en": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMU5qOUVaTXRlY21pLVlFeEpXZVpOYkJ1RWdYdkRkVkpkQU04VC11bk14d1VnVTdmZ3FGYUN6cGcwbVkzdmlUS2hGVDNiVWNyT3R2TXk4YlVvUGRLZ3drbXNsRTdjWVcyS0k0UGFxWjRSdGE1Nm5FUFBGcmVLcjZVUVM3d2FtWDBmMWJtMTduUy0wQVlBSjdta2Jqd1hqbkVpRGpQWVBn?oc=5",
+        "published": "Fri, 04 Dec 2026 16:16:00 GMT",
+        "category": "発言"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "イーサリアム、量子セキュリティを最優先に、2027年アップグレード目玉機能を延期",
+        "title_en": "ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWlacWpNd2lsb2tPTUtkTXA2WUFSUEdhT1UwaWVyUXRaM3ZrcWxkM3JlODdCbm1FLUxhTDZCam1MX2hNUWF3WTRpMkMwcTlpVDRfVnNjaVJDaTB5ck9yOVdiczVZODNMYUV4cDJOWnJ1Qllpa3YtRkQ5bHllQ0NIbnR3TFU4OE90ZF9vdXd4RlkzQUZiYmVxcU00TUY3YWE0MVdQQS10a1lKcFhSSVdWMG12aVhnUGt0?oc=5",
+        "published": "Fri, 04 Dec 2026 15:10:31 GMT",
+        "category": "規制"
       }
     ],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "XRP貸付サービス、開始を数日前に控えた状態で発表。トークンに何が起こるのか",
-        "title_en": "XRP Lending Was Days From Launch. What Happens to the Token Now?",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZW15R0t2b29lZnZRWUJQUnFDWlBjandzTnZxV1FvX3VrM0NUdGtGRFhqMnIzdnpicU13OU5NSXhrMjBCMDlUNndtM1NHT1F3enlEdVdQdEp0Vmg4Y0FyZHNJMU1JLVZLY0VkQldpRkhPd0pPQ2twQm0zZ3BPeUFqTGUyU3l2US1ueWJwb0t3MFZiWUQzZkdOcmc4QVg?oc=5",
-        "published": "Fri, 04 Dec 2026 08:10:02 GMT",
-        "category": "その他"
+        "title_ja": "リップルの2028年量子セキュリティ計画、既存XRPウォレットの保護方針は",
+        "title_en": "Ripple’s 2028 Quantum Security Plan: Will Existing XRP Wallets Be Protected From Quantum Computers?",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2taNk93Y1FuWEZiZlUtS3ZfWHRNY3RDMlNvZDRTckdaRlhDWV9aX3Y1aFdLNlpVd2o2TmswN3ZXZkRsbWNISmt3R1hXamYxb1RnRGhpQTBBcHhfamJBRFFmclEySEM4VGRVekw4TmRsV0FhX2JhNC1UZTZpQWxKcVZ0SGs3emc5Nm5Ic1hYM1JkeHVIQjVGRzJRLWFQLXc?oc=5",
+        "published": "Fri, 04 Dec 2026 17:47:43 GMT",
+        "category": "規制"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "リップル、XRPレジャーの量子防御を2027年の優先課題に、米国警告受け",
-        "title_en": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWGRQNDhhVXZVQ1NVNWxYZElkcEFNNjcxMmFZME9LMG5lVXR2bHBCdF8wZ2Nfamo3VXRoQnRyQnY0bnJuWERtQ0xLVXNQNXA1YlpZRjhQQzVkcWtvMncxaUJXNURFbDZVQjdZVFVrdmJqNUhfQzMzTTFKeWV0dlV1YnFPSVlMN2lMeS1qVVdsak9XX3RxT2w3TXVFM1Y1TG9VUlJSUllaclNUV0t2WW4tNjVXcHpzMnlm?oc=5",
-        "published": "Fri, 04 Dec 2026 04:53:00 GMT",
-        "category": "規制"
+        "source": "The Block",
+        "title_ja": "リップルCEO、XRPの量子耐性強化に向け進捗加速と表明",
+        "title_en": "Ripple CEO says firm 'moving faster' to make XRP 'quantum-safe' as crypto scrambles to upgrade security",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY3h0UmhMZFRQVVFsZG5LdWRhVEp3ZUNYcUVDcmhtaUhCeHQwRFlzSEdwTWs4Y214WDB2azI0VlZFeXZ3QkNra2p1U18yUEdCSTVhdWNLZWwwaENjQklOSHRfOFR4a25HRUE4LXF4YVd3aFpVbWh6ZldPWHVrZEdmVktiMU9KcW9ScUM3dGpMZTFXcHp1cUtPY2pfLVVHS1QwbDMwNkp2eG5kbU9QdFBQR1ZjRUstazRHbVJRUUNKbWM0d29pRGcwTTV2MU5pT3B3eFdPTHBISGIwbFdJbnQtSzhvaGx0bzhKRFBzRWR3?oc=5",
+        "published": "Fri, 04 Dec 2026 13:59:00 GMT",
+        "category": "発言"
       }
     ],
     "SOL": [],
