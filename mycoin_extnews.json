@@ -1,63 +1,72 @@
 {
-  "generated_at": "2026-12-05T02:50:28+00:00",
+  "generated_at": "2026-12-05T11:43:00+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "The Block",
-        "title_ja": "ビットコイン下落でトランプ・メディアがBlockchain.comのマージンコール対応に2,500万ドル送金：ロイター",
-        "title_en": "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXowTzVSOTAyQXpsYzdLNFh3clFpc1NJWmF1YkRmSHloVmhMc201WW1UX1ZOdFBSTXg3alBGRHVzNTkyVmI0MmZMdkxUSTBrZHMtQVRCbGd5YmhsTzFvS3BYdHE5T2gzRUhxQU1sSl9xd29ZeW50TVlsQ0FwbVdEYTd1X3oteEVGNUh0UjVlLUdvREhZSjZoQWhaYTNQSEFHYlI4b2g5QW5BWVV4bVZQR2ZLYWs4dUN0N1E?oc=5",
-        "published": "Sat, 05 Dec 2026 01:48:00 GMT",
-        "category": "その他"
+        "source": "Yahoo Finance",
+        "title_ja": "イーロン・マスク、ビットコインは暴落から回復可能と述べる",
+        "title_en": "Elon Musk agrees Bitcoin can recover from crash",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPUm95MXd5NEI1c3lidUxCc3gyZVhpRUJ5RHVXYzhVNGlVUkhTcDh1dkRkUmNHVDFZZEg5ZFpOQVVLa2kxNGJCWDFNSHNYUWZlTW54U2JMUUlMWEw0TnUwV0pjRnZVbDB2MEMtTG9YMEphcDBMU2VxZlF3bkI5MXhaem9MSVlGMENLX0tYZTAwZ01mZjBMcWhRN2lxajZyQQ?oc=5",
+        "published": "Sat, 05 Dec 2026 06:28:00 GMT",
+        "category": "発言"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコイン急落でトランプ・メディア、2億ドルローンのマージンコール対象に",
-        "title_en": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
-        "published": "Sat, 05 Dec 2026 00:53:00 GMT",
-        "category": "その他"
+        "source": "CoinDesk",
+        "title_ja": "ビットコインが42,000ドル下回る、レバレッジ取引業者と担保保有者に危機",
+        "title_en": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPS0RzTXdmQkE3ME1EdG1aZHVFSkVPbEdDakhranF6LUZLZzdJVzhaMjEzM3c5M01vQlRyTUJ4TnFMaVBNQnllYnRQMVVOTjJzV3Y5M2FZVkFBQ0lHRFlteWtibUtHekJVV3VXdEF0c0JxczgtNTZCTkNGWW1zcUVQcHQxYlRCNU1ubWZCbmlyaV81SHcwbXBNcTNvQjZub3NpQl9WUnhuUmpJTTRoaVRVV3RxTlFQZDFBNHEwUjlwUW5ka09LRS00U0NSMEhaWGp6UVZr?oc=5",
+        "published": "Sat, 05 Dec 2026 02:11:00 GMT",
+        "category": "マクロ"
       }
     ],
     "ETH": [
       {
-        "source": "CoinDesk",
-        "title_ja": "イーサリアムが量子セキュリティを最優先、2027年アップグレードの目玉機能を棚上げ",
-        "title_en": "ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWlacWpNd2lsb2tPTUtkTXA2WUFSUEdhT1UwaWVyUXRaM3ZrcWxkM3JlODdCbm1FLUxhTDZCam1MX2hNUWF3WTRpMkMwcTlpVDRfVnNjaVJDaTB5ck9yOVdiczVZODNMYUV4cDJOWnJ1Qllpa3YtRkQ5bHllQ0NIbnR3TFU4OE90ZF9vdXd4RlkzQUZiYmVxcU00TUY3YWE0MVdQQS10a1lKcFhSSVdWMG12aVhnUGt0?oc=5",
-        "published": "Fri, 04 Dec 2026 15:10:31 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン、XRP、イーサリアム、ソラナは2028年までに量子耐性化できるか",
+        "title_en": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
+        "published": "Fri, 04 Dec 2026 19:57:33 GMT",
         "category": "その他"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "イーサリアム、量子耐性を最優先 2027年アップグレードの目玉を棚上げ",
-        "title_en": "イーサリアム、量子耐性を最優先 2027年アップグレードの目玉を棚上げ",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYk5PZWdfWkstS3ZkT3pYUHpqVTVVRHdsWkw1RlNaUVNRN1JzSUZrMTVUYllhSGo2UUo3UWozbEJIMDNqbnd4VldRZnBvTjBsRVlqZVJCQUxFMXUxOUpET05BZTE1cF9OaXRJcFZuNW9FWVUzMGdxcmM1Y1ozNHdqTTM4TWRleFg1TWpFRWlJNVp1aXVqbGR1UFdaRzVZRXk4R2c5NjBGNndNX2Z1Z0lYbFFWdG9fbVREc0t5NQ?oc=5",
-        "published": "Fri, 04 Dec 2026 15:10:31 GMT",
-        "category": "その他"
+        "source": "Yahoo Finance",
+        "title_ja": "暗号資産は高金利に耐えられるか、FRBの追加利上げがビットコイン、イーサリアム、XRPに及ぼす影響",
+        "title_en": "Can Crypto Withstand Higher Interest Rates? What Another Fed Rate Hike Could Mean for Bitcoin, Ethereum and XRP",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSUNOQm5nMXBXeWs3M3V5Sl8ySHE0ZjlMZjA4dFhRQVdNakZWWkJaMFhoWUhiaGpFbHZoRjRiLW5pajdmbk1vcmJ0YjNfTW1UQ3RHTVR0UzVGUk5ldlFrWkhybkJlc2ZSYmtQaEVwMmxRMFVfV2FZbGlyMExIdkJZQkstTl9yX2F3cFJtTUxzWUZxSXlNdnQ2R3RPWnFzV19qZ2p0LW93?oc=5",
+        "published": "Fri, 04 Dec 2026 19:39:16 GMT",
+        "category": "マクロ"
       }
     ],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "リップルの2028年量子セキュリティ計画：既存XRPウォレットは量子コンピュータから保護されるか",
-        "title_en": "Ripple’s 2028 Quantum Security Plan: Will Existing XRP Wallets Be Protected From Quantum Computers?",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2taNk93Y1FuWEZiZlUtS3ZfWHRNY3RDMlNvZDRTckdaRlhDWV9aX3Y1aFdLNlpVd2o2TmswN3ZXZkRsbWNISmt3R1hXamYxb1RnRGhpQTBBcHhfamJBRFFmclEySEM4VGRVekw4TmRsV0FhX2JhNC1UZTZpQWxKcVZ0SGs3emc5Nm5Ic1hYM1JkeHVIQjVGRzJRLWFQLXc?oc=5",
-        "published": "Fri, 04 Dec 2026 17:47:43 GMT",
-        "category": "その他"
+        "title_ja": "ETF需要はXRPの回復を支援できるか、買い需要の影響度は",
+        "title_en": "Could ETF Demand Help XRP Recover? Here’s How Much ETF Buying Could Make a Difference to XRP’s Price",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNzBPQXh1VWxVMVFFa2NWNnJ2RDNoN1k1dlFLb3pwYUtReWFBWDNTclU4d0pKVzFFaUllOHd6eDc4TmlqekpfZ3E2NUhlRFNiU1pOTDZsZjVSN2xHano1S0t4aU1rYkY5bGUxc0U0M1V1WmJMRXRISnc1bzA3ZGxiMW5QMHctcThMcWRTcjgyRHFuSHBy?oc=5",
+        "published": "Fri, 04 Dec 2026 20:57:34 GMT",
+        "category": "承認"
       },
       {
-        "source": "The Block",
-        "title_ja": "リップルCEOが、暗号資産の量子セキュリティアップグレード競争の中でXRPを「量子安全」にする取り組みを「加速」していると表明",
-        "title_en": "Ripple CEO says firm 'moving faster' to make XRP 'quantum-safe' as crypto scrambles to upgrade security",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY3h0UmhMZFRQVVFsZG5LdWRhVEp3ZUNYcUVDcmhtaUhCeHQwRFlzSEdwTWs4Y214WDB2azI0VlZFeXZ3QkNra2p1U18yUEdCSTVhdWNLZWwwaENjQklOSHRfOFR4a25HRUE4LXF4YVd3aFpVbWh6ZldPWHVrZEdmVktiMU9KcW9ScUM3dGpMZTFXcHp1cUtPY2pfLVVHS1QwbDMwNkp2eG5kbU9QdFBQR1ZjRUstazRHbVJRUUNKbWM0d29pRGcwTTV2MU5pT3B3eFdPTHBISGIwbFdJbnQtSzhvaGx0bzhKRFBzRWR3?oc=5",
-        "published": "Fri, 04 Dec 2026 13:59:00 GMT",
-        "category": "発言"
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン、XRP、イーサリアム、ソラナは2028年までに量子耐性化できるか",
+        "title_en": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
+        "published": "Fri, 04 Dec 2026 19:57:33 GMT",
+        "category": "その他"
       }
     ],
-    "SOL": [],
+    "SOL": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン、XRP、イーサリアム、ソラナは2028年までに量子耐性化できるか",
+        "title_en": "How Far Are Bitcoin, XRP, Ethereum and Solana From Being Quantum-Ready by 2028?",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMlZLN0FwTjJXWmJOS3BFbURyRVExNkl4cV9hUS1FbWhxRVhYUlBPOTR0N2RDLVN4M0dYQm5HTkpVYzByalhNWmRuYXBWLUNYOVZhQWNfWXl1bU96dHlrS1M1aUNSNGJCZ0JhWTlJTG95NmhPNGVCQXB6ZWk0RUdZWHBVSkVVTnNRNEFZTkJKdlhmRTR2T3lVemk3XzU?oc=5",
+        "published": "Fri, 04 Dec 2026 19:57:33 GMT",
+        "category": "その他"
+      }
+    ],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
