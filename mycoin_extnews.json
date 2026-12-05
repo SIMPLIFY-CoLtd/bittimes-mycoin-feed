@@ -1,56 +1,56 @@
 {
-  "generated_at": "2026-12-04T20:38:14+00:00",
+  "generated_at": "2026-12-05T02:50:28+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコイン、量子コンピューティング懸念で5万ドル下回る",
-        "title_en": "Bitcoin breaks below $50,000 as quantum computing fears test investor confidence",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOGd1YWlYLWZPdTFKUEZhbV8zc2xNZHZwRjBpSjlyaThGY3hCUVNOaGRrYy1nYk1pN0VycnpWY0JhYkU5UHZBMm9wYTBhMU9PYUpzV0haYVhYZnh4QkNFTXlUUG11cklBZUJpMHVSeHdpaExBeVBEZWxfcnU2Z1RKNVNzZldkX3NUZVNIQTBqaU5zR2lhT292TkNyMlFUOGFTN3A2Rk5CT2JJQmZuWlNaTnI1OUZSQktISUN4aDRBTVJ5OGt3UWxKcWFQNjJzRl9OZHJvTmNWUlFZUQ?oc=5",
-        "published": "Fri, 04 Dec 2026 20:32:22 GMT",
-        "category": "マクロ"
+        "source": "The Block",
+        "title_ja": "ビットコイン下落でトランプ・メディアがBlockchain.comのマージンコール対応に2,500万ドル送金：ロイター",
+        "title_en": "Bitcoin's drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQbXowTzVSOTAyQXpsYzdLNFh3clFpc1NJWmF1YkRmSHloVmhMc201WW1UX1ZOdFBSTXg3alBGRHVzNTkyVmI0MmZMdkxUSTBrZHMtQVRCbGd5YmhsTzFvS3BYdHE5T2gzRUhxQU1sSl9xd29ZeW50TVlsQ0FwbVdEYTd1X3oteEVGNUh0UjVlLUdvREhZSjZoQWhaYTNQSEFHYlI4b2g5QW5BWVV4bVZQR2ZLYWs4dUN0N1E?oc=5",
+        "published": "Sat, 05 Dec 2026 01:48:00 GMT",
+        "category": "その他"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコイン急落、トランプ・メディアの2億ドル融資で清算リスク高まる",
-        "title_en": "BTC news: Bitcoin’s plunge raises liquidation risk for Trump Media’s $200 million loan",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pTWVdsMDItdDlmamJlMjVaWlVTSUdxTjBua2JmekZmRWQxNHVnVXRQRDZIQWo0dFFzLXRyQmstWnJDNU50dTB1dktaeFNUN05VekZZQklOLXBGMHlqWG5jcWJBTUIyeHJTbUY1c3pzdzZRb3JWaDVOMDJ2NzJmRExLUEh3OVVBemFjVWF6Z3RJRjlIWXV1SGx3QlRUaXQ3eE9DSDk0MGVSdnZzeldxaE4zWnpiLTkzWkE0eHhsbw?oc=5",
-        "published": "Fri, 04 Dec 2026 20:22:40 GMT",
-        "category": "大口"
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン急落でトランプ・メディア、2億ドルローンのマージンコール対象に",
+        "title_en": "Trump Media Reportedly Hit With Margin Call On $200 Million Loan As Bitcoin Price Plummets",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNc0kwVmtjZXdtZXR2MlZvY3BIWnRYVEJ2R3hqeTQ4REZJekZVbWo1NE9YWE1ka1VMNXdiQ2Q1aWZYVU9QQzBnVnowbHJvY3R0UjJKZlRzcWJvYkE2aEFTYS1MY1dKc3FrM3VfR0hTbmFYS3JybEZGc3VuNnJhQTF2NnBZZkhaaWh1WkVQaFBQWktoSTRUVWlKUEpJbVVLbzQ?oc=5",
+        "published": "Sat, 05 Dec 2026 00:53:00 GMT",
+        "category": "その他"
       }
     ],
     "ETH": [
       {
-        "source": "The Block",
-        "title_ja": "EthLabs研究者、イーサリアムでは不透明な量子警告は許されないと指摘",
-        "title_en": "‘Big comms failure’: EthLabs researchers say opaque quantum warnings would never fly on Ethereum",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMU5qOUVaTXRlY21pLVlFeEpXZVpOYkJ1RWdYdkRkVkpkQU04VC11bk14d1VnVTdmZ3FGYUN6cGcwbVkzdmlUS2hGVDNiVWNyT3R2TXk4YlVvUGRLZ3drbXNsRTdjWVcyS0k0UGFxWjRSdGE1Nm5FUFBGcmVLcjZVUVM3d2FtWDBmMWJtMTduUy0wQVlBSjdta2Jqd1hqbkVpRGpQWVBn?oc=5",
-        "published": "Fri, 04 Dec 2026 16:16:00 GMT",
-        "category": "発言"
-      },
-      {
         "source": "CoinDesk",
-        "title_ja": "イーサリアム、量子セキュリティを最優先に、2027年アップグレード目玉機能を延期",
+        "title_ja": "イーサリアムが量子セキュリティを最優先、2027年アップグレードの目玉機能を棚上げ",
         "title_en": "ETH news: Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
         "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMWlacWpNd2lsb2tPTUtkTXA2WUFSUEdhT1UwaWVyUXRaM3ZrcWxkM3JlODdCbm1FLUxhTDZCam1MX2hNUWF3WTRpMkMwcTlpVDRfVnNjaVJDaTB5ck9yOVdiczVZODNMYUV4cDJOWnJ1Qllpa3YtRkQ5bHllQ0NIbnR3TFU4OE90ZF9vdXd4RlkzQUZiYmVxcU00TUY3YWE0MVdQQS10a1lKcFhSSVdWMG12aVhnUGt0?oc=5",
         "published": "Fri, 04 Dec 2026 15:10:31 GMT",
-        "category": "規制"
+        "category": "その他"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "イーサリアム、量子耐性を最優先 2027年アップグレードの目玉を棚上げ",
+        "title_en": "イーサリアム、量子耐性を最優先 2027年アップグレードの目玉を棚上げ",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNYk5PZWdfWkstS3ZkT3pYUHpqVTVVRHdsWkw1RlNaUVNRN1JzSUZrMTVUYllhSGo2UUo3UWozbEJIMDNqbnd4VldRZnBvTjBsRVlqZVJCQUxFMXUxOUpET05BZTE1cF9OaXRJcFZuNW9FWVUzMGdxcmM1Y1ozNHdqTTM4TWRleFg1TWpFRWlJNVp1aXVqbGR1UFdaRzVZRXk4R2c5NjBGNndNX2Z1Z0lYbFFWdG9fbVREc0t5NQ?oc=5",
+        "published": "Fri, 04 Dec 2026 15:10:31 GMT",
+        "category": "その他"
       }
     ],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "リップルの2028年量子セキュリティ計画、既存XRPウォレットの保護方針は",
+        "title_ja": "リップルの2028年量子セキュリティ計画：既存XRPウォレットは量子コンピュータから保護されるか",
         "title_en": "Ripple’s 2028 Quantum Security Plan: Will Existing XRP Wallets Be Protected From Quantum Computers?",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOT2taNk93Y1FuWEZiZlUtS3ZfWHRNY3RDMlNvZDRTckdaRlhDWV9aX3Y1aFdLNlpVd2o2TmswN3ZXZkRsbWNISmt3R1hXamYxb1RnRGhpQTBBcHhfamJBRFFmclEySEM4VGRVekw4TmRsV0FhX2JhNC1UZTZpQWxKcVZ0SGs3emc5Nm5Ic1hYM1JkeHVIQjVGRzJRLWFQLXc?oc=5",
         "published": "Fri, 04 Dec 2026 17:47:43 GMT",
-        "category": "規制"
+        "category": "その他"
       },
       {
         "source": "The Block",
-        "title_ja": "リップルCEO、XRPの量子耐性強化に向け進捗加速と表明",
+        "title_ja": "リップルCEOが、暗号資産の量子セキュリティアップグレード競争の中でXRPを「量子安全」にする取り組みを「加速」していると表明",
         "title_en": "Ripple CEO says firm 'moving faster' to make XRP 'quantum-safe' as crypto scrambles to upgrade security",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOY3h0UmhMZFRQVVFsZG5LdWRhVEp3ZUNYcUVDcmhtaUhCeHQwRFlzSEdwTWs4Y214WDB2azI0VlZFeXZ3QkNra2p1U18yUEdCSTVhdWNLZWwwaENjQklOSHRfOFR4a25HRUE4LXF4YVd3aFpVbWh6ZldPWHVrZEdmVktiMU9KcW9ScUM3dGpMZTFXcHp1cUtPY2pfLVVHS1QwbDMwNkp2eG5kbU9QdFBQR1ZjRUstazRHbVJRUUNKbWM0d29pRGcwTTV2MU5pT3B3eFdPTHBISGIwbFdJbnQtSzhvaGx0bzhKRFBzRWR3?oc=5",
         "published": "Fri, 04 Dec 2026 13:59:00 GMT",
