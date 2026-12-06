@@ -1,35 +1,60 @@
 {
-  "generated_at": "2026-12-06T11:40:00+00:00",
+  "generated_at": "2026-12-06T20:16:39+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ピーター・シフ氏がビットコイン「ゼロに向かう可能性」と警告、AI暗号化破壊の脅威指摘",
-        "title_en": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWpwak4wYlVKTXdxbnB6dkMwYzA0cnh5YzZHS3VTcmk4c1dxSG52VjJ0OVJrajZDdk5ONDZldEp0MHVQelZrWFpGTXhxWXVKczJQaTE5Y3JsbFNUUmhiaGNVZjVncTc1c3VlblNmUVprRkdJYUxGbGRSWDRPUGRKZzNHMXp0dVVUSHI5Z0I0ZHhUc1d3bU55QXVhanZoUQ?oc=5",
-        "published": "Sun, 06 Dec 2026 08:44:36 GMT",
+        "source": "日本経済新聞",
+        "title_ja": "「量子パニック」続くビットコイン、価格は最高値の3分の1",
+        "title_en": "「量子パニック」続くビットコイン、価格は最高値の3分の1",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1jQ1AtaTl0aHl0akszQmlYNEktdXJsQ1hzNXBnbjQ0U2MxNy1ORlp6OGxzbjV0aEhKV0Q4akd4ZGtRZDM1M3pnNy1lc0xsekJZQ1ZBVlgwQ1VSLUczREtnZEdjaEREb2Qtb2k5RQ?oc=5",
+        "published": "Sun, 06 Dec 2026 20:00:00 GMT",
+        "category": "その他"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "恐怖が頂点：ビットコインVIXとBVIVが今週過去最高を更新",
+        "title_en": "Peak fear: Bitcoin (BTC) VIX, BVIV, hit record high this week",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOci03U0dtX0RWLS1JLWpCUEEtQTExbkluTF9Fd3R0d00wWmotMVA1TlVXNlZLZGZRUkUwa1NFOXNva1dpbVFJZ3BJMXlXTFdVYVA3bTFrM3lhOG5VNFl6MEo3Y21YbU04OGl2OFZKWnV5OUo0RVJ6bktkVzNkTjYwa3g0TEVXMFlicW4xck4yZzU5cG5sOE5UV0JNeFdmWjlBaExUUGRadkN0SEhGWWVxRmN3NkM1elY0YUtNSUdLa2xhUQ?oc=5",
+        "published": "Sun, 06 Dec 2026 18:06:47 GMT",
+        "category": "その他"
+      }
+    ],
+    "ETH": [
+      {
+        "source": "The Block",
+        "title_ja": "Vitalik Buterinが、イーサリアムのバリデータの暗号化技術は「もはや安全とは言えない」とコメント",
+        "title_en": "Vitalik Buterin says cryptography behind Ethereum's validators is 'no longer comfortably safe'",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQNzI4SDNmZGVPV3BHcGp0MlFqcThrb2t1UjF3ZHhQeWR1QTVpR1dNeUszNGxtc3VfWE5LQVZhV3ZGWU5VUkJSbzhHOVdEOTJwRUpiRXNidEFrUWtWdDFSUHNnNFJYQXBEamlEbEUtTmNUdS1iaUFhdlhrT3MwVzlWN0xKUTFNVzgxWVpzSWJnVGZpc3l0MzJweWlwTzZyaGxiSmRxdWo3ckdvdUxfVno1TUJlbWdKOThPREc1YVU5cFNSeDlsVDZsVVBKSktmZkdQbEo3WjVaVmdJWGs?oc=5",
+        "published": "Sun, 06 Dec 2026 20:13:00 GMT",
         "category": "発言"
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "ロバート・キヨサキ氏が全暗号資産を売却、ビットコイン強気論を終了",
-        "title_en": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU9jWHVadG10TDRLRl9jT2ZpcmpNM1UtcnNNeFo4cFNvczVkc1piMjFSVmpvMTMtUXdGTUJNN1BGajF6Z0Q5YXZKVlZBV1duQ2xvWVBMWmY3bDB4THBMRTIyeTZkanhLREZnTk4zTlo3YmZaQ3FXYWVqOTZRcTYxYWw0SjU5RTNyMHdPazRZTVVTZ1NpRDU0ajE1OFRtTkpxUHc?oc=5",
-        "published": "Sun, 06 Dec 2026 04:55:00 GMT",
-        "category": "大口"
+        "title_ja": "イーサリアム財団がTornado Cashユーザーに緊急警告を発令",
+        "title_en": "Ethereum Foundation sends urgent warning to Tornado Cash users",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPcDBIMFlpVVBaV2Z6ZUZjSVNmX1NSSXN0cHJ4QWNHRE94SVpFTGJhc05fVzZveWl3N1BINzhWT1A5aFJsdmVsaU1RWGdsbURsV2tST3E5VjhZVVAxUDkwN0FkY2otejd4ZVh0Ym9hckVSNHQ3aVFxWUVSRHUzblBza3BjNTlfQ3FwRUlmZUhiS2NjbmlGWlpKNnJIS1FSQ2M0ZE4tbV9RaVU?oc=5",
+        "published": "Sun, 06 Dec 2026 19:04:57 GMT",
+        "category": "規制"
       }
     ],
-    "ETH": [],
     "XRP": [
       {
-        "source": "Decrypt",
-        "title_ja": "リップルCEO、量子耐性XRP実現に向け「2028年では遅すぎる」と発言",
-        "title_en": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUZxNkVSN203d0Z3UU9pRXVCYzBXS2VPOG1fRl9FbVBLa3ZwdTVZREJ4SjA1UV92bzRiVTZmUGI2OENyUWdSb1VqOVkxYUJ2RGQ1STBveF9pTk1yMHplU1F1Nzd0cGkwZGtLekpQUnVZaVZSSlRTbkhHckNWVXZ0bTJic1lmRTA?oc=5",
-        "published": "Sat, 05 Dec 2026 17:01:02 GMT",
-        "category": "発言"
+        "source": "Yahoo Finance",
+        "title_ja": "バンク・オブ・アメリカの新特許がXRP Ledgerに言及：XRPの需要創出につながる可能性は",
+        "title_en": "Bank of America’s New Patent Names the XRP Ledger: Could It Create Demand for XRP?",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSDU3U0llQWN1aFlPS0pxVm0xODJPYzJaU0xUbm1qNXpZMXNMMm9xWk82d0JCNUZsTGFYQ3BkVzJCY29DYnhRa3hoZVZTbXBwWVBUYWV5U1VORTVDZEFmak1zZkVwcHdmcGhzVFBPVXd4X1p0U0VTXzBoT2VKamJ0dUYwNjk4SXg3RDVuRVBWNXFQaV9fbEZqQ2d3?oc=5",
+        "published": "Sun, 06 Dec 2026 18:31:11 GMT",
+        "category": "採用"
+      },
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "XRPの量子耐性アップグレード計画は買い材料になるか",
+        "title_en": "Is XRP's Quantum-Safe Upgrade Plan a Reason to Buy It?",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOS0pTTDVyd0haOFZNUkl2MjM4aV9jVmFoMW0xdzlnRzJqbUFHc2l0XzBZVzRWb2RKaXFoSFZQdGxOdktJSUczYTNSdDRKT0ZrY0xyVXFHc3VXNmxBc0hleVJzdkRmVnMzaWhFZ0xwLVcxVVFObkdMU2xGclFQMFI3a3hJeGNfeXI4WHlCWExGSmV2NnBNYlhteGpWdw?oc=5",
+        "published": "Sun, 06 Dec 2026 03:35:00 GMT",
+        "category": "その他"
       }
     ],
     "SOL": [],
