@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-06T02:12:33+00:00",
+  "generated_at": "2026-12-06T11:40:00+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "The Block",
-        "title_ja": "初期マイニングのビットコイン4億1400万ドル分が今週初めて移動開始",
-        "title_en": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNQVlEazZRY09ZRGlidVRnU3JsX0gxYlVsNFVMczd6ckxGeFFTempoVzNhOEw5dVJQbHBYclZPY3VJSXcxZUFoNDBaMmFPckJnMXVxaHRUWDliZTYwbzZkZjk5aUxMMHNhTUpZM3p0bXdNeFJXUGFXNzlXTmRWeHRBR1RBempXbGsxTWliVGFwSzlsVnBXUXVteWdTdDV6UTlKeTNJSzl5VDctNnEwRUVwZ3NNNHpvZ2RZbUtGLVpiZF9NM29JMHQwLTcyQVNRYW1Xa2FHaFRRbnQ3MTRncHBSZXh3?oc=5",
-        "published": "Sat, 05 Dec 2026 19:26:00 GMT",
-        "category": "大口"
+        "source": "Yahoo Finance",
+        "title_ja": "ピーター・シフ氏がビットコイン「ゼロに向かう可能性」と警告、AI暗号化破壊の脅威指摘",
+        "title_en": "Peter Schiff Warns Bitcoin Could Be Headed For Zero As AI Threatens To Crack Its Encryption: ‘Beginning Of The End’",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMWpwak4wYlVKTXdxbnB6dkMwYzA0cnh5YzZHS3VTcmk4c1dxSG52VjJ0OVJrajZDdk5ONDZldEp0MHVQelZrWFpGTXhxWXVKczJQaTE5Y3JsbFNUUmhiaGNVZjVncTc1c3VlblNmUVprRkdJYUxGbGRSWDRPUGRKZzNHMXp0dVVUSHI5Z0I0ZHhUc1d3bU55QXVhanZoUQ?oc=5",
+        "published": "Sun, 06 Dec 2026 08:44:36 GMT",
+        "category": "発言"
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "ビットコイン一時4万1000ドル割れ、AI暗号化への懸念で1ヶ月で50%下落",
-        "title_en": "Bitcoin Briefly Falls Below $41,000, Down About 50% in a Month on AI Encryption Fears",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcGV3Vm9OWXVNUXpvb19fajI2eTZOVm5uSlk1alVYbDFGc2h3bm5VS3N5a0VMSF91THpkWS11b1Nob2pCTkZvS09NTVVtSXZoY0pmUWpDbFd3Wi11VE84NEt4TE5QdlVFRTFabWJUYzJEb1pzM0laNnhJMlV6NnVuUXFNbktkbnJoamtnRTMtbVNHZTMxUE5odEU2TQ?oc=5",
-        "published": "Sat, 05 Dec 2026 18:16:00 GMT",
-        "category": "マクロ"
+        "title_ja": "ロバート・キヨサキ氏が全暗号資産を売却、ビットコイン強気論を終了",
+        "title_en": "Robert Kiyosaki Dumps All Crypto, Ending Years of Bitcoin Bullishness",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVU9jWHVadG10TDRLRl9jT2ZpcmpNM1UtcnNNeFo4cFNvczVkc1piMjFSVmpvMTMtUXdGTUJNN1BGajF6Z0Q5YXZKVlZBV1duQ2xvWVBMWmY3bDB4THBMRTIyeTZkanhLREZnTk4zTlo3YmZaQ3FXYWVqOTZRcTYxYWw0SjU5RTNyMHdPazRZTVVTZ1NpRDU0ajE1OFRtTkpxUHc?oc=5",
+        "published": "Sun, 06 Dec 2026 04:55:00 GMT",
+        "category": "大口"
       }
     ],
     "ETH": [],
     "XRP": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "リップルCEO「2028年はもう十分でない」と量子安全なXRPについて言及",
+        "source": "Decrypt",
+        "title_ja": "リップルCEO、量子耐性XRP実現に向け「2028年では遅すぎる」と発言",
         "title_en": "Ripple CEO Says 2028 'No Longer Soon Enough' for Quantum-Safe XRP",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPZktaRUpPUk9PeWtUTzRrdjVPWTVIZ01PaHFTWS1MVURTbWptYU9qd0JyU0RwQVJtZ1g1LXlSal9KaHdJMHdIc09QSEpmdnNBVlFQYnpuYVVkOHdONG80bnp3VFIzSTRkWlNQTFVPZnNCTmowbGRnSS0xVF9acUJKRDlpWUNUc3JrM3kzaHlYeHdsUQ?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQUZxNkVSN203d0Z3UU9pRXVCYzBXS2VPOG1fRl9FbVBLa3ZwdTVZREJ4SjA1UV92bzRiVTZmUGI2OENyUWdSb1VqOVkxYUJ2RGQ1STBveF9pTk1yMHplU1F1Nzd0cGkwZGtLekpQUnVZaVZSSlRTbkhHckNWVXZ0bTJic1lmRTA?oc=5",
         "published": "Sat, 05 Dec 2026 17:01:02 GMT",
         "category": "発言"
       }
