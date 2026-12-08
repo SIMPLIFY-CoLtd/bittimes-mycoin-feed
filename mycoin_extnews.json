@@ -1,79 +1,53 @@
 {
-  "generated_at": "2026-12-08T04:11:05+00:00",
+  "generated_at": "2026-12-08T18:01:17+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコインの過去3度の大型アップグレード、2028年のSHRINCsは量子リスク対策となるか",
-        "title_en": "Bitcoin Had 3 Major Upgrades Before: Can SHRINCS Tackle Quantum Risk in 2028?",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWV9hWjFuME51Tlpjc0ZueXRxVlFDT3cwV0diZVBnNWZlUmFHbjhxenJBOW5sUlNWdU42SExfUVBBRW1ZdDFDcEExUU5sZDFfeDhpNjNvZXBzLWJTNy16Y0piQmdrLXB0QXRYQ00tdi1ON0VaZ1JHaXBuUW9lOXpYWU1OWklnSTVjaWwyZC1sTlByRm83bWpqWQ?oc=5",
-        "published": "Tue, 08 Dec 2026 03:00:00 GMT",
+        "source": "Decrypt",
+        "title_ja": "ビットコイン、ETF流入で反発、ANT10月の仮想通貨休場とETHロードマップ更新、ZECがPQ対応",
+        "title_en": "BTC Rebounds on ETF Inflows, ANT’s October Crypto Break & ETH’s Roadmap Update and ZEC Goes PQ",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV29QNDk1clZ6aWx4VWhKWEM3UzJkM1pwNTlIbi1TSm14VC0zczhLcVpNODVidkJtLUM1TmRaY1U4MmxwSW1TWS1EWEc5V0diLW0tWWFhUExCX2V6SG9GTEh3Q09FdTQwNnhtUW5sc0lkVVlDaDdfV2dWX2hBeXkyMW9zU05YNFZkeE5MZTZyTFpHSW1aY1pUMEVuZHFYeXp1UkRjdEV2Rktoem1BUHhSOEJDQldOeFZZMXY0TDJnMFdVeHpYQzlmdWQzMGtsbzFIOTBn?oc=5",
+        "published": "Tue, 08 Dec 2026 17:08:38 GMT",
         "category": "その他"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコイン開発者が新たなセキュリティアップグレードを提案、暗号化への懸念が市場を揺さぶる",
-        "title_en": "Bitcoin developers propose new security upgrade as cryptography fears rock markets",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNTXhIY0xwQTVEQjU2RmtPVkhDVkZMSFhhZUl5aDM5bjVYRHMxa3lrNGYyT3RrVjlpRE9ELVVDeEFqeGMwS3k0dXBTQ2g0eUNvREQzNHBSNUx3NHFsOVJOZWZzdk9yRkpjRi1WTkNMbXFlMzBzMG92dnlZU2t6dGZhcDlhWVU1dnhIeDBNekdoWTlVRmE4bnFHMzFTSmc5V3JjZWhQZlJyRVc3N1FWRHQ1YUNQTFEyMF9NNXAtYTV1TlRVckpXZWdLaG9n?oc=5",
-        "published": "Tue, 08 Dec 2026 01:27:00 GMT",
+        "source": "Bloomberg",
+        "title_ja": "ビットコイン68%急落、過去の弱気相場と異なる様相－AIが新たな脅威に",
+        "title_en": "ビットコイン68%急落、過去の弱気相場と異なる様相－AIが新たな脅威に",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTTZFTHl1bUJ6VU52b1pPZkVpY291X1pmWTlnNzE2UTZqeEpxcUFEcm5wWF9aLVpscEZXSzJzYlVlTmpvYVVGWGJYazhpR3hIeUpScm4yLW8xeWxLWXI1OUNxR194a0Q0UFN6S3BaLXFqNXg2NTc2aV9LVmxCcHBEbF9UTFJNLWttbmtMVVd3?oc=5",
+        "published": "Tue, 08 Dec 2026 16:20:52 GMT",
         "category": "その他"
       }
     ],
     "ETH": [
       {
+        "source": "The Block",
+        "title_ja": "Ethena、ビットコイン・イーサリアム・金を担保にUSDT貸付へ、テザーが投資計画",
+        "title_en": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWUlHWEd1M1YxWF9pUWc4dXJaMkhrV1o4ZnJyVjhoRF9QcVE3U1U4Z2k4M2prZTVaUEp4NWlCblVJM1ZoMmFwVXpSaE1QbGh2TDVIdTZxR0E4bW5VM3BiS1JoY2tSME9jQ0g4WGl0MUd3SHlZbDlydU8xMDgwNGtabGU1VWFVN2lFdzNxd2JPamlzOS1kbVRlYWZiVjVXT2E4S2loUkJjMk9jNkhodmZweGc4MkdJNUdzZUExX1BVZ20xcXQ4Nm1mUE9QMDEtUQ?oc=5",
+        "published": "Tue, 08 Dec 2026 14:43:00 GMT",
+        "category": "提携"
+      },
+      {
         "source": "CoinDesk",
-        "title_ja": "イーサリアム財団、Tornado Cashユーザーに資金引き出しを警告、4億ドルが残存",
+        "title_ja": "イーサリアム財団、Tornado Cashユーザーに資金引き出しを警告、4億ドル残存",
         "title_en": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
         "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekROa29rU3g4MWxvTjdXWk9CX00yTUI4eUw5b3YtbjVFT29vVnBWQi0zSWppUE0tLUk2MURpTTNYQVVjN2VOdU84TXcweG9OVFltUTBVekJjYktEd2kxMVkyNFZMTWZxdHFNc3R4VmNxbFRIeV9VZHRGMk1FYWNPaUxGZno4MEV5SEFPb082Mk5Wd0s4bWdya0h1TjY4aEZqNW40TGJ5bkNWVzRYblRZNVBqc3ViNjJ6dGFQYnNhaHkyZmRobFhGd1h3?oc=5",
         "published": "Tue, 08 Dec 2026 04:02:00 GMT",
         "category": "規制"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "トム・リー、量子クラッシュの中でイーサリアム下落を買い付け『撃って、狙ってを実行』",
-        "title_en": "'Fire, Ready, Aim': Tom Lee Buys the Ethereum Dip Through the Quantum Crash",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUHBYd3BqMXM2R3NkRW9sWnRMMTNiX2JpS3BGYXFTUnVPdFlXYXZOSWMwV3plMDNyMVdGbFN3MGpkajl0TWhRbVdlN3ZObE1KMVJoNmlvaENhNFBzUWMtS3EtcktMakotUHh6ZktuNDA2Vkp3bXlfWm9pQmhuM29STjA3ZUMzQmhOZ081aEhJbXE?oc=5",
-        "published": "Mon, 07 Dec 2026 16:25:06 GMT",
-        "category": "発言"
       }
     ],
-    "XRP": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "リップルはSWIFTに挑戦できるか、銀行がXRPを保有する必要なく",
-        "title_en": "Could Ripple Challenge SWIFT Without Banks Needing to Hold XRP?",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPM2N2LVJlRmNHaUUwS1F5UEJ2R0p1YlR5Z0hsbHRiQVQwQzNxNXFXWW1zMkZsME1WSzJTSHRKbk1XbFFZLUdISkp0OVdVRUhJalJ0dmQ2bkJobktRa29yRlNXSjdTaEFZR210cGs3SUdob2FGNTh4Y0hYU2RtMHNmbUlBMmw0UXhjQ3FKQ0lfNnZkWHlNVkpDM25YdEYtdG5OcFVr?oc=5",
-        "published": "Mon, 07 Dec 2026 19:39:18 GMT",
-        "category": "採用"
-      },
-      {
-        "source": "CoinDesk",
-        "title_ja": "XRP Ledger、ネットワーク再起動なしに量子耐性セキュリティをテスト",
-        "title_en": "Ripple news: XRP Ledger tests quantum-safe security without restarting its network",
-        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZG11WEN0dEJMbFlIM3hFdE1fV1FSczhPVkgydUlKTFgtbG9kWlZRdXdsRlA3NWcxUGpYWF9ZSXRJZE8wOG5GV0ItZXhFU2FYUE5Ib2czUV9DR2RBTjktckZlOTVMNlhpN2F1NjN2cm44Y01rdjhvZFlodGxFMTBYR2g5RDBkdVVSNFl2dEFHTVQ1TWg2Qi1oRWV3TkVuQ3FlWUNhcUd4WEZ0d2tMRUNF?oc=5",
-        "published": "Mon, 07 Dec 2026 05:02:08 GMT",
-        "category": "その他"
-      }
-    ],
-    "SOL": [
-      {
-        "source": "The Block",
-        "title_ja": "DeFi開発がソラナの買い越しを13週連続に延長、DFDV株は下落",
-        "title_en": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxObkJ6ckVlZmdNa1hLcjhWdVhFdVoyb0hnOEtOY0JvSG0yalNDY04wTlQwc3BkVDFHaVBLUUE1WmZZTmxIV2FEWnBpYWlYS0c5dUxxMUtWMDE3VjhxWFpqd19WX1NpU1BYX0pVQUdkTGR3RmVHNXlNOW9SRXhyWF9GZ1NndnFtZHdqRmdDNjQ2bDBhSkIxWllFZE5aVzdtMFBsZ0U0Vzd4RUVPVWdneFhQRTNGSWp1SlBfbVRMNmlPclpPeF9qTlE?oc=5",
-        "published": "Mon, 07 Dec 2026 18:40:00 GMT",
-        "category": "大口"
-      }
-    ],
+    "XRP": [],
+    "SOL": [],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
     "LINK": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "チェーンリンク、量子耐性セキュリティを最優先、2027年ロールアウト予定",
+        "title_ja": "Chainlink、ポスト量子暗号セキュリティを最優先、2027年にロールアウト予定",
         "title_en": "Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQejJ3MGk2RUZDdDNKWUxldkhQU21TSEkyNFVHY2pIWFlFMVpGUEpLU3RIemVmNkQxeWE0LXlhSG5qWTdIRDE3NnF0TldlRzhsV196cm8xbUZKX0pzd0tRN096U09HelpCZnRER2NIX0F6OENxTGcwLU9xOGhyZzl2UnVQZlFaQmI5VC0xWmwzc2Jyd1pWM0J5TWVSRTBpQjAzZW5rVg?oc=5",
         "published": "Tue, 08 Dec 2026 00:22:00 GMT",
