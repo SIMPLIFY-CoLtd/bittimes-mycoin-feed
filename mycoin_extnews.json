@@ -1,59 +1,68 @@
 {
-  "generated_at": "2026-12-08T18:01:17+00:00",
+  "generated_at": "2026-12-09T05:27:55+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Decrypt",
-        "title_ja": "ビットコイン、ETF流入で反発、ANT10月の仮想通貨休場とETHロードマップ更新、ZECがPQ対応",
-        "title_en": "BTC Rebounds on ETF Inflows, ANT’s October Crypto Break & ETH’s Roadmap Update and ZEC Goes PQ",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNV29QNDk1clZ6aWx4VWhKWEM3UzJkM1pwNTlIbi1TSm14VC0zczhLcVpNODVidkJtLUM1TmRaY1U4MmxwSW1TWS1EWEc5V0diLW0tWWFhUExCX2V6SG9GTEh3Q09FdTQwNnhtUW5sc0lkVVlDaDdfV2dWX2hBeXkyMW9zU05YNFZkeE5MZTZyTFpHSW1aY1pUMEVuZHFYeXp1UkRjdEV2Rktoem1BUHhSOEJDQldOeFZZMXY0TDJnMFdVeHpYQzlmdWQzMGtsbzFIOTBn?oc=5",
-        "published": "Tue, 08 Dec 2026 17:08:38 GMT",
+        "source": "CoinDesk",
+        "title_ja": "50 BTC移動がPolymarketの2,100万ドル「サトシがビットコイン移動」ベットに関する紛争を引き起こす",
+        "title_en": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUcteUNPN2g2TEw2V1hYeWotX1ZDdmJSOV9GMHpmam0zak4yZ3VkMHRfdWdiU3JOYi01dHJnWkpMZ0ZMQXpSZXdsQkFncFZPZDNza0QzZEIybi0taDFDaVFEdVRzUTU0RGdvZjBFMmRnVXM3SVY4aU9WbnpoV2MtU29rc0xwT0c0eVhleEtLUmJKM2RXeUdYM0pzT2IyelAwQjJkbmQ2ZXN0b1ZUN3RPNndEWG1ZSkNvcVNyVi0tSUlIS2t6MUxfM3BvYnlkcFJPRVBNaW9meF8?oc=5",
+        "published": "Wed, 09 Dec 2026 04:14:00 GMT",
         "category": "その他"
       },
       {
-        "source": "Bloomberg",
-        "title_ja": "ビットコイン68%急落、過去の弱気相場と異なる様相－AIが新たな脅威に",
-        "title_en": "ビットコイン68%急落、過去の弱気相場と異なる様相－AIが新たな脅威に",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQTTZFTHl1bUJ6VU52b1pPZkVpY291X1pmWTlnNzE2UTZqeEpxcUFEcm5wWF9aLVpscEZXSzJzYlVlTmpvYVVGWGJYazhpR3hIeUpScm4yLW8xeWxLWXI1OUNxR194a0Q0UFN6S3BaLXFqNXg2NTc2aV9LVmxCcHBEbF9UTFJNLWttbmtMVVd3?oc=5",
-        "published": "Tue, 08 Dec 2026 16:20:52 GMT",
-        "category": "その他"
+        "source": "The Block",
+        "title_ja": "ゲームストップが3,858 BTCを1枚8万5,200ドルで売却し、ビットコイン保有を清算",
+        "title_en": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5",
+        "published": "Wed, 09 Dec 2026 04:14:00 GMT",
+        "category": "大口"
       }
     ],
     "ETH": [
       {
         "source": "The Block",
-        "title_ja": "Ethena、ビットコイン・イーサリアム・金を担保にUSDT貸付へ、テザーが投資計画",
+        "title_ja": "Ethenaがテザーの支援でビットコイン、イーサリアム、ゴールドを担保にUSDTの貸出を開始",
         "title_en": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
         "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWUlHWEd1M1YxWF9pUWc4dXJaMkhrV1o4ZnJyVjhoRF9QcVE3U1U4Z2k4M2prZTVaUEp4NWlCblVJM1ZoMmFwVXpSaE1QbGh2TDVIdTZxR0E4bW5VM3BiS1JoY2tSME9jQ0g4WGl0MUd3SHlZbDlydU8xMDgwNGtabGU1VWFVN2lFdzNxd2JPamlzOS1kbVRlYWZiVjVXT2E4S2loUkJjMk9jNkhodmZweGc4MkdJNUdzZUExX1BVZ20xcXQ4Nm1mUE9QMDEtUQ?oc=5",
         "published": "Tue, 08 Dec 2026 14:43:00 GMT",
         "category": "提携"
+      }
+    ],
+    "XRP": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "XRPに量子コンピュータ対策がある、ただし実績改善が必要",
+        "title_en": "XRP Has a Quantum Plan. It Still Needs a Better Track Record.",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnVudGhNRkdnMHp1R1Vad1hIaHdlZC1RZTkxVlUyaWxYMW0wMFJsQ1VtcHItcm9lMWUxVDF5UDVQVHhiMXp5SmQ0amI0TzN5UkJjemZOREdQY1VieXo0MmZhbXJ2RXhqTERvS2dvRTJIdE5tVFhGU0dWODJmLUp3Q1FIb0ZKSHhXcVpHT0ZFbTYzaEhCU1ZwYw?oc=5",
+        "published": "Wed, 09 Dec 2026 04:40:00 GMT",
+        "category": "その他"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "イーサリアム財団、Tornado Cashユーザーに資金引き出しを警告、4億ドル残存",
-        "title_en": "Ethereum Foundation warns Tornado Cash users to withdraw funds, but $400 million remains",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOekROa29rU3g4MWxvTjdXWk9CX00yTUI4eUw5b3YtbjVFT29vVnBWQi0zSWppUE0tLUk2MURpTTNYQVVjN2VOdU84TXcweG9OVFltUTBVekJjYktEd2kxMVkyNFZMTWZxdHFNc3R4VmNxbFRIeV9VZHRGMk1FYWNPaUxGZno4MEV5SEFPb082Mk5Wd0s4bWdya0h1TjY4aEZqNW40TGJ5bkNWVzRYblRZNVBqc3ViNjJ6dGFQYnNhaHkyZmRobFhGd1h3?oc=5",
-        "published": "Tue, 08 Dec 2026 04:02:00 GMT",
-        "category": "規制"
-      }
-    ],
-    "XRP": [],
-    "SOL": [],
-    "ADA": [],
-    "DOGE": [],
-    "SUI": [],
-    "LINK": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "Chainlink、ポスト量子暗号セキュリティを最優先、2027年にロールアウト予定",
-        "title_en": "Chainlink Makes Post-Quantum Security a Top Priority, Plans 2027 Rollout",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQejJ3MGk2RUZDdDNKWUxldkhQU21TSEkyNFVHY2pIWFlFMVpGUEpLU3RIemVmNkQxeWE0LXlhSG5qWTdIRDE3NnF0TldlRzhsV196cm8xbUZKX0pzd0tRN096U09HelpCZnRER2NIX0F6OENxTGcwLU9xOGhyZzl2UnVQZlFaQmI5VC0xWmwzc2Jyd1pWM0J5TWVSRTBpQjAzZW5rVg?oc=5",
-        "published": "Tue, 08 Dec 2026 00:22:00 GMT",
+        "title_ja": "XRP Ledgerの耐量子化対策が5日間で3つ目の署名方式に拡大",
+        "title_en": "XRP Ledger's quantum-security push reaches third signature system in five days",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS09kSlI1dVVnUnFNSmp5dkFRLVVSQlliWDVteDFYVnZnUFg5bUJTVUxVQWZINUJDRWxYclR1UE9qMTVjZTV0SWFnd2FUc2VielFhb3lPOGVVV1pPdGUyRUFoRURQRTZTS1U0Tm5oel9NYk1OYXptZVJVUEk2WjJ2a0d3WHd6bzNyWXA2ZWRURHZPMWhDYmd1WnBpak0tVGdmZ0NzQzVUbGZZTlhwclJUejhFMzNJRFVlMnhn?oc=5",
+        "published": "Tue, 08 Dec 2026 11:39:43 GMT",
         "category": "その他"
       }
     ],
+    "SOL": [
+      {
+        "source": "The Block",
+        "title_ja": "ソラナは耐量子化セキュリティの期限を達成する見通し、Anza CEOが発表",
+        "title_en": "Solana on track to 'smash' its post-quantum security deadlines, Anza CEO says",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWNVenlIYnE3YnMyNmxNSWZIeUpzNGVYeDBILS00enBtZzdVUk8ycGRJRWFtSGMzRC1uVjlTV1Rmd203OEZmMThfR0JvQlc2N0trMnBJQmUzRTFsUVhHaFVFWVI0MUR3d0tVblhWd1B2SmdZSFUyQWxWdUQySHhVWWkzUVhHY1QwYVJYMXA4OTRkcFRPRFNRc0sySmxET29EQk1NY21mZmpwWEliQVdDVWZhU1h6TlJNUEVocHlRbw?oc=5",
+        "published": "Tue, 08 Dec 2026 18:56:00 GMT",
+        "category": "その他"
+      }
+    ],
+    "ADA": [],
+    "DOGE": [],
+    "SUI": [],
+    "LINK": [],
     "SHIB": [],
     "AVAX": []
   }
