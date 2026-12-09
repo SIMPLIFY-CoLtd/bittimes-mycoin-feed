@@ -1,62 +1,70 @@
 {
-  "generated_at": "2026-12-09T05:27:55+00:00",
+  "generated_at": "2026-12-09T20:30:06+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "50 BTC移動がPolymarketの2,100万ドル「サトシがビットコイン移動」ベットに関する紛争を引き起こす",
-        "title_en": "How a 50 BTC transfer sparked a dispute over Polymarket's $21 million 'Satoshi moves bitcoin' bet",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOTUcteUNPN2g2TEw2V1hYeWotX1ZDdmJSOV9GMHpmam0zak4yZ3VkMHRfdWdiU3JOYi01dHJnWkpMZ0ZMQXpSZXdsQkFncFZPZDNza0QzZEIybi0taDFDaVFEdVRzUTU0RGdvZjBFMmRnVXM3SVY4aU9WbnpoV2MtU29rc0xwT0c0eVhleEtLUmJKM2RXeUdYM0pzT2IyelAwQjJkbmQ2ZXN0b1ZUN3RPNndEWG1ZSkNvcVNyVi0tSUlIS2t6MUxfM3BvYnlkcFJPRVBNaW9meF8?oc=5",
-        "published": "Wed, 09 Dec 2026 04:14:00 GMT",
-        "category": "その他"
+        "source": "The Block",
+        "title_ja": "ビットコイン・イーサリアムが上昇分を縮小、FRBが利上げ実施（トランプ大統領の利下げ要求にもかかわらず）",
+        "title_en": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2NiSFhhMmgtY01SMExrMnU5QUJxMUwzZUJ5czU2Q3Y1TjQ0eFREUkZnR0ZhbzVsUGNUYXlXWmRYaU1tSmdBUFhrX0daTUVqY0xQQWwxeXgxbE1nenpTeXVKTE9xSXQ3YzFoZl94MVRUdWxwOUV6ZGFkLWV6aTliX0NDVmozNkY3SnVEd1hnanRYR213c21IaUprUjM1TklEV2VFaDNld1JVN3pJdTh4QnN2WlRhOXVfdGlqUUUwUGpnTF9uTmsw?oc=5",
+        "published": "Wed, 09 Dec 2026 20:23:00 GMT",
+        "category": "マクロ"
       },
       {
-        "source": "The Block",
-        "title_ja": "ゲームストップが3,858 BTCを1枚8万5,200ドルで売却し、ビットコイン保有を清算",
-        "title_en": "GameStop empties bitcoin treasury, selling 3,858 BTC at $85,200 per coin",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPUi1TN2FhdXRxc2hDU0hiMEV0ZFA1MjlnZWZiWTJkUkFfbS1wTG1pc3N1WVRDNXp0Q0FNR0xnLXJJLUFubXZSZC1mV0s5N0tqd0U5WTMxUFpBSEFBYWxtSU14YWxfYWdRMlVBMHZiRW5XTzZZbndRSW5DazZ2cEt3X0toRk5Mc3hINElCUThRLTg?oc=5",
-        "published": "Wed, 09 Dec 2026 04:14:00 GMT",
+        "source": "Bloomberg",
+        "title_ja": "ビットコインが回復基調、企業売却が暗号資産相場に重し",
+        "title_en": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUw1cUd3RUZuV2R4bjNNRmRFLVhfTmRiXzZQd3VXUWF0Q2NUS19ndE56ak1fbXp6QmNqZEpaaXdMWXRTeU1HU2Fla3hhdHJVaUlhTEU4RW5qeldRUFZjZE1mblNGRUtnVi1pRXVPX2ZJSV96WlVfdXpVUGxQRlM2T1FlRllBVVZwSS1PVXowOFBkd1N0TGJETk9nSkJDWVJJY1VXaERyMlZyMTc5dEwweEZ1RUdiZw?oc=5",
+        "published": "Wed, 09 Dec 2026 19:37:11 GMT",
         "category": "大口"
       }
     ],
     "ETH": [
       {
         "source": "The Block",
-        "title_ja": "Ethenaがテザーの支援でビットコイン、イーサリアム、ゴールドを担保にUSDTの貸出を開始",
-        "title_en": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNWUlHWEd1M1YxWF9pUWc4dXJaMkhrV1o4ZnJyVjhoRF9QcVE3U1U4Z2k4M2prZTVaUEp4NWlCblVJM1ZoMmFwVXpSaE1QbGh2TDVIdTZxR0E4bW5VM3BiS1JoY2tSME9jQ0g4WGl0MUd3SHlZbDlydU8xMDgwNGtabGU1VWFVN2lFdzNxd2JPamlzOS1kbVRlYWZiVjVXT2E4S2loUkJjMk9jNkhodmZweGc4MkdJNUdzZUExX1BVZ20xcXQ4Nm1mUE9QMDEtUQ?oc=5",
-        "published": "Tue, 08 Dec 2026 14:43:00 GMT",
-        "category": "提携"
+        "title_ja": "ビットコイン・イーサリアムが上昇分を縮小、FRBが利上げ実施（トランプ大統領の利下げ要求にもかかわらず）",
+        "title_en": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2NiSFhhMmgtY01SMExrMnU5QUJxMUwzZUJ5czU2Q3Y1TjQ0eFREUkZnR0ZhbzVsUGNUYXlXWmRYaU1tSmdBUFhrX0daTUVqY0xQQWwxeXgxbE1nenpTeXVKTE9xSXQ3YzFoZl94MVRUdWxwOUV6ZGFkLWV6aTliX0NDVmozNkY3SnVEd1hnanRYR213c21IaUprUjM1TklEV2VFaDNld1JVN3pJdTh4QnN2WlRhOXVfdGlqUUUwUGpnTF9uTmsw?oc=5",
+        "published": "Wed, 09 Dec 2026 20:23:00 GMT",
+        "category": "マクロ"
       }
     ],
     "XRP": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "XRPに量子コンピュータ対策がある、ただし実績改善が必要",
-        "title_en": "XRP Has a Quantum Plan. It Still Needs a Better Track Record.",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnVudGhNRkdnMHp1R1Vad1hIaHdlZC1RZTkxVlUyaWxYMW0wMFJsQ1VtcHItcm9lMWUxVDF5UDVQVHhiMXp5SmQ0amI0TzN5UkJjemZOREdQY1VieXo0MmZhbXJ2RXhqTERvS2dvRTJIdE5tVFhGU0dWODJmLUp3Q1FIb0ZKSHhXcVpHT0ZFbTYzaEhCU1ZwYw?oc=5",
-        "published": "Wed, 09 Dec 2026 04:40:00 GMT",
-        "category": "その他"
+        "source": "Decrypt",
+        "title_ja": "Coinbase・Ripple・a16zを含む83社の暗号資産企業が耐量子化ロードマップを誓約",
+        "title_en": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjBSZ291eTY4RWR3ODd6ODJtWk00V3VTWjY5MXBOTFN2VTdPR2tzUVNUSzROcjRkLVlfWGFhTWU2c3N2T0xrRjNLR3ZNZ0dqckwyQ2p5SXRqZ1BNcllndUlpYVZpRGxtVjlyTmdxREJqNW9zS3U0NEdnMldIQTZFUFhXMHg2MHhhWTlfbnB6a0hWM3lLMWlyU0twaGZ5R0R2ajdOUjNB?oc=5",
+        "published": "Wed, 09 Dec 2026 19:28:03 GMT",
+        "category": "提携"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "XRP Ledgerの耐量子化対策が5日間で3つ目の署名方式に拡大",
-        "title_en": "XRP Ledger's quantum-security push reaches third signature system in five days",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPS09kSlI1dVVnUnFNSmp5dkFRLVVSQlliWDVteDFYVnZnUFg5bUJTVUxVQWZINUJDRWxYclR1UE9qMTVjZTV0SWFnd2FUc2VielFhb3lPOGVVV1pPdGUyRUFoRURQRTZTS1U0Tm5oel9NYk1OYXptZVJVUEk2WjJ2a0d3WHd6bzNyWXA2ZWRURHZPMWhDYmd1WnBpak0tVGdmZ0NzQzVUbGZZTlhwclJUejhFMzNJRFVlMnhn?oc=5",
-        "published": "Tue, 08 Dec 2026 11:39:43 GMT",
-        "category": "その他"
+        "source": "The Block",
+        "title_ja": "Coinbase・Rippleほか81社が耐量子セキュリティへの対応を共同声明で約束",
+        "title_en": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSVVyWEVyTGhGWlhQcUI4Q0xoUGd5ZTRacXZfSHU3UURobTA2dmJIMEdyWlFYTzVkUm9OS0oxMmE3Zmh5YmN5R1B2NmhWb09KLUYzYkFJS0QwSlNfeE41NGY5SHZYbG9RZnpCVWttX2dJMmUtYkp6TjRjcHZ5NVRwR1R1b0UwblJRbHByY0FXZ0tWTldkTWY2dnV2YzUwQkZ3T2VDaUQ5Wk1xdmZnMURPRG53VlRSNEFhOEJQZkw4dXpZTmtPVlUyUlJMNA?oc=5",
+        "published": "Wed, 09 Dec 2026 19:27:00 GMT",
+        "category": "提携"
       }
     ],
     "SOL": [
       {
-        "source": "The Block",
-        "title_ja": "ソラナは耐量子化セキュリティの期限を達成する見通し、Anza CEOが発表",
-        "title_en": "Solana on track to 'smash' its post-quantum security deadlines, Anza CEO says",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNNWNVenlIYnE3YnMyNmxNSWZIeUpzNGVYeDBILS00enBtZzdVUk8ycGRJRWFtSGMzRC1uVjlTV1Rmd203OEZmMThfR0JvQlc2N0trMnBJQmUzRTFsUVhHaFVFWVI0MUR3d0tVblhWd1B2SmdZSFUyQWxWdUQySHhVWWkzUVhHY1QwYVJYMXA4OTRkcFRPRFNRc0sySmxET29EQk1NY21mZmpwWEliQVdDVWZhU1h6TlJNUEVocHlRbw?oc=5",
-        "published": "Tue, 08 Dec 2026 18:56:00 GMT",
-        "category": "その他"
+        "source": "Yahoo Finance",
+        "title_ja": "ソラナがCoinbase・マスターカード・Stripeを招集、60名規模の量子防御チームを組成",
+        "title_en": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHFZRHpIOW5EcUk3M2hZQ1NpMDVUSHh1cDlOMGF4UWZGMEQzSjdiOFQ5a252LW82YllxZ21EZ29GZUNic2JMZXgzX2RseDNqblJtLUpzTktJNkNMUFdEaXgtaFdEd2ExcXNxQnI3dUV1YkZLN3lJN0hESUtkR043UU9NTkxYWDNmcWpGUXV6aEdzcWprOGt0eWx5TjJ1bHowQmxveXFma2VhRzg?oc=5",
+        "published": "Wed, 09 Dec 2026 19:46:03 GMT",
+        "category": "提携"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "ソラナがマスターカード・Stripe・Coinbaseと協業、量子コンピューティング脅威への対策を推進",
+        "title_en": "Solana taps Mastercard, Stripe and Coinbase to prepare for quantum computing threats",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3ZyRFNSb2p6R191R0xjcnpOd0FSaG9iaFhjdmZrUDB3VVBvOWFLS3NOdTF3bWQ3UHAwWnpqZ3d1ME9QSVZEZnFCcUh3NFZ5Y0pjMlZNTW5qanM4Y1Qyd3llWmNpcWRmbTdGa04zc3MyM2NYSENPMHJtNXd6UFVIdTRyMWtXbnBLRkttYURRM2NzcGRvcUJuWkhtSk9haVpZeUI2NmE2SlZkaVJRVFFhaDF5cFlaTFlQSXdGYWJNTWFnbzdlR1NtTw?oc=5",
+        "published": "Wed, 09 Dec 2026 17:23:14 GMT",
+        "category": "提携"
       }
     ],
     "ADA": [],
