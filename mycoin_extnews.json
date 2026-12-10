@@ -1,48 +1,39 @@
 {
-  "generated_at": "2026-12-09T20:30:06+00:00",
+  "generated_at": "2026-12-10T09:20:21+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "The Block",
-        "title_ja": "ビットコイン・イーサリアムが上昇分を縮小、FRBが利上げ実施（トランプ大統領の利下げ要求にもかかわらず）",
-        "title_en": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2NiSFhhMmgtY01SMExrMnU5QUJxMUwzZUJ5czU2Q3Y1TjQ0eFREUkZnR0ZhbzVsUGNUYXlXWmRYaU1tSmdBUFhrX0daTUVqY0xQQWwxeXgxbE1nenpTeXVKTE9xSXQ3YzFoZl94MVRUdWxwOUV6ZGFkLWV6aTliX0NDVmozNkY3SnVEd1hnanRYR213c21IaUprUjM1TklEV2VFaDNld1JVN3pJdTh4QnN2WlRhOXVfdGlqUUUwUGpnTF9uTmsw?oc=5",
-        "published": "Wed, 09 Dec 2026 20:23:00 GMT",
-        "category": "マクロ"
+        "source": "CoinDesk",
+        "title_ja": "ルミス議員の新法案、量子フォーク後のビットコインETFのコイン処分を禁止",
+        "title_en": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2NVd3o2N0d4cGc0bENtRGFPX2hEWEFZeUtaa2dyQUR3VmttdzNMY245ZmNtdjdxZ1FOZXNmWGItUEM4TXRjSk5XT0RhaEFvOHpidmtDZDFZZWxKTWw2ZzNvQlFERnNISGdjYUt4enpuTW5NakExUENXWnZiOUhYVjZkZFZLcEdMQ1pkYkYyeXFSc2VER3RsVl9fbU5kWmFCSExrOEh0VGVhTy0zZVo3UHU3dzRvbndZTXg0ekZJRUM?oc=5",
+        "published": "Thu, 10 Dec 2026 05:55:04 GMT",
+        "category": "規制"
       },
       {
-        "source": "Bloomberg",
-        "title_ja": "ビットコインが回復基調、企業売却が暗号資産相場に重し",
-        "title_en": "Bitcoin Regains Ground While Corporate Sales Weigh on Crypto",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRUw1cUd3RUZuV2R4bjNNRmRFLVhfTmRiXzZQd3VXUWF0Q2NUS19ndE56ak1fbXp6QmNqZEpaaXdMWXRTeU1HU2Fla3hhdHJVaUlhTEU4RW5qeldRUFZjZE1mblNGRUtnVi1pRXVPX2ZJSV96WlVfdXpVUGxQRlM2T1FlRllBVVZwSS1PVXowOFBkd1N0TGJETk9nSkJDWVJJY1VXaERyMlZyMTc5dEwweEZ1RUdiZw?oc=5",
-        "published": "Wed, 09 Dec 2026 19:37:11 GMT",
-        "category": "大口"
+        "source": "CoinDesk",
+        "title_ja": "量子フォーク後の保有コイン処分をビットコインETFに禁じるルミス氏の新法案",
+        "title_en": "量子フォーク後の保有コイン処分をビットコインETFに禁じる ルミス氏の新法案",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjdtem9wYVBaSnN1RlI1Skh5R05YOVh6QUdoREFIaEgzTmNvcC1JazhnTllWYzVMQ185V0J0bEphTDFqUE9SbXFKZTNpMWMyYUxBdVNrNHI4a2JhVndzQkdTS3JoMGo1YW1Ydl83QVZraDB5a2xlUUp2bnVZbG8zUDN1X3NLWUhnUmNYamRoTWpIMzllMndXenZ2U3hndWVlTEpKbDNkbDZQLUlZdDFYY1dkc1VYZkxRLXA2UGdCeEE2NkVI?oc=5",
+        "published": "Thu, 10 Dec 2026 05:55:04 GMT",
+        "category": "規制"
       }
     ],
-    "ETH": [
-      {
-        "source": "The Block",
-        "title_ja": "ビットコイン・イーサリアムが上昇分を縮小、FRBが利上げ実施（トランプ大統領の利下げ要求にもかかわらず）",
-        "title_en": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZ2NiSFhhMmgtY01SMExrMnU5QUJxMUwzZUJ5czU2Q3Y1TjQ0eFREUkZnR0ZhbzVsUGNUYXlXWmRYaU1tSmdBUFhrX0daTUVqY0xQQWwxeXgxbE1nenpTeXVKTE9xSXQ3YzFoZl94MVRUdWxwOUV6ZGFkLWV6aTliX0NDVmozNkY3SnVEd1hnanRYR213c21IaUprUjM1TklEV2VFaDNld1JVN3pJdTh4QnN2WlRhOXVfdGlqUUUwUGpnTF9uTmsw?oc=5",
-        "published": "Wed, 09 Dec 2026 20:23:00 GMT",
-        "category": "マクロ"
-      }
-    ],
+    "ETH": [],
     "XRP": [
       {
         "source": "Decrypt",
-        "title_ja": "Coinbase・Ripple・a16zを含む83社の暗号資産企業が耐量子化ロードマップを誓約",
+        "title_ja": "Coinbase、Ripple、a16zを含む83社の暗号企業が量子対策ロードマップへの参加を表明",
         "title_en": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjBSZ291eTY4RWR3ODd6ODJtWk00V3VTWjY5MXBOTFN2VTdPR2tzUVNUSzROcjRkLVlfWGFhTWU2c3N2T0xrRjNLR3ZNZ0dqckwyQ2p5SXRqZ1BNcllndUlpYVZpRGxtVjlyTmdxREJqNW9zS3U0NEdnMldIQTZFUFhXMHg2MHhhWTlfbnB6a0hWM3lLMWlyU0twaGZ5R0R2ajdOUjNB?oc=5",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd0h2NXFYVVVUUkdGNWN1UUstcXI4U2RRRWR3aUVkald0T1pEMW5ubTdVWVFpbUpuNW1iaDFZRHoxY1k4Mnlpa3FiRUdDanE1QldiYVZ1YW03MDJ3eklNSE94RXVYenZWd201UjE1Sl9XYzB0bS1sTWs2UkZMRGQtX2JwUFpmVnVZUk00ckdXckpTekhINjF0WExwVkhXTkI3YWdsTWN3Yw?oc=5",
         "published": "Wed, 09 Dec 2026 19:28:03 GMT",
         "category": "提携"
       },
       {
         "source": "The Block",
-        "title_ja": "Coinbase・Rippleほか81社が耐量子セキュリティへの対応を共同声明で約束",
+        "title_ja": "Coinbase、Rippleと82社が共同書簡で量子耐性セキュリティへのコミットを表明",
         "title_en": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
         "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSVVyWEVyTGhGWlhQcUI4Q0xoUGd5ZTRacXZfSHU3UURobTA2dmJIMEdyWlFYTzVkUm9OS0oxMmE3Zmh5YmN5R1B2NmhWb09KLUYzYkFJS0QwSlNfeE41NGY5SHZYbG9RZnpCVWttX2dJMmUtYkp6TjRjcHZ5NVRwR1R1b0UwblJRbHByY0FXZ0tWTldkTWY2dnV2YzUwQkZ3T2VDaUQ5Wk1xdmZnMURPRG53VlRSNEFhOEJQZkw4dXpZTmtPVlUyUlJMNA?oc=5",
         "published": "Wed, 09 Dec 2026 19:27:00 GMT",
@@ -52,7 +43,7 @@
     "SOL": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "ソラナがCoinbase・マスターカード・Stripeを招集、60名規模の量子防御チームを組成",
+        "title_ja": "Solana、CoinbaseとMastercard、Stripeを60人規模の量子防御チームに加える",
         "title_en": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHFZRHpIOW5EcUk3M2hZQ1NpMDVUSHh1cDlOMGF4UWZGMEQzSjdiOFQ5a252LW82YllxZ21EZ29GZUNic2JMZXgzX2RseDNqblJtLUpzTktJNkNMUFdEaXgtaFdEd2ExcXNxQnI3dUV1YkZLN3lJN0hESUtkR043UU9NTkxYWDNmcWpGUXV6aEdzcWprOGt0eWx5TjJ1bHowQmxveXFma2VhRzg?oc=5",
         "published": "Wed, 09 Dec 2026 19:46:03 GMT",
@@ -60,10 +51,10 @@
       },
       {
         "source": "CoinDesk",
-        "title_ja": "ソラナがマスターカード・Stripe・Coinbaseと協業、量子コンピューティング脅威への対策を推進",
+        "title_ja": "ソラナ、量子コンピューターの脅威に対応するためMastercard、Stripe、Coinbaseと連携",
         "title_en": "Solana taps Mastercard, Stripe and Coinbase to prepare for quantum computing threats",
         "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3ZyRFNSb2p6R191R0xjcnpOd0FSaG9iaFhjdmZrUDB3VVBvOWFLS3NOdTF3bWQ3UHAwWnpqZ3d1ME9QSVZEZnFCcUh3NFZ5Y0pjMlZNTW5qanM4Y1Qyd3llWmNpcWRmbTdGa04zc3MyM2NYSENPMHJtNXd6UFVIdTRyMWtXbnBLRkttYURRM2NzcGRvcUJuWkhtSk9haVpZeUI2NmE2SlZkaVJRVFFhaDF5cFlaTFlQSXdGYWJNTWFnbzdlR1NtTw?oc=5",
-        "published": "Wed, 09 Dec 2026 17:23:14 GMT",
+        "published": "Wed, 09 Dec 2026 18:33:05 GMT",
         "category": "提携"
       }
     ],
