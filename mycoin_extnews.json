@@ -1,68 +1,50 @@
 {
-  "generated_at": "2026-12-11T05:41:50+00:00",
+  "generated_at": "2026-12-11T23:11:21+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコイン利用者に警告、Ledger旧型ウォレットから資金移動を推奨──盗難事例報告",
-        "title_en": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05Ea2liZzZJUmljdHVWV3p1d2lmVXdONk4yQy1hU2FLaFZscHpGc2dfV2R2M2tuTm1pZUtzMjVTOHljT0M4ZHRfMm1VVVNuUkJyaU1ONVlxRll5d2R2c1pJZ2RvRWZLenZSYy1BSC1MSzIxdl9jZ0Z3ZHY4Nm95amJkWDZudXByNllwNVRlVjVHaU1xLU5rRlVWckxHaFJOSUZGcno2Nm9icXdnWWRVUFVUdWxKbmZ6SWZ6WlRIRk5obEFqYlk2QWRJdw?oc=5",
-        "published": "Fri, 11 Dec 2026 05:08:46 GMT",
-        "category": "ハッキング"
-      },
-      {
-        "source": "The Block",
-        "title_ja": "ビットコイン開発者が旧型Ledgerデバイスの緊急セキュリティ警告を発表──Taprootキー関連",
-        "title_en": "Bitcoin developer issues 'urgent security warning' on older Ledger devices involving Taproot keys",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjNtZl9DTGJ3OXRnWWtURGZWSFhySzF4TThRV0c1LURDanBONHYwakJvY09SUGZwRHQ5ckVjQVp4bmVlVlRIUnhlelRjM0txU1liX1lQVlUzU09Yc0ozSmYzZVV4S3RUUHhDRUZNUTJwNWx6UDRsZElIdXRadS1JUGhsbXhGR1M2ZXQ2bWxGeXNRWmJxMXJqUFJFV3ZhdE01ZjM4?oc=5",
-        "published": "Fri, 11 Dec 2026 03:06:00 GMT",
-        "category": "ハッキング"
-      }
-    ],
-    "ETH": [
-      {
-        "source": "The Block",
-        "title_ja": "イーサリアム、非重要アップグレードを棚上げ──量子耐性コンセンサス実現へ（ブテリン氏発言）",
-        "title_en": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZmZ6T1ZySXowMms1dWZoMzhXMmp0YXk4bmVldjI4UXJ2MktoSFp4dkhkR2hkYkVDTkZRYVN3ZkxzdDdyeFhyZ3lKSmNyb1p3ZkRaSVBPRlpfNENpSE1uTF9raU5iYUQxQ2pZaVM4NFI2ZEFwdFZhblUzMlZsVGJrQ3JuSnJYc3haMDlwS2hrTUtXYkp2Y1lnNU4xQmhYWTd5ZVM2QS1NVjVxQkF0ZHdWeVZIbU5GZGlSVG9oaFdDTkdsbVVRUWMxOUZ3cm1BTWxDekcw?oc=5",
-        "published": "Thu, 10 Dec 2026 18:41:00 GMT",
+        "source": "Forbes",
+        "title_ja": "イーロン・マスク氏が債務危機の警告、ビットコイン価格上昇のきっかけになる可能性",
+        "title_en": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom",
+        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
+        "published": "Fri, 11 Dec 2026 21:38:00 GMT",
         "category": "発言"
-      }
-    ],
-    "XRP": [
-      {
-        "source": "CoinDesk",
-        "title_ja": "日本SBI、XRP保有企業エバーノースで1億ドルの含み損",
-        "title_en": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2hOQ0dNdFZoV0dEdVdvOWlyYzhBRXpFcEgzUlEzdGx4Y1RvOXUxVEFsZXFxWHZfZHhPVXlWamR6bnFqYjZXZDA1ZkxJT3VsWklzdk5uS0QyenlQN01EN3RMUzV4NzgzS3BKUmFQbXFzRlVRS3hubXg1T0tsbXVkeTZRcklxdENqLWJSVTBTbVB3cDhGdGF5eXJuaW9sVklMTmtXc3JMdUw3Qm84WjdvTkU1TFJIVmNoeFE?oc=5",
-        "published": "Fri, 11 Dec 2026 05:31:40 GMT",
-        "category": "その他"
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "XRPを株式と同じ証券口座で保有できるようになる可能性",
-        "title_en": "Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks?",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVluaHhQZVBpaEdLRF9GZElhVWU4aXNEVDhhWExUbVdmLVRhekZ3N053aXRtN1hlVnE4ZUdEeU54TmRsNVJZNFM5bHlaWldrVVNKOWdjYno0bHZEYmRETG9BNDhxWmZlYTZIdzhWLXB2ZzlyWHVzaW9OalB1VnBHY04wZ2ktZW9MNk9KZ3NVQTNwckE?oc=5",
-        "published": "Thu, 10 Dec 2026 19:57:17 GMT",
-        "category": "規制"
+        "title_ja": "ビル・ゲーツ氏、ビットコインのセキュリティ上のリスクを警告",
+        "title_en": "Bill Gates warns Bitcoin's security is at risk",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVNpSjNBR3ktQTFIVmhMaWJsUzMtcjVUMzFSMkQ4M2p1d2l0bHNndU94dDV1RDl5b1JIRS1KbmRpZUJ1ZnpIVENaTG1oVTlReVhQcVpoa1JKOTMwNEk1WG55ejRTc1VUTWNjaGZTMHdGRVpvRlJSaktuUU5BbmFyRzNSZDFzTGRaODg1YndFSjdJWkdtNmN1eDdMaVctaEl6?oc=5",
+        "published": "Fri, 11 Dec 2026 19:32:41 GMT",
+        "category": "発言"
+      }
+    ],
+    "ETH": [],
+    "XRP": [
+      {
+        "source": "The Block",
+        "title_ja": "日本のSBI、XRP財務企業エバーノース保有株の価値が57%急落",
+        "title_en": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTZBSGZaZm1EWXZSOGhsd2MwRktFSXk2OUNDVlhfQlNHYkR4bDVwMXJjTHFWd3FNbEFtYVVITlF1bVNBQUJwbXcwbkJaaXRua1pEUEpudnFhdTBLTndyRVU3NzFyb3VrS1d4Vy1VT054YVB4bEtFQkhoblY2SEFmOUxuTG1iYVJCTEtVcnJqZGE?oc=5",
+        "published": "Fri, 11 Dec 2026 09:01:00 GMT",
+        "category": "大口"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "日本のSBI、XRP財務企業エバーノース保有株で約1億ドルの含み損",
+        "title_en": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2hOQ0dNdFZoV0dEdVdvOWlyYzhBRXpFcEgzUlEzdGx4Y1RvOXUxVEFsZXFxWHZfZHhPVXlWamR6bnFqYjZXZDA1ZkxJT3VsWklzdk5uS0QyenlQN01EN3RMUzV4NzgzS3BKUmFQbXFzRlVRS3hubXg1T0tsbXVkeTZRcklxdENqLWJSVTBTbVB3cDhGdGF5eXJuaW9sVklMTmtXc3JMdUw3Qm84WjdvTkU1TFJIVmNoeFE?oc=5",
+        "published": "Fri, 11 Dec 2026 05:31:40 GMT",
+        "category": "大口"
       }
     ],
     "SOL": [],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
-    "LINK": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "ChainlinkがAI搭載サービスをローンチ──予測市場決済の高速化を実現",
-        "title_en": "Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNE93YWNOTEZWSGxDdmhKcjYtaEFpWm5vWGp4VGs4cjNhRF9heG1fZjYycEMwV1VnN2Z6V1poQnpnYUVIVjU1RXBpVDgweVd3Vkp0VzhZY3A4bWR0bU9LX3ZZTFB0Y1pmT2lLb1IzS3VRRlV1TTZwU0ZEeW9RYmJRNHJWWGdtOFVaWWVmc3hvQll6b3FNcHFOanRxZ0V5MFlmSlE?oc=5",
-        "published": "Thu, 10 Dec 2026 18:01:00 GMT",
-        "category": "採用"
-      }
-    ],
+    "LINK": [],
     "SHIB": [],
     "AVAX": []
   }
