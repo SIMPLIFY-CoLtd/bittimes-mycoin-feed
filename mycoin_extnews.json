@@ -1,67 +1,68 @@
 {
-  "generated_at": "2026-12-10T09:20:21+00:00",
+  "generated_at": "2026-12-11T05:41:50+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
         "source": "CoinDesk",
-        "title_ja": "ルミス議員の新法案、量子フォーク後のビットコインETFのコイン処分を禁止",
-        "title_en": "New Lummis bill would bar bitcoin ETFs from ditching coins after a quantum fork",
-        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQc2NVd3o2N0d4cGc0bENtRGFPX2hEWEFZeUtaa2dyQUR3VmttdzNMY245ZmNtdjdxZ1FOZXNmWGItUEM4TXRjSk5XT0RhaEFvOHpidmtDZDFZZWxKTWw2ZzNvQlFERnNISGdjYUt4enpuTW5NakExUENXWnZiOUhYVjZkZFZLcEdMQ1pkYkYyeXFSc2VER3RsVl9fbU5kWmFCSExrOEh0VGVhTy0zZVo3UHU3dzRvbndZTXg0ekZJRUM?oc=5",
-        "published": "Thu, 10 Dec 2026 05:55:04 GMT",
-        "category": "規制"
-      },
-      {
-        "source": "CoinDesk",
-        "title_ja": "量子フォーク後の保有コイン処分をビットコインETFに禁じるルミス氏の新法案",
-        "title_en": "量子フォーク後の保有コイン処分をビットコインETFに禁じる ルミス氏の新法案",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNUjdtem9wYVBaSnN1RlI1Skh5R05YOVh6QUdoREFIaEgzTmNvcC1JazhnTllWYzVMQ185V0J0bEphTDFqUE9SbXFKZTNpMWMyYUxBdVNrNHI4a2JhVndzQkdTS3JoMGo1YW1Ydl83QVZraDB5a2xlUUp2bnVZbG8zUDN1X3NLWUhnUmNYamRoTWpIMzllMndXenZ2U3hndWVlTEpKbDNkbDZQLUlZdDFYY1dkc1VYZkxRLXA2UGdCeEE2NkVI?oc=5",
-        "published": "Thu, 10 Dec 2026 05:55:04 GMT",
-        "category": "規制"
-      }
-    ],
-    "ETH": [],
-    "XRP": [
-      {
-        "source": "Decrypt",
-        "title_ja": "Coinbase、Ripple、a16zを含む83社の暗号企業が量子対策ロードマップへの参加を表明",
-        "title_en": "Coinbase, Ripple and a16z Among 83 Crypto Firms Pledging Post-Quantum Roadmaps",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQd0h2NXFYVVVUUkdGNWN1UUstcXI4U2RRRWR3aUVkald0T1pEMW5ubTdVWVFpbUpuNW1iaDFZRHoxY1k4Mnlpa3FiRUdDanE1QldiYVZ1YW03MDJ3eklNSE94RXVYenZWd201UjE1Sl9XYzB0bS1sTWs2UkZMRGQtX2JwUFpmVnVZUk00ckdXckpTekhINjF0WExwVkhXTkI3YWdsTWN3Yw?oc=5",
-        "published": "Wed, 09 Dec 2026 19:28:03 GMT",
-        "category": "提携"
+        "title_ja": "ビットコイン利用者に警告、Ledger旧型ウォレットから資金移動を推奨──盗難事例報告",
+        "title_en": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOS05Ea2liZzZJUmljdHVWV3p1d2lmVXdONk4yQy1hU2FLaFZscHpGc2dfV2R2M2tuTm1pZUtzMjVTOHljT0M4ZHRfMm1VVVNuUkJyaU1ONVlxRll5d2R2c1pJZ2RvRWZLenZSYy1BSC1MSzIxdl9jZ0Z3ZHY4Nm95amJkWDZudXByNllwNVRlVjVHaU1xLU5rRlVWckxHaFJOSUZGcno2Nm9icXdnWWRVUFVUdWxKbmZ6SWZ6WlRIRk5obEFqYlk2QWRJdw?oc=5",
+        "published": "Fri, 11 Dec 2026 05:08:46 GMT",
+        "category": "ハッキング"
       },
       {
         "source": "The Block",
-        "title_ja": "Coinbase、Rippleと82社が共同書簡で量子耐性セキュリティへのコミットを表明",
-        "title_en": "Coinbase, Ripple and 81 other crypto firms commit to post-quantum security in joint letter",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNSVVyWEVyTGhGWlhQcUI4Q0xoUGd5ZTRacXZfSHU3UURobTA2dmJIMEdyWlFYTzVkUm9OS0oxMmE3Zmh5YmN5R1B2NmhWb09KLUYzYkFJS0QwSlNfeE41NGY5SHZYbG9RZnpCVWttX2dJMmUtYkp6TjRjcHZ5NVRwR1R1b0UwblJRbHByY0FXZ0tWTldkTWY2dnV2YzUwQkZ3T2VDaUQ5Wk1xdmZnMURPRG53VlRSNEFhOEJQZkw4dXpZTmtPVlUyUlJMNA?oc=5",
-        "published": "Wed, 09 Dec 2026 19:27:00 GMT",
-        "category": "提携"
+        "title_ja": "ビットコイン開発者が旧型Ledgerデバイスの緊急セキュリティ警告を発表──Taprootキー関連",
+        "title_en": "Bitcoin developer issues 'urgent security warning' on older Ledger devices involving Taproot keys",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNjNtZl9DTGJ3OXRnWWtURGZWSFhySzF4TThRV0c1LURDanBONHYwakJvY09SUGZwRHQ5ckVjQVp4bmVlVlRIUnhlelRjM0txU1liX1lQVlUzU09Yc0ozSmYzZVV4S3RUUHhDRUZNUTJwNWx6UDRsZElIdXRadS1JUGhsbXhGR1M2ZXQ2bWxGeXNRWmJxMXJqUFJFV3ZhdE01ZjM4?oc=5",
+        "published": "Fri, 11 Dec 2026 03:06:00 GMT",
+        "category": "ハッキング"
       }
     ],
-    "SOL": [
+    "ETH": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "Solana、CoinbaseとMastercard、Stripeを60人規模の量子防御チームに加える",
-        "title_en": "Solana Recruits Coinbase, Mastercard and Stripe for a 60-Member Quantum Defense Squad",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaHFZRHpIOW5EcUk3M2hZQ1NpMDVUSHh1cDlOMGF4UWZGMEQzSjdiOFQ5a252LW82YllxZ21EZ29GZUNic2JMZXgzX2RseDNqblJtLUpzTktJNkNMUFdEaXgtaFdEd2ExcXNxQnI3dUV1YkZLN3lJN0hESUtkR043UU9NTkxYWDNmcWpGUXV6aEdzcWprOGt0eWx5TjJ1bHowQmxveXFma2VhRzg?oc=5",
-        "published": "Wed, 09 Dec 2026 19:46:03 GMT",
-        "category": "提携"
-      },
+        "source": "The Block",
+        "title_ja": "イーサリアム、非重要アップグレードを棚上げ──量子耐性コンセンサス実現へ（ブテリン氏発言）",
+        "title_en": "Ethereum shelves non-critical upgrades to race toward quantum-safe consensus, Buterin says",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZmZ6T1ZySXowMms1dWZoMzhXMmp0YXk4bmVldjI4UXJ2MktoSFp4dkhkR2hkYkVDTkZRYVN3ZkxzdDdyeFhyZ3lKSmNyb1p3ZkRaSVBPRlpfNENpSE1uTF9raU5iYUQxQ2pZaVM4NFI2ZEFwdFZhblUzMlZsVGJrQ3JuSnJYc3haMDlwS2hrTUtXYkp2Y1lnNU4xQmhYWTd5ZVM2QS1NVjVxQkF0ZHdWeVZIbU5GZGlSVG9oaFdDTkdsbVVRUWMxOUZ3cm1BTWxDekcw?oc=5",
+        "published": "Thu, 10 Dec 2026 18:41:00 GMT",
+        "category": "発言"
+      }
+    ],
+    "XRP": [
       {
         "source": "CoinDesk",
-        "title_ja": "ソラナ、量子コンピューターの脅威に対応するためMastercard、Stripe、Coinbaseと連携",
-        "title_en": "Solana taps Mastercard, Stripe and Coinbase to prepare for quantum computing threats",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPV3ZyRFNSb2p6R191R0xjcnpOd0FSaG9iaFhjdmZrUDB3VVBvOWFLS3NOdTF3bWQ3UHAwWnpqZ3d1ME9QSVZEZnFCcUh3NFZ5Y0pjMlZNTW5qanM4Y1Qyd3llWmNpcWRmbTdGa04zc3MyM2NYSENPMHJtNXd6UFVIdTRyMWtXbnBLRkttYURRM2NzcGRvcUJuWkhtSk9haVpZeUI2NmE2SlZkaVJRVFFhaDF5cFlaTFlQSXdGYWJNTWFnbzdlR1NtTw?oc=5",
-        "published": "Wed, 09 Dec 2026 18:33:05 GMT",
-        "category": "提携"
+        "title_ja": "日本SBI、XRP保有企業エバーノースで1億ドルの含み損",
+        "title_en": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2hOQ0dNdFZoV0dEdVdvOWlyYzhBRXpFcEgzUlEzdGx4Y1RvOXUxVEFsZXFxWHZfZHhPVXlWamR6bnFqYjZXZDA1ZkxJT3VsWklzdk5uS0QyenlQN01EN3RMUzV4NzgzS3BKUmFQbXFzRlVRS3hubXg1T0tsbXVkeTZRcklxdENqLWJSVTBTbVB3cDhGdGF5eXJuaW9sVklMTmtXc3JMdUw3Qm84WjdvTkU1TFJIVmNoeFE?oc=5",
+        "published": "Fri, 11 Dec 2026 05:31:40 GMT",
+        "category": "その他"
+      },
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "XRPを株式と同じ証券口座で保有できるようになる可能性",
+        "title_en": "Could You Soon Hold XRP in the Same Brokerage Account as Your Stocks?",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNdVluaHhQZVBpaEdLRF9GZElhVWU4aXNEVDhhWExUbVdmLVRhekZ3N053aXRtN1hlVnE4ZUdEeU54TmRsNVJZNFM5bHlaWldrVVNKOWdjYno0bHZEYmRETG9BNDhxWmZlYTZIdzhWLXB2ZzlyWHVzaW9OalB1VnBHY04wZ2ktZW9MNk9KZ3NVQTNwckE?oc=5",
+        "published": "Thu, 10 Dec 2026 19:57:17 GMT",
+        "category": "規制"
       }
     ],
+    "SOL": [],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
-    "LINK": [],
+    "LINK": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "ChainlinkがAI搭載サービスをローンチ──予測市場決済の高速化を実現",
+        "title_en": "Chainlink Launches AI-Backed Service to Settle Prediction Markets Faster",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNE93YWNOTEZWSGxDdmhKcjYtaEFpWm5vWGp4VGs4cjNhRF9heG1fZjYycEMwV1VnN2Z6V1poQnpnYUVIVjU1RXBpVDgweVd3Vkp0VzhZY3A4bWR0bU9LX3ZZTFB0Y1pmT2lLb1IzS3VRRlV1TTZwU0ZEeW9RYmJRNHJWWGdtOFVaWWVmc3hvQll6b3FNcHFOanRxZ0V5MFlmSlE?oc=5",
+        "published": "Thu, 10 Dec 2026 18:01:00 GMT",
+        "category": "採用"
+      }
+    ],
     "SHIB": [],
     "AVAX": []
   }
