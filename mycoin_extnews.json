@@ -1,43 +1,43 @@
 {
-  "generated_at": "2026-12-11T23:11:21+00:00",
+  "generated_at": "2026-12-12T14:31:41+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Forbes",
-        "title_ja": "イーロン・マスク氏が債務危機の警告、ビットコイン価格上昇のきっかけになる可能性",
-        "title_en": "Elon Musk Issues Serious ‘Debt Crisis’ Warning That Could Trigger A Bitcoin Price Boom",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelM1Ujlna2k1c3VYTmZtdGVVUWQya2dsMG9mOE9aSWwxbklzd3hVMGhzNmdKdDFBTkh3Zk1vYjJZT0NVcVg5cU9UaVpza0tabUdZX3FMem90NjV4em9iX0ZJWDhMVFBGVF8yaUhOa2lVTm1WRW82U29JWHpyUkVPRGFfQWhrWnJod01qUmd2QU50SVhiQnFwaEM4WmcwV3QyRTBrM3N0Nm4tTlRPSjQxT1dIcUliQ24wZWNwcUY5OTcySlZiVlNSbk5wQVpseEtMMFIyTVdCTlRnTTk2Si1XdjBfRVc5b0ZpbVdaMTFTQWNMRWF4UjVfclJYM3VpOVFoWFE?oc=5",
-        "published": "Fri, 11 Dec 2026 21:38:00 GMT",
-        "category": "発言"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン、9週連続下落脱却へ向け48000ドル近くまで反発",
+        "title_en": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPemVKcE1DSi1pYW94SjNLSDdtY1dEX2ZOUlFjMmhiRDB5Z1ZOak9SYVotV2hhM1NiOThrOVpRdHlJNVJGV3VIMzBhclB2VERxOF85dFhha1RuS2pOZTQ2MTFOTmZQS1BwMXNKTmhMcEFGUjNCMVZrZFpJc1RPc01sTHJ1RERhdzFuaDEyWTMyamRESWJiTUFMTUhBRGp4QU9CRl9MQjZLSzFrUG02YkVIYi1OelF0TXE5eDRucmNn?oc=5",
+        "published": "Sat, 12 Dec 2026 13:38:00 GMT",
+        "category": "その他"
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "ビル・ゲーツ氏、ビットコインのセキュリティ上のリスクを警告",
-        "title_en": "Bill Gates warns Bitcoin's security is at risk",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOcVNpSjNBR3ktQTFIVmhMaWJsUzMtcjVUMzFSMkQ4M2p1d2l0bHNndU94dDV1RDl5b1JIRS1KbmRpZUJ1ZnpIVENaTG1oVTlReVhQcVpoa1JKOTMwNEk1WG55ejRTc1VUTWNjaGZTMHdGRVpvRlJSaktuUU5BbmFyRzNSZDFzTGRaODg1YndFSjdJWkdtNmN1eDdMaVctaEl6?oc=5",
-        "published": "Fri, 11 Dec 2026 19:32:41 GMT",
+        "title_ja": "シティ：ビットコイン最新下落は過去の弱気相場を反映、4年サイクルへの依存に警告",
+        "title_en": "Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZExiV2pXY0NSVEs0Sjl4dEV1VXQ1MVZwSXR3Y3h6QmdaelpDb0JsdDV0TVdfSUdIZzBmdGxmRFZoNUpyNURueGFQTXhobTBVcHNUUmdlczlwUUhoQ3RmYTE1ZjV6dzhCZ2tlMUhaN2lvVUk1ODZmbHFQdGJJZklJUE5qbDR4ZE1WbkxKeEp6M1VCTzJoZmFpendPOA?oc=5",
+        "published": "Sat, 12 Dec 2026 11:55:00 GMT",
         "category": "発言"
       }
     ],
     "ETH": [],
     "XRP": [
       {
-        "source": "The Block",
-        "title_ja": "日本のSBI、XRP財務企業エバーノース保有株の価値が57%急落",
-        "title_en": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSTZBSGZaZm1EWXZSOGhsd2MwRktFSXk2OUNDVlhfQlNHYkR4bDVwMXJjTHFWd3FNbEFtYVVITlF1bVNBQUJwbXcwbkJaaXRua1pEUEpudnFhdTBLTndyRVU3NzFyb3VrS1d4Vy1VT054YVB4bEtFQkhoblY2SEFmOUxuTG1iYVJCTEtVcnJqZGE?oc=5",
-        "published": "Fri, 11 Dec 2026 09:01:00 GMT",
-        "category": "大口"
+        "source": "Yahoo Finance",
+        "title_ja": "投資家がビットコイン・XRP ETFから資金を引き始めているのか",
+        "title_en": "Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlRGWmhkaUY4RzVzVUZGODlNQ2dkT2RzVFJhaVdCUjVkUnhaTldSV2doeVpYdHdaQlBWM2lRQkRkaUpTejlHcnhOSGotR2FNSU1NNEVteUItMXZyNTZyUGxqRzlRbnF5YTFyX2VRWFdHZkxEX1pmTHVrY18ya1Axd24tbHJqWUt3Q1hhaTVQWVRPMXhWNHJ3YUJkeEJzTjVyTGM5Tw?oc=5",
+        "published": "Fri, 11 Dec 2026 17:43:33 GMT",
+        "category": "その他"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "日本のSBI、XRP財務企業エバーノース保有株で約1億ドルの含み損",
-        "title_en": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ2hOQ0dNdFZoV0dEdVdvOWlyYzhBRXpFcEgzUlEzdGx4Y1RvOXUxVEFsZXFxWHZfZHhPVXlWamR6bnFqYjZXZDA1ZkxJT3VsWklzdk5uS0QyenlQN01EN3RMUzV4NzgzS3BKUmFQbXFzRlVRS3hubXg1T0tsbXVkeTZRcklxdENqLWJSVTBTbVB3cDhGdGF5eXJuaW9sVklMTmtXc3JMdUw3Qm84WjdvTkU1TFJIVmNoeFE?oc=5",
-        "published": "Fri, 11 Dec 2026 05:31:40 GMT",
-        "category": "大口"
+        "source": "Yahoo Finance",
+        "title_ja": "XRPを担保に借り入れ可能に。XRP価格が下落したら",
+        "title_en": "You Can Now Borrow Against Your XRP. What Happens if XRP’s Price Falls?",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjMyWTN1cTN5TEpZcExTdFJQVElTaWd4SHhDMVktUTZPRXBPb0VNQTNFc2ZJdUg0T3dWZkhRN3k4WHJjZ3lJSHhpOU8tQnBtSGQzUmw3M0d2NHFlUUVKa3FVNWlrbE9sVXdNTTg3NlRxQXFkTW0tMWZyZVk1TzVxQkNNU0lmVTNEeHBybmtQWlJnMWltMnRZSV9Dcw?oc=5",
+        "published": "Fri, 11 Dec 2026 14:56:11 GMT",
+        "category": "採用"
       }
     ],
     "SOL": [],
