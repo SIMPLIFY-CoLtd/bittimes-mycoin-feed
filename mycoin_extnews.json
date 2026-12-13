@@ -1,27 +1,44 @@
 {
-  "generated_at": "2026-12-13T05:53:45+00:00",
+  "generated_at": "2026-12-13T21:14:06+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
+        "source": "The Block",
+        "title_ja": "マイクロストラテジーのSTRC買い戻しが今四半期20億ドルを超える、セイラーが追加買い示唆",
+        "title_en": "Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter",
+        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQmFkU0RYaEVrVUJJWmxYVExEeXA5dmVTd2dkb2lTUkZfejJ3YXBoM2pkSHM0eHowVm1OMGM5U1RWVmtRdHhZXy1YLWRaM0IyT2QxUmhLaVlyLU5HeFFGRXhWVDhRWTVuUTBxN2hJRE42bEtHQlF2cWd3SlM2YlRRdGN6MmxMbEFNaFNSaVVlOTVYd0xHdlNZMDRNRE9EZWJ6azFMdWpwVnM0YS1KdXN1SzdMLWFqMF9oLWFyMUdlWlNVUlNDWGlYSXFtWFdQbG9pSDNIZ0Y1OFR2WW5wYXc?oc=5",
+        "published": "Sun, 13 Dec 2026 19:49:00 GMT",
+        "category": "大口"
+      },
+      {
         "source": "Yahoo Finance",
-        "title_ja": "マイケル・セイラー氏が量子耐性懸念に反論、「パニック」がビットコインを強くするとの見方",
-        "title_en": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVDbEFZS1J6SXB6eWg3UDBEb2RkY24wa3F6SFhja210VUhRWktFMWswUGpTc2pVMmlBdE1sTWFNdlBvQTM3b1pXRTExY0V6cnZZcVptQk5SN1hYc1BPRDlUM2RpWTZUeWQxcTl2VkQ2TFBObTJzbklGR05JMGZvUGhKYVJfMGhQWFg2N3dtczJGbmZFYmE3NXIxOUtnRHM?oc=5",
-        "published": "Sun, 13 Dec 2026 04:22:00 GMT",
+        "title_ja": "日本の利上げがビットコインの回復を阻止する可能性",
+        "title_en": "Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnZnRnFEaFp2d0VFTG9xZkFtbzQtNElrR0VpUE41QmhlNzRUZ1RGRTdfd08wd0RMVVFJQ2x4WVd2YnNET2NKY3VvQi1OYmMtWGpITzJvV1JfY3FyOS1fZE41UnlEamlRRVQyS1d2c1JYSE50clVHcnZzcjJBXzdiTDBiaklrUjc1MlE2eVdOQ2w3TTgzcUVtaU15RQ?oc=5",
+        "published": "Sun, 13 Dec 2026 18:57:37 GMT",
+        "category": "マクロ"
+      }
+    ],
+    "ETH": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "イーサリアム共同創業者ブテリン、AI「サイバーセキュリティ大惨事」でイーサリアム生存に個人資産を賭ける",
+        "title_en": "Ethereum Co-Founder Buterin Stakes Personal Net Worth On Ethereum Survival In AI 'Cybersecurity Apocalypse'",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXk3RmJoS0JGMVJSanF1SktITzJ2cVRUeG9DbEdwRk5oMGxpNTNsRzllTEZ2b3o0QjZwOFA2X1dCR2ZoWExINUV2LWRBYktTRVJiSWdEeWxMNHBIT0xCMTIyN0FUdDhkdHExMS1NaTF1VTdPSGh6YTBIc1FxVTZyVGVaeC1nazFoZGZQTHBvTHRSZHRJeUszRkZ4TzQ3eGtZ?oc=5",
+        "published": "Sun, 13 Dec 2026 16:37:58 GMT",
         "category": "発言"
       },
       {
-        "source": "The Block",
-        "title_ja": "ビットコイン暗号化技術者、新署名暗号への移行は「ビットコイン最優先課題」と指摘",
-        "title_en": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority'",
-        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWXNNc2pyakJ3Tk9fNVJlY080cXlYWG9ITE5EdVlZU0V2eU0zaE85cndGNmFxenBVR25LekZzaXZQTl9iM1JTbWtqSTV1UjZ3Nks2NGc0OUtDZDlvZmxFbWtKbHgwc2pVUVJRMDFDRXNhUVlGdDZ4SzJGOE5RQU9RV3hFdlVXc0hqNVRwUzBFeERnbVJJOUdiWE5oc21GY3VfQURWTDgtdEpxQWRNZ24xamhHTkgzZzczcGFKbVItLVVuV195NkdpY2Zpd2hyRDYzRmg2TWdVRmV1dzVCNUdIS25wdWRzdkZO?oc=5",
-        "published": "Sat, 12 Dec 2026 21:12:00 GMT",
+        "source": "CoinDesk",
+        "title_ja": "ETHニュース：イーサリアムの25日間ステーキング待機が流入から流出へ反転",
+        "title_en": "ETH news: Ethereum's 25-day staking wait has flipped from getting in to getting out",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTBlSzhPUzJtOGlhWnRxT1JDMXdIaXRRcUNfNGtnaDBDSGZyT2N3SGtOUmdQeDlzZk5HZEJBRHVvWFl5MWRpcWphcEVwU2ZEQXY4eFhnMHk1RWFyTE80anRYUTdObmdLZTZmSDNkdjg4ZERVaG9pb1pKYzdMSDFuLWNaWFlzSnZ6el9hUTdONGVxMUxJS3pmeUVZT3EzSzNjX1B1a2ZVT2VPQUpUc1U4QnByRXo?oc=5",
+        "published": "Sun, 13 Dec 2026 15:29:42 GMT",
         "category": "その他"
       }
     ],
-    "ETH": [],
     "XRP": [],
     "SOL": [],
     "ADA": [],
