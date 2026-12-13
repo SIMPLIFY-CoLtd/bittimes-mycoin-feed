@@ -1,45 +1,28 @@
 {
-  "generated_at": "2026-12-12T14:31:41+00:00",
+  "generated_at": "2026-12-13T05:53:45+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコイン、9週連続下落脱却へ向け48000ドル近くまで反発",
-        "title_en": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPemVKcE1DSi1pYW94SjNLSDdtY1dEX2ZOUlFjMmhiRDB5Z1ZOak9SYVotV2hhM1NiOThrOVpRdHlJNVJGV3VIMzBhclB2VERxOF85dFhha1RuS2pOZTQ2MTFOTmZQS1BwMXNKTmhMcEFGUjNCMVZrZFpJc1RPc01sTHJ1RERhdzFuaDEyWTMyamRESWJiTUFMTUhBRGp4QU9CRl9MQjZLSzFrUG02YkVIYi1OelF0TXE5eDRucmNn?oc=5",
-        "published": "Sat, 12 Dec 2026 13:38:00 GMT",
-        "category": "その他"
+        "source": "Yahoo Finance",
+        "title_ja": "マイケル・セイラー氏が量子耐性懸念に反論、「パニック」がビットコインを強くするとの見方",
+        "title_en": "Michael Saylor Fires Back At Bitcoin Quantum Alarmists: ‘Panic’ Will Make BTC Stronger",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSHVDbEFZS1J6SXB6eWg3UDBEb2RkY24wa3F6SFhja210VUhRWktFMWswUGpTc2pVMmlBdE1sTWFNdlBvQTM3b1pXRTExY0V6cnZZcVptQk5SN1hYc1BPRDlUM2RpWTZUeWQxcTl2VkQ2TFBObTJzbklGR05JMGZvUGhKYVJfMGhQWFg2N3dtczJGbmZFYmE3NXIxOUtnRHM?oc=5",
+        "published": "Sun, 13 Dec 2026 04:22:00 GMT",
+        "category": "発言"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "シティ：ビットコイン最新下落は過去の弱気相場を反映、4年サイクルへの依存に警告",
-        "title_en": "Citi Says Bitcoin’s Latest Crash Mirrors Past Bear Markets, But Warns Against Relying On The Four-Year Cycle",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZExiV2pXY0NSVEs0Sjl4dEV1VXQ1MVZwSXR3Y3h6QmdaelpDb0JsdDV0TVdfSUdIZzBmdGxmRFZoNUpyNURueGFQTXhobTBVcHNUUmdlczlwUUhoQ3RmYTE1ZjV6dzhCZ2tlMUhaN2lvVUk1ODZmbHFQdGJJZklJUE5qbDR4ZE1WbkxKeEp6M1VCTzJoZmFpendPOA?oc=5",
-        "published": "Sat, 12 Dec 2026 11:55:00 GMT",
-        "category": "発言"
+        "source": "The Block",
+        "title_ja": "ビットコイン暗号化技術者、新署名暗号への移行は「ビットコイン最優先課題」と指摘",
+        "title_en": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top priority'",
+        "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWXNNc2pyakJ3Tk9fNVJlY080cXlYWG9ITE5EdVlZU0V2eU0zaE85cndGNmFxenBVR25LekZzaXZQTl9iM1JTbWtqSTV1UjZ3Nks2NGc0OUtDZDlvZmxFbWtKbHgwc2pVUVJRMDFDRXNhUVlGdDZ4SzJGOE5RQU9RV3hFdlVXc0hqNVRwUzBFeERnbVJJOUdiWE5oc21GY3VfQURWTDgtdEpxQWRNZ24xamhHTkgzZzczcGFKbVItLVVuV195NkdpY2Zpd2hyRDYzRmg2TWdVRmV1dzVCNUdIS25wdWRzdkZO?oc=5",
+        "published": "Sat, 12 Dec 2026 21:12:00 GMT",
+        "category": "その他"
       }
     ],
     "ETH": [],
-    "XRP": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "投資家がビットコイン・XRP ETFから資金を引き始めているのか",
-        "title_en": "Are Investors Starting to Pull Their Money Out of Bitcoin and XRP ETFs?",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZlRGWmhkaUY4RzVzVUZGODlNQ2dkT2RzVFJhaVdCUjVkUnhaTldSV2doeVpYdHdaQlBWM2lRQkRkaUpTejlHcnhOSGotR2FNSU1NNEVteUItMXZyNTZyUGxqRzlRbnF5YTFyX2VRWFdHZkxEX1pmTHVrY18ya1Axd24tbHJqWUt3Q1hhaTVQWVRPMXhWNHJ3YUJkeEJzTjVyTGM5Tw?oc=5",
-        "published": "Fri, 11 Dec 2026 17:43:33 GMT",
-        "category": "その他"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "XRPを担保に借り入れ可能に。XRP価格が下落したら",
-        "title_en": "You Can Now Borrow Against Your XRP. What Happens if XRP’s Price Falls?",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZjMyWTN1cTN5TEpZcExTdFJQVElTaWd4SHhDMVktUTZPRXBPb0VNQTNFc2ZJdUg0T3dWZkhRN3k4WHJjZ3lJSHhpOU8tQnBtSGQzUmw3M0d2NHFlUUVKa3FVNWlrbE9sVXdNTTg3NlRxQXFkTW0tMWZyZVk1TzVxQkNNU0lmVTNEeHBybmtQWlJnMWltMnRZSV9Dcw?oc=5",
-        "published": "Fri, 11 Dec 2026 14:56:11 GMT",
-        "category": "採用"
-      }
-    ],
+    "XRP": [],
     "SOL": [],
     "ADA": [],
     "DOGE": [],
