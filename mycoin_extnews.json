@@ -1,46 +1,55 @@
 {
-  "generated_at": "2026-12-13T21:14:06+00:00",
+  "generated_at": "2026-12-14T13:39:30+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "The Block",
-        "title_ja": "マイクロストラテジーのSTRC買い戻しが今四半期20億ドルを超える、セイラーが追加買い示唆",
-        "title_en": "Saylor hints at another bitcoin buy as Strategy's STRC buybacks top $2 billion this quarter",
-        "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQmFkU0RYaEVrVUJJWmxYVExEeXA5dmVTd2dkb2lTUkZfejJ3YXBoM2pkSHM0eHowVm1OMGM5U1RWVmtRdHhZXy1YLWRaM0IyT2QxUmhLaVlyLU5HeFFGRXhWVDhRWTVuUTBxN2hJRE42bEtHQlF2cWd3SlM2YlRRdGN6MmxMbEFNaFNSaVVlOTVYd0xHdlNZMDRNRE9EZWJ6azFMdWpwVnM0YS1KdXN1SzdMLWFqMF9oLWFyMUdlWlNVUlNDWGlYSXFtWFdQbG9pSDNIZ0Y1OFR2WW5wYXc?oc=5",
-        "published": "Sun, 13 Dec 2026 19:49:00 GMT",
+        "source": "Decrypt",
+        "title_ja": "Strategy、ビットコイン23.8百万ドル分を購入し保有量にさらに500BTCを追加",
+        "title_en": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUZsT29HYk1NZ0VlRm15Qnlyc0dxeHBFeTgxOWt1aVFHUjJYSU5ub0VqWXlXdXpnWjJ4ZGRwMzBiaWV6M0Q1RElUVGxvZkMwcGZKYVhFeUZWSE9EVmhhV285RnU5Vm96c052ZURmc3l5bEE4Zlplb3BzQU9jQzgySlRoc3ZoaEhsMUdBeVp6bldiM1hh?oc=5",
+        "published": "Mon, 14 Dec 2026 13:28:36 GMT",
         "category": "大口"
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "日本の利上げがビットコインの回復を阻止する可能性",
-        "title_en": "Could Japan’s Next Interest Rate Hike Derail Bitcoin’s Recovery?",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMnZnRnFEaFp2d0VFTG9xZkFtbzQtNElrR0VpUE41QmhlNzRUZ1RGRTdfd08wd0RMVVFJQ2x4WVd2YnNET2NKY3VvQi1OYmMtWGpITzJvV1JfY3FyOS1fZE41UnlEamlRRVQyS1d2c1JYSE50clVHcnZzcjJBXzdiTDBiaklrUjc1MlE2eVdOQ2w3TTgzcUVtaU15RQ?oc=5",
-        "published": "Sun, 13 Dec 2026 18:57:37 GMT",
-        "category": "マクロ"
+        "title_ja": "マイクロストラテジー、240億ドルの含み損がある中、48000ドル以下で500ビットコインを購入",
+        "title_en": "MicroStrategy Buys 500 Bitcoin Under $48,000 Despite a $24 Billion Paper Loss",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHZJQUplSEx5UUZ1ZWdCc09uWlcySjhtMlVDckRFTUtuNHk0bFo4REZBN25Cb09sZnAxMUVSeGJkdUppNDRzanpja3Q5aWxNVG5NZ0lYUTRCM05TYWM5SXNkVWlndW5qc2tHOEYtczRBRkFDMG9idEluamN0eU15TWxOSGJqemxiUE9FbkxWSEZfbEEwVHQyd1I1WFZ4MERHVVBr?oc=5",
+        "published": "Mon, 14 Dec 2026 13:09:10 GMT",
+        "category": "大口"
       }
     ],
     "ETH": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "イーサリアム共同創業者ブテリン、AI「サイバーセキュリティ大惨事」でイーサリアム生存に個人資産を賭ける",
-        "title_en": "Ethereum Co-Founder Buterin Stakes Personal Net Worth On Ethereum Survival In AI 'Cybersecurity Apocalypse'",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbXk3RmJoS0JGMVJSanF1SktITzJ2cVRUeG9DbEdwRk5oMGxpNTNsRzllTEZ2b3o0QjZwOFA2X1dCR2ZoWExINUV2LWRBYktTRVJiSWdEeWxMNHBIT0xCMTIyN0FUdDhkdHExMS1NaTF1VTdPSGh6YTBIc1FxVTZyVGVaeC1nazFoZGZQTHBvTHRSZHRJeUszRkZ4TzQ3eGtZ?oc=5",
-        "published": "Sun, 13 Dec 2026 16:37:58 GMT",
-        "category": "発言"
+        "source": "The Block",
+        "title_ja": "Etherscan、攻撃者がMicrosoftの脆弱性2件を悪用してサーバーを侵害",
+        "title_en": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSXlZVDFSYWx1aUhOV0JjT0V4THlPdjlZLVpyUVdyTFBISlJGN0NsWDhxLU0wVThfOFJZR1lpblZRamVBRkNWVDB3SVJ6akpjdlVEZlVJeXpwUFVvYjdnM2tlNl9GUnMxXzVEcU5nWUFadm5xLXRLT0stTFJqSXAtM2hybDhmTzNUYXBPREdIZkw1eTNwZFFlRTlXQ0JHZEVsRkE?oc=5",
+        "published": "Mon, 14 Dec 2026 10:24:00 GMT",
+        "category": "ハッキング"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "ETHニュース：イーサリアムの25日間ステーキング待機が流入から流出へ反転",
-        "title_en": "ETH news: Ethereum's 25-day staking wait has flipped from getting in to getting out",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMTBlSzhPUzJtOGlhWnRxT1JDMXdIaXRRcUNfNGtnaDBDSGZyT2N3SGtOUmdQeDlzZk5HZEJBRHVvWFl5MWRpcWphcEVwU2ZEQXY4eFhnMHk1RWFyTE80anRYUTdObmdLZTZmSDNkdjg4ZERVaG9pb1pKYzdMSDFuLWNaWFlzSnZ6el9hUTdONGVxMUxJS3pmeUVZT3EzSzNjX1B1a2ZVT2VPQUpUc1U4QnByRXo?oc=5",
-        "published": "Sun, 13 Dec 2026 15:29:42 GMT",
-        "category": "その他"
+        "title_ja": "今週の暗号資産市場 ECB・英中銀・日銀の政策金利決定、イーサリアムのGlamsterdamテスト",
+        "title_en": "今週の暗号資産市場 ECB・英中銀・日銀の政策金利決定、イーサリアムのGlamsterdamテスト",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTkxWC1SVEYwYVNYSzZYTXlLZE4zV0lFWndodl91dlRtYjhyazN5N2NoZktkb0wzVjktTWpCN202YzR5YVZqSDRCT0hkby1xcWUzYU04RzVSZXNyWXJqcjVYV3ZyVklscHlqemhPZ1ZQckhMeXJOazM3b0xWZm5SQVlQR2cyM1J4dlM4d1NnX0h3V05vVkY4cDZYd1NCY3Q2ZmllWlg2RzBxT0tObHc0SldVNXZobHZZZDhhNA?oc=5",
+        "published": "Mon, 14 Dec 2026 10:22:34 GMT",
+        "category": "マクロ"
       }
     ],
     "XRP": [],
-    "SOL": [],
+    "SOL": [
+      {
+        "source": "日本経済新聞",
+        "title_ja": "WISE[3664]：ソラナの耐量子化向けサイバーセキュリティ対策のアドバイザリー開始に関するお知らせ",
+        "title_en": "ＷＩＺＥ[3664]：ソラナの耐量子化に向けたサイバーセキュリティ対策のアドバイザリー開始に関するお知らせ 2026年12月14日(適時開示) ：日経会社情報DIGITAL",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pUmtVS01IQkVXZnYzbzZxVlRVbUxXWWt4MEIzME53N1Q4ZG5ja2ZuaFVfSXlFUkhiNDBnelRxN20zMEcwdXcyU3dfMlNzbXk5cUZuNjFWcllPX1RYalBWc1dlRVBRUV9FMWc?oc=5",
+        "published": "Mon, 14 Dec 2026 06:30:00 GMT",
+        "category": "採用"
+      }
+    ],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
