@@ -1,53 +1,62 @@
 {
-  "generated_at": "2026-12-14T13:39:30+00:00",
+  "generated_at": "2026-12-15T11:56:46+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Decrypt",
-        "title_ja": "Strategy、ビットコイン23.8百万ドル分を購入し保有量にさらに500BTCを追加",
-        "title_en": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcUZsT29HYk1NZ0VlRm15Qnlyc0dxeHBFeTgxOWt1aVFHUjJYSU5ub0VqWXlXdXpnWjJ4ZGRwMzBiaWV6M0Q1RElUVGxvZkMwcGZKYVhFeUZWSE9EVmhhV285RnU5Vm96c052ZURmc3l5bEE4Zlplb3BzQU9jQzgySlRoc3ZoaEhsMUdBeVp6bldiM1hh?oc=5",
-        "published": "Mon, 14 Dec 2026 13:28:36 GMT",
+        "source": "Bloomberg.com",
+        "title_ja": "テザーの270億ドルの金・ビットコイン投資が急落後に注目集める",
+        "title_en": "Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWxTSlpVYzZfYzZGbkY5a0VaTlJGNVR6c1gwc0xlR3JxZ1hRbkNSa29qYzRYQVh5X3JEVnVvUnBIdGliUDg3dnNna3RYYS1pNkFjeEIxVFI2YnRYWm5kendlOWtMVktWLW5GdDgtQkkzYXFOWTdMeVpwTEpVbzZjODFUeGNjdEtYRjdDTGptREMxM0xPalJ5RHBYdElyOVFJNVRQb3h5ZE5HSnIzZnZBT0ZuNUo2ZlU?oc=5",
+        "published": "Tue, 15 Dec 2026 11:17:31 GMT",
         "category": "大口"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "マイクロストラテジー、240億ドルの含み損がある中、48000ドル以下で500ビットコインを購入",
-        "title_en": "MicroStrategy Buys 500 Bitcoin Under $48,000 Despite a $24 Billion Paper Loss",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZHZJQUplSEx5UUZ1ZWdCc09uWlcySjhtMlVDckRFTUtuNHk0bFo4REZBN25Cb09sZnAxMUVSeGJkdUppNDRzanpja3Q5aWxNVG5NZ0lYUTRCM05TYWM5SXNkVWlndW5qc2tHOEYtczRBRkFDMG9idEluamN0eU15TWxOSGJqemxiUE9FbkxWSEZfbEEwVHQyd1I1WFZ4MERHVVBr?oc=5",
-        "published": "Mon, 14 Dec 2026 13:09:10 GMT",
-        "category": "大口"
+        "source": "Decrypt",
+        "title_ja": "ドル高と中央銀行週間でビットコインが44000ドルに下落",
+        "title_en": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWdESnFBeFVVbXF1dHpZUGpXSmphM0tWWjVUelNKcDlnUVNCRWx5UUt6YXJJUl94Yi1LTV9CWEpTZWQyX3I3YVUya0x5SXlSTXNBRTFqRkFJbXRzZUdVTlV2ZnpITnphSkM3dWxwa1puaVFGeTZkbFVCMmd0a1NHb3RwTWFhTnRRX0FjRU9XeEJjR2k5OURHenhUY3dNZWVQY2c?oc=5",
+        "published": "Tue, 15 Dec 2026 10:40:27 GMT",
+        "category": "マクロ"
       }
     ],
     "ETH": [
       {
-        "source": "The Block",
-        "title_ja": "Etherscan、攻撃者がMicrosoftの脆弱性2件を悪用してサーバーを侵害",
-        "title_en": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNSXlZVDFSYWx1aUhOV0JjT0V4THlPdjlZLVpyUVdyTFBISlJGN0NsWDhxLU0wVThfOFJZR1lpblZRamVBRkNWVDB3SVJ6akpjdlVEZlVJeXpwUFVvYjdnM2tlNl9GUnMxXzVEcU5nWUFadm5xLXRLT0stTFJqSXAtM2hybDhmTzNUYXBPREdIZkw1eTNwZFFlRTlXQ0JHZEVsRkE?oc=5",
-        "published": "Mon, 14 Dec 2026 10:24:00 GMT",
-        "category": "ハッキング"
+        "source": "Yahoo Finance",
+        "title_ja": "ビットマイン・イマージョン・テクノロジーズがイーサリアムを機関投資家トークン化ツールに結合",
+        "title_en": "Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZzItMk03dk9NWjgyNVhIMk92V2VYbUxkb3lMNGRGVkRJakMwbThTMHFSYUZXNlF3WkE1bUxiRVpURnFMQlYtb2tOOXlzRko1M211V1l2bGgtb0h2T2lRV3U5V1lJVXEtYVdPR0VvNVlWR1UwWFkxOTlLZVVaaGJ3TDBhdEVCU1ctUGZ3OW9pOHpBbkVsMXFSWmFMcmhPV1gxaDVUclo1UDk?oc=5",
+        "published": "Tue, 15 Dec 2026 11:08:55 GMT",
+        "category": "採用"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "今週の暗号資産市場 ECB・英中銀・日銀の政策金利決定、イーサリアムのGlamsterdamテスト",
-        "title_en": "今週の暗号資産市場 ECB・英中銀・日銀の政策金利決定、イーサリアムのGlamsterdamテスト",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQOTkxWC1SVEYwYVNYSzZYTXlLZE4zV0lFWndodl91dlRtYjhyazN5N2NoZktkb0wzVjktTWpCN202YzR5YVZqSDRCT0hkby1xcWUzYU04RzVSZXNyWXJqcjVYV3ZyVklscHlqemhPZ1ZQckhMeXJOazM3b0xWZm5SQVlQR2cyM1J4dlM4d1NnX0h3V05vVkY4cDZYd1NCY3Q2ZmllWlg2RzBxT0tObHc0SldVNXZobHZZZDhhNA?oc=5",
-        "published": "Mon, 14 Dec 2026 10:22:34 GMT",
-        "category": "マクロ"
+        "source": "The Block",
+        "title_ja": "ヴィタリク・ブテリンがイーサリアムの160ビットセキュリティ目標を提案、AI耐性化を狙う",
+        "title_en": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGNzcnlJVWtiYVNqUjRVckh0TVNKOWdTQ2I5TC1BX3d2aUFKaC10T3dJOXdnY2RGMUNwLXhqWTZNa3hnNkMtTUI1QkNsUklxZ1JNQ24wT2ZMOXRSc19sRGVyZVh3UlA4ZlRPcWNOdG9fcERoeE9VSUM3azJxUHBFUFVnTllWZ0o1eWpYRWQ1ak8xS2Z4Vmc0eGd1UXRxVVhoMEZOeQ?oc=5",
+        "published": "Tue, 15 Dec 2026 07:20:00 GMT",
+        "category": "発言"
       }
     ],
-    "XRP": [],
+    "XRP": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン下落を的中させたアナリストがXRP価格目標を引き上げ",
+        "title_en": "Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEZoTVZWUVBTVmRHMmpUNS1nX0l3N0ZfVXEyb1BEdXAtYmxSVDJocU9wRUlaRW9tUXpoUEJ0WmhvRnlGWFNDdWNVZFdDLWFFVWp1WGdSTHlfWUdZSnB4WG13Z1NtMXVvelJEeExMNzhQbjd2LVJkZFd0QThyRXhTcV81a3JlM05pdkNjcDk4VW90Y3hhWUVFYkFlUXlMVWRxYmc?oc=5",
+        "published": "Mon, 14 Dec 2026 20:00:00 GMT",
+        "category": "発言"
+      }
+    ],
     "SOL": [
       {
-        "source": "日本経済新聞",
-        "title_ja": "WISE[3664]：ソラナの耐量子化向けサイバーセキュリティ対策のアドバイザリー開始に関するお知らせ",
-        "title_en": "ＷＩＺＥ[3664]：ソラナの耐量子化に向けたサイバーセキュリティ対策のアドバイザリー開始に関するお知らせ 2026年12月14日(適時開示) ：日経会社情報DIGITAL",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pUmtVS01IQkVXZnYzbzZxVlRVbUxXWWt4MEIzME53N1Q4ZG5ja2ZuaFVfSXlFUkhiNDBnelRxN20zMEcwdXcyU3dfMlNzbXk5cUZuNjFWcllPX1RYalBWc1dlRVBRUV9FMWc?oc=5",
-        "published": "Mon, 14 Dec 2026 06:30:00 GMT",
-        "category": "採用"
+        "source": "Yahoo Finance",
+        "title_ja": "ベロシティがソラナ無期限先物取引所を終了、かつてドリフトとして知られた",
+        "title_en": "Velocity Winds Down Solana Perps Exchange, Once Known as Drift",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPakR6ckZsd3hTaGhCU29YVDlNUWdRdmlQMTVYeFRXRWllbWZpbW5URWVMUUdfYm04X2ctRG9XYjVNSTF5Um5jWDBJbjZLWjR6THREdUVWMDZtRU5QOGEwdm5ZdjNtaGh3ekwyVkV6bUJYazFTSVVWQkV0YTFKYXdMbUROWm5ldC1yYlRoaWxSa0l4N2JLaTZGYlRuYnFHQQ?oc=5",
+        "published": "Mon, 14 Dec 2026 15:17:45 GMT",
+        "category": "その他"
       }
     ],
     "ADA": [],
