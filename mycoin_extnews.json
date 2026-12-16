@@ -1,68 +1,76 @@
 {
-  "generated_at": "2026-12-15T11:56:46+00:00",
+  "generated_at": "2026-12-16T05:51:38+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Bloomberg.com",
-        "title_ja": "テザーの270億ドルの金・ビットコイン投資が急落後に注目集める",
-        "title_en": "Tether’s $27 Billion Gold and Bitcoin Bets in Focus After Rout",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWxTSlpVYzZfYzZGbkY5a0VaTlJGNVR6c1gwc0xlR3JxZ1hRbkNSa29qYzRYQVh5X3JEVnVvUnBIdGliUDg3dnNna3RYYS1pNkFjeEIxVFI2YnRYWm5kendlOWtMVktWLW5GdDgtQkkzYXFOWTdMeVpwTEpVbzZjODFUeGNjdEtYRjdDTGptREMxM0xPalJ5RHBYdElyOVFJNVRQb3h5ZE5HSnIzZnZBT0ZuNUo2ZlU?oc=5",
-        "published": "Tue, 15 Dec 2026 11:17:31 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "クジラの6,800万ドルのビットコイン買い建玉が34百万ドルの損失にもかかわらず復帰",
+        "title_en": "A Whale's $68 Million Bitcoin Long Is Back, Despite $34 Million in Losses",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNndRdFFpemx5ZERhZlQ0U1ZJVi0wanFlV0JGeWVRblF4MTFZSjVIdlNFVmFvMGpTQ0swWE1ETkQzamdaOWhGaXMyUXBybFlEMVp6eDVkbTctOTNKYjZERVIwSS1hRnpBRHh4WFQzdTJRVlozWDF1cUdkSTRISWxseW1UMmhNRGF0RVRPd2VFLUtUZ2h5RXVkSUlHUQ?oc=5",
+        "published": "Wed, 16 Dec 2026 02:54:51 GMT",
         "category": "大口"
       },
       {
-        "source": "Decrypt",
-        "title_ja": "ドル高と中央銀行週間でビットコインが44000ドルに下落",
-        "title_en": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWWdESnFBeFVVbXF1dHpZUGpXSmphM0tWWjVUelNKcDlnUVNCRWx5UUt6YXJJUl94Yi1LTV9CWEpTZWQyX3I3YVUya0x5SXlSTXNBRTFqRkFJbXRzZUdVTlV2ZnpITnphSkM3dWxwa1puaVFGeTZkbFVCMmd0a1NHb3RwTWFhTnRRX0FjRU9XeEJjR2k5OURHenhUY3dNZWVQY2c?oc=5",
-        "published": "Tue, 15 Dec 2026 10:40:27 GMT",
-        "category": "マクロ"
+        "source": "日本経済新聞",
+        "title_ja": "ビットコイン、クリスマス後に波乱リスク　オプション94億ドル満期で",
+        "title_en": "ビットコイン、クリスマス後に波乱リスク オプション94億ドル満期で",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EVDA2VEtNaWJrblUtMW5tSjZmZGY4V1F3TWhNeThSNnd4djJVMDVOUkZoZlRQRVR2MmF4QWFLWjRCc212akVmU1FuN1hCMHRnMnBWM2F5bDZRaHlYanhwWlc3MFlUelJIaGNacQ?oc=5",
+        "published": "Wed, 16 Dec 2026 02:51:22 GMT",
+        "category": "その他"
       }
     ],
     "ETH": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットマイン・イマージョン・テクノロジーズがイーサリアムを機関投資家トークン化ツールに結合",
-        "title_en": "Bitmine Immersion Technologies (BMNR) Ties Ethereum Push To Institutional Tokenization Tools",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZzItMk03dk9NWjgyNVhIMk92V2VYbUxkb3lMNGRGVkRJakMwbThTMHFSYUZXNlF3WkE1bUxiRVpURnFMQlYtb2tOOXlzRko1M211V1l2bGgtb0h2T2lRV3U5V1lJVXEtYVdPR0VvNVlWR1UwWFkxOTlLZVVaaGJ3TDBhdEVCU1ctUGZ3OW9pOHpBbkVsMXFSWmFMcmhPV1gxaDVUclo1UDk?oc=5",
-        "published": "Tue, 15 Dec 2026 11:08:55 GMT",
-        "category": "採用"
+        "source": "The Block",
+        "title_ja": "イーサリアムのステーキング解除キューが市場急落後に4対1以上に傾く",
+        "title_en": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQVy1hWTMzb0EwX0RNc2lzNjFtMGxqM0hqd29mOW1JU01Ucjdwd0Jyckd3NVdBcDA4T1NlMzVtdmFYM2F2ODBZOGxMWWIyeWJpaUVxWjFuTW96NmYydmQwVTBfc21IbmtWbzFKSlhLdmlCSHdGNnZ3THRsMXJ3VkJIb1BVWTZaV2J5YmZZQUZOSUFsenMyQW1UdF9uQkttZlh1MmE5WVg0bHVNWkFrTlBGb0JOaEprUW5Jb25ib0FLc2NuUVhrRkZlS3F2OA?oc=5",
+        "published": "Tue, 15 Dec 2026 12:03:00 GMT",
+        "category": "その他"
       },
       {
-        "source": "The Block",
-        "title_ja": "ヴィタリク・ブテリンがイーサリアムの160ビットセキュリティ目標を提案、AI耐性化を狙う",
-        "title_en": "Vitalik Buterin proposes 160-bit security target for Ethereum to make network AI-proof",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPTGNzcnlJVWtiYVNqUjRVckh0TVNKOWdTQ2I5TC1BX3d2aUFKaC10T3dJOXdnY2RGMUNwLXhqWTZNa3hnNkMtTUI1QkNsUklxZ1JNQ24wT2ZMOXRSc19sRGVyZVh3UlA4ZlRPcWNOdG9fcERoeE9VSUM3azJxUHBFUFVnTllWZ0o1eWpYRWQ1ak8xS2Z4Vmc0eGd1UXRxVVhoMEZOeQ?oc=5",
-        "published": "Tue, 15 Dec 2026 07:20:00 GMT",
+        "source": "Decrypt",
+        "title_ja": "ヴィタリック・ブテリンがAI脅威を前にイーサリアムは160ビットセキュリティに移行すべきと主張",
+        "title_en": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPYkdCRTZBay1zVDFNS3VHOVdBUnQtazltQzI2QThRTUdnNi11RWNYZWF5aGZndEhudHA2RDNYVzhmS1dyNlVJajRDWEp1Y1V0V0c1V2lIbFZTRWk4WGRlM2RLYjBTbUlHRm1oTlFiVXpVQkNSejAtZ0FILVYtZTY5QWFaZ1Y4ZFVzSlYwc19zLTJHYkEyeXlzTk9pZkxwb2FKeWp1RUhXT2JyUQ?oc=5",
+        "published": "Tue, 15 Dec 2026 11:50:46 GMT",
         "category": "発言"
       }
     ],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "ビットコイン下落を的中させたアナリストがXRP価格目標を引き上げ",
-        "title_en": "Analyst Who Nailed Bitcoin's Drop Raises His XRP Price Target",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVEZoTVZWUVBTVmRHMmpUNS1nX0l3N0ZfVXEyb1BEdXAtYmxSVDJocU9wRUlaRW9tUXpoUEJ0WmhvRnlGWFNDdWNVZFdDLWFFVWp1WGdSTHlfWUdZSnB4WG13Z1NtMXVvelJEeExMNzhQbjd2LVJkZFd0QThyRXhTcV81a3JlM05pdkNjcDk4VW90Y3hhWUVFYkFlUXlMVWRxYmc?oc=5",
-        "published": "Mon, 14 Dec 2026 20:00:00 GMT",
+        "title_ja": "ドナルド・トランプはXRPを支持しているか？彼の公開声明が示すもの",
+        "title_en": "Does Donald Trump Support XRP? What His Public Statements Show",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxORnVkb0lRMXMzMVVQczVfNTFLczNfNWNhM3kxMVlQMlJsWF9PdkF4QzZzQjZJUlJEUVhISUoxSjlCRk5JUzNWUWlMRVRwWXlSQjhZeWxQQkNzMXJxUmR5S0pDTGtGZkNsN0o2NzlBZ3B5OHJ0S05rbUF0eEVSQXVNZXBhZ21NVWEyR0ZIYXBSUkNEYlYySkloQ3Zn?oc=5",
+        "published": "Tue, 15 Dec 2026 21:20:06 GMT",
         "category": "発言"
       }
     ],
-    "SOL": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "ベロシティがソラナ無期限先物取引所を終了、かつてドリフトとして知られた",
-        "title_en": "Velocity Winds Down Solana Perps Exchange, Once Known as Drift",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPakR6ckZsd3hTaGhCU29YVDlNUWdRdmlQMTVYeFRXRWllbWZpbW5URWVMUUdfYm04X2ctRG9XYjVNSTF5Um5jWDBJbjZLWjR6THREdUVWMDZtRU5QOGEwdm5ZdjNtaGh3ekwyVkV6bUJYazFTSVVWQkV0YTFKYXdMbUROWm5ldC1yYlRoaWxSa0l4N2JLaTZGYlRuYnFHQQ?oc=5",
-        "published": "Mon, 14 Dec 2026 15:17:45 GMT",
-        "category": "その他"
-      }
-    ],
+    "SOL": [],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
-    "LINK": [],
+    "LINK": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "チェーンリンクがNYSE株データを70以上のブロックチェーンに提供",
+        "title_en": "Chainlink Brings NYSE Stock Data to More Than 70 Blockchains",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNTJlYlJveUtzSzIzUEVueU1BMXA3QmNaclc0a0Q0aUJuRlB0ZGU0UjZOLXZEa1ExbUlyYTI0dEJZQnY1dFoxSnctTEphLTVSWTFLQ2stQUVjMkNEV2FzUkhTR01ETWZpWGVHM1JCeW5Ja2c4WDdjTkFOOWlXd084dWl6a0p1UHQyeGUwWURJTVJ5Q3dJRjhkeW81NGlzQQ?oc=5",
+        "published": "Tue, 15 Dec 2026 15:45:00 GMT",
+        "category": "提携"
+      },
+      {
+        "source": "The Block",
+        "title_ja": "チェーンリンクがNYSE株とETFのリアルタイムデータを70以上のブロックチェーンに提供",
+        "title_en": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQcW5WU09sell1WkFqcTBGQmx4WGlUa0NGN3Z2QWJxc3luWVk2Qy1sV01ZTXFMR2VLcGFYNThocXdYTDlNZ1Y1S2RVNFdYUEQ0X25WRU1xWjFnMUtCaXhoN1lGVlJBbjV1SEQzdDktOVRSVEVfQXoxRlVpaWNRRVhwRm5fZlRxdTl0Slh2TFdiX1ZkQTBQU2NnaUMxbE9ENHZKcWZnVGd4OWs?oc=5",
+        "published": "Tue, 15 Dec 2026 13:31:00 GMT",
+        "category": "提携"
+      }
+    ],
     "SHIB": [],
     "AVAX": []
   }
