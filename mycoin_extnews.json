@@ -1,33 +1,59 @@
 {
-  "generated_at": "2026-12-16T16:58:58+00:00",
+  "generated_at": "2026-12-16T23:55:34+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Decrypt",
-        "title_ja": "ビットコイン、市場心理の悪化で下落継続",
-        "title_en": "Bitcoin Keeps Sliding as Extreme Fear Grips Crypto Market",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE0wcFh6bU9ENFBlZ2EtcHlKUkk5ZmdtVG13TXVYb1NGOUkzUVZHVjdrMXNmRk9wblltM2EtT0RrRjBJYkwwVW1ZX3NIVXo0QWV3VHF1b3I2cFA3LTMtRWFYcGMwa053TlAyZndTcDdpcmdxbFpyakg0aW9CYXZGWk0?oc=5",
-        "published": "Wed, 16 Dec 2026 16:18:09 GMT",
+        "source": "Bloomberg",
+        "title_ja": "ビットコイン、市場混乱時の逃避先としての期待を裏切る－価値は半減",
+        "title_en": "ビットコイン、市場混乱時の逃避先としての期待裏切る－価値は半減",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTViUUoycFIzVm40S2ZwbjM4TWxGbHg3TmZKSGtiSWZrZDJjV0VjcjN2dEtob2dzQUd0QmtYNHFYZXdZeFpBeHBRdlFQN0NwSW9oeGFHLWQ1alBLcng3d2RJbmIyRl9WVklLdWhDWjFoNGpkT056SWZJaWpQMVJmemVLNDlSbl9wczBQUHNn?oc=5",
+        "published": "Wed, 16 Dec 2026 23:38:59 GMT",
+        "category": "その他"
+      },
+      {
+        "source": "Forbes JAPAN",
+        "title_ja": "米FRBの利上げ路線がビットコインを「じわじわ」と追い詰めている",
+        "title_en": "米FRBの利上げ路線が、ビットコインを「じわじわ」と追い詰めている",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtRkduOEQ3aUY5YUR0Zl92ckoyamlyU0RjdDE0R04wYl9vWHJBT3ZvekM1bDZuRE5pTVlITkFfQXJzUm1pbmNQOGpWa0xXQXJ3emtpYmczaUlrUQ?oc=5",
+        "published": "Wed, 16 Dec 2026 22:30:00 GMT",
+        "category": "マクロ"
+      }
+    ],
+    "ETH": [
+      {
+        "source": "CoinDesk",
+        "title_ja": "イーサ急落でステーブルコインのUSDTが暗号資産時価総額2位に",
+        "title_en": "イーサ（ETH）急落でステーブルコインのUSDTが暗号資産の時価総額2位に Crypto Daily",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR2lyb1dPMFFZQ0ZxMFE4ek5EOW5uQzU1VjdEckp0WVA3SUtRZGY3RGtNYjljNzBDRkUtTnpCX3VCb0gyUlR2elJqS2VOekFFa1FKUUpHRmdISmlDa2NEa3VPMG12RzNlY0dySlhNZDNJeFlPQ3BiT3Q2MjJscjhjUnE2RWRQTUdhV0FwSE5aSEVzMHFCeVlmUHhabl9neE5FLU5uNUszYS1URW9OSUpRYkNUT3BNYmhT?oc=5",
+        "published": "Wed, 16 Dec 2026 12:26:08 GMT",
         "category": "その他"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "2026年の市況回顧：AI熱狂と衰退、ビットコイン下落、ドル復活",
-        "title_en": "2026 market review: AI boom and bust, bitcoin's collapse and the dollar's resurgence",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPOTBjcHhSYlJ4eFBJdW5TT1hSUl80cXVkTUlTVlY4UlhxMWtRd2xsbGhXcUlHdEMtUUpxQ2U5ekhEQlZ3SURydFFKOUxVdzAxbmZBNEpBT2RFR016Z2U1NjBST2xFZzdFNFpLMk4wN25nTllkQ000RURoR2JpQzlWQ3VzNGh2TERNUkE1aUM2N0szZ1lwWnlNMUw5YjZRemJsQ1VrTnc3RV9Zdw?oc=5",
-        "published": "Wed, 16 Dec 2026 16:01:47 GMT",
-        "category": "マクロ"
+        "title_ja": "イーサの下落によりUSDTステーブルコインが暗号資産2位の時価総額に",
+        "title_en": "Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXByNWl3dGFic29HNm9fNHRBOWkwOFVOdG9OU0ZFejlUalJJWERoNFdJdkVCX2lwaTYyS08xNER2RnlWRmZ2djB3eWM0WlVtX21sN2NTNEdYRGhLRWplaFFjaFg1LWJUdlU0N2dXZS1kemtfLXNmZUJ1Yi01dWtOeURUSTBRb0RBcmgwYXpyZzBRWHJ4d0o5X01ocFlaMUp2eVJjd3c2ZF9JOC1EQWtxbk5LUTg?oc=5",
+        "published": "Wed, 16 Dec 2026 12:21:44 GMT",
+        "category": "その他"
       }
     ],
-    "ETH": [],
     "XRP": [],
     "SOL": [],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
-    "LINK": [],
+    "LINK": [
+      {
+        "source": "The Block",
+        "title_ja": "Curve FinanceがChainlinkをBlock Oracleに統合、LayerZeroと連携",
+        "title_en": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzlFSUx1c3VTUTVxRFItNkdIcm1uWWg0QzJOODE4akZid2RXbnd5aGVqV1JOVTNIN3FPdDQ4bXI1c0tqX2NzWlVvd2Y1NWR5aHVkem9mMWpsQ0VCZE04Y2FLeE83eVdGUWpVUzZvd1I2NkZ0bmFMOHZaMmdoRTM5NS0yaGNCMUN2c0J1OGNB?oc=5",
+        "published": "Wed, 16 Dec 2026 11:00:00 GMT",
+        "category": "提携"
+      }
+    ],
     "SHIB": [],
     "AVAX": []
   }
