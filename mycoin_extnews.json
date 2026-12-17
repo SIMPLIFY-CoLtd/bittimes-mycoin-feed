@@ -1,41 +1,33 @@
 {
-  "generated_at": "2026-12-16T23:55:34+00:00",
+  "generated_at": "2026-12-17T05:35:57+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Bloomberg",
-        "title_ja": "ビットコイン、市場混乱時の逃避先としての期待を裏切る－価値は半減",
-        "title_en": "ビットコイン、市場混乱時の逃避先としての期待裏切る－価値は半減",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMTViUUoycFIzVm40S2ZwbjM4TWxGbHg3TmZKSGtiSWZrZDJjV0VjcjN2dEtob2dzQUd0QmtYNHFYZXdZeFpBeHBRdlFQN0NwSW9oeGFHLWQ1alBLcng3d2RJbmIyRl9WVklLdWhDWjFoNGpkT056SWZJaWpQMVJmemVLNDlSbl9wczBQUHNn?oc=5",
-        "published": "Wed, 16 Dec 2026 23:38:59 GMT",
-        "category": "その他"
-      },
-      {
-        "source": "Forbes JAPAN",
-        "title_ja": "米FRBの利上げ路線がビットコインを「じわじわ」と追い詰めている",
-        "title_en": "米FRBの利上げ路線が、ビットコインを「じわじわ」と追い詰めている",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtRkduOEQ3aUY5YUR0Zl92ckoyamlyU0RjdDE0R04wYl9vWHJBT3ZvekM1bDZuRE5pTVlITkFfQXJzUm1pbmNQOGpWa0xXQXJ3emtpYmczaUlrUQ?oc=5",
-        "published": "Wed, 16 Dec 2026 22:30:00 GMT",
-        "category": "マクロ"
+        "source": "Yahoo Finance",
+        "title_ja": "12月16日の株式市場：11億8000万ドルのビットコイン送金で疑問の声",
+        "title_en": "Stock Market Today, Dec. 16: Strategy Stock Hits Fresh Lows as a $1.18 Billion Bitcoin Transfer Raises Questions",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaUtFMWpGSTY4SFUzWUZaVXBCQzMwalZ4VGxJV2I1MmF1NVVlZEhUSTIyTzV3OXg4Tkt6OVJSVGQ2eTZQT0FIZnJ4SzZlYnNNU2VvNE5IQTktVV9oalplMGRzYXAtdy11dnFpRWZvWjhnZ3BJbDEtaUV0VHRUdW0taHFkT2FMdEpSeUxqM1N2WHlfb3FM?oc=5",
+        "published": "Wed, 16 Dec 2026 22:31:06 GMT",
+        "category": "大口"
       }
     ],
     "ETH": [
       {
-        "source": "CoinDesk",
-        "title_ja": "イーサ急落でステーブルコインのUSDTが暗号資産時価総額2位に",
-        "title_en": "イーサ（ETH）急落でステーブルコインのUSDTが暗号資産の時価総額2位に Crypto Daily",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR2lyb1dPMFFZQ0ZxMFE4ek5EOW5uQzU1VjdEckp0WVA3SUtRZGY3RGtNYjljNzBDRkUtTnpCX3VCb0gyUlR2elJqS2VOekFFa1FKUUpHRmdISmlDa2NEa3VPMG12RzNlY0dySlhNZDNJeFlPQ3BiT3Q2MjJscjhjUnE2RWRQTUdhV0FwSE5aSEVzMHFCeVlmUHhabl9neE5FLU5uNUszYS1URW9OSUpRYkNUT3BNYmhT?oc=5",
-        "published": "Wed, 16 Dec 2026 12:26:08 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "テザー、イーサリアムを抜いて暗号資産時価総額2位に浮上",
+        "title_en": "Tether Overtakes Ethereum To Become Second Biggest Crypto",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNcnNTT1Rsd3p3cmlXNmpnY3NmTGhSWTBXOGJIQWh5V3gwY0wyazdKSU9PaEJicDdNZU12LXdoSHROR25jVzlLYnZxVzl4NlEzZnl6WkFqSklURXdHWTEtcVBBRFIxQlpYV3lJVmNSN3lMOEtsbURaRE5yOWtIZ1FZSHp2UzlKcDNXQ0d4VnBrRTRhR1dhdXZiREJHWmpYQUF5RHlyVWh6dw?oc=5",
+        "published": "Wed, 16 Dec 2026 14:22:00 GMT",
         "category": "その他"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "イーサの下落によりUSDTステーブルコインが暗号資産2位の時価総額に",
-        "title_en": "Ether's (ETH) slump leaves USDT stablecoin with crypto's second-largest market cap: Crypto Daily",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONXByNWl3dGFic29HNm9fNHRBOWkwOFVOdG9OU0ZFejlUalJJWERoNFdJdkVCX2lwaTYyS08xNER2RnlWRmZ2djB3eWM0WlVtX21sN2NTNEdYRGhLRWplaFFjaFg1LWJUdlU0N2dXZS1kemtfLXNmZUJ1Yi01dWtOeURUSTBRb0RBcmgwYXpyZzBRWHJ4d0o5X01ocFlaMUp2eVJjd3c2ZF9JOC1EQWtxbk5LUTg?oc=5",
-        "published": "Wed, 16 Dec 2026 12:21:44 GMT",
+        "title_ja": "イーサリアム急落でテザー（USDT）が暗号資産時価総額2位に",
+        "title_en": "イーサ（ETH）急落でステーブルコインのUSDTが暗号資産の時価総額2位に Crypto Daily",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR2lyb1dPMFFZQ0ZxMFE4ek5EOW5uQzU1VjdEckp0WVA3SUtRZGY3RGtNYjljNzBDRkUtTnpCX3VCb0gyUlR2elJqS2VOekFFa1FKUUpHRmdISmlDa2NEa3VPMG12RzNlY0dySlhNZDNJeFlPQ3BiT3Q2MjJscjhjUnE2RWRQTUdhV0FwSE5aSEVzMHFCeVlmUHhabl9neE5FLU5uNUszYS1URW9OSUpRYkNUT3BNYmhT?oc=5",
+        "published": "Wed, 16 Dec 2026 12:26:08 GMT",
         "category": "その他"
       }
     ],
@@ -47,7 +39,7 @@
     "LINK": [
       {
         "source": "The Block",
-        "title_ja": "Curve FinanceがChainlinkをBlock Oracleに統合、LayerZeroと連携",
+        "title_ja": "Curve Finance、Chainlinkをブロックオラクルに統合しLayerZeroと連携",
         "title_en": "Curve Finance integrates Chainlink into Block Oracle to work alongside LayerZero",
         "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVzlFSUx1c3VTUTVxRFItNkdIcm1uWWg0QzJOODE4akZid2RXbnd5aGVqV1JOVTNIN3FPdDQ4bXI1c0tqX2NzWlVvd2Y1NWR5aHVkem9mMWpsQ0VCZE04Y2FLeE83eVdGUWpVUzZvd1I2NkZ0bmFMOHZaMmdoRTM5NS0yaGNCMUN2c0J1OGNB?oc=5",
         "published": "Wed, 16 Dec 2026 11:00:00 GMT",
