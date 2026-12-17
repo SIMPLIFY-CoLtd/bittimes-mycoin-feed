@@ -1,41 +1,58 @@
 {
-  "generated_at": "2026-12-17T12:46:19+00:00",
+  "generated_at": "2026-12-17T19:38:26+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコインの最も危険なシグナルが現れ、過去には強気相場を示唆",
-        "title_en": "Bitcoin's scariest signal is here and it has a bullish history",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3hQalh0dnBiNVY5eHRadVN5TVZZdWJZMl91Unp0S3dqeUpCeHlmSnpBMHdCdHRKX3JncU1qNkY4bU8zMml5QzFLMEp0N1ZhTHYxX2NWTVV5Q0NINF95VXg1ZWF0V1I1MDdlaldxbjhxNzUwejFxRFk5ejZJVUVvNml0ZVh6azJGZk5aRF96SWhSRVJqRUpMWURFLWs5b2szYWNnN3VJWHZDaUFRMVE?oc=5",
-        "published": "Thu, 17 Dec 2026 12:22:17 GMT",
+        "source": "The Block",
+        "title_ja": "ビットコイン45,000ドル超まで反発、24時間ロスカット額が5億ドル超に",
+        "title_en": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQm1uSExZM09Rei1SbXpoOUpwSFM1NVd1VzZLUUFLZ1E5Zm1yMEdVYzBuNUduWGw1YjhiTTNURjJac21QU3dGZU1FazNaeUJpRWhIZmw3Q1ZZN3F6Ny02RWlxTW9nWVdEVnNrZ1d6NFlkQ093d1JnNm1tU1Jsd25sZUZsZmJxOHh4NGhHTzduMS1PdGNRbFU5U3dhdGNoOXU3Z29vSU5IRDAwbEJTNnJjdjhrcS15dzhRYi1Sdw?oc=5",
+        "published": "Thu, 17 Dec 2026 16:20:00 GMT",
+        "category": "マクロ"
+      },
+      {
+        "source": "The Block",
+        "title_ja": "クリーンスパーク、7,442BTCを売却しテキサスから585MW確保",
+        "title_en": "CleanSpark sells 7,442 BTC and secures 585 MW in Texas from ERCOT",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTnVvRWpfeTlBR1JWT3dDRE9FUkUxdk5UODJOaDgxeWVucUJLRXoxUy1qTFhZU1dxb3Nac0EtQnRBcnV2ZFlBWXNKdXQ3M29FVmJLS2hVeFlvSDFFM2VtTmRkbDlfbFBQUThRaHpIdjZLbmhzeFR3MTRNOEtReVlIOUVybjAwMldMUkNYRGJ4bG1JaWo0VXZMaFZ3?oc=5",
+        "published": "Thu, 17 Dec 2026 16:01:00 GMT",
+        "category": "大口"
+      }
+    ],
+    "ETH": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "S&P、イーサリアムをオンチェーン金庫の最低リスク・チェーンと評価",
+        "title_en": "S&P Ranks Ethereum the Lowest-Risk Chain for Onchain Vaults",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOci00dEhKeDh4d3NpSlBkRWJqTDdNWldKd1FNQ3p0Vy1ZaU5qdl82ZkEwSVYtNzdEajBURHpTM0Njb0FVUmtkVXltWDZha3NXRi1fOHUzNHFsV01od1ZrUzU4V0VHSGVYeER3UXp3OWo5SGlhZHhyNkptTHkzZ2JTbjJlT0FydHhNdk43dXBvTDQ1bmZVRWpzVw?oc=5",
+        "published": "Thu, 17 Dec 2026 18:29:09 GMT",
         "category": "その他"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "弱気相場のどん底でもビットコイン先物から誰も手を引かず、その意味",
-        "title_en": "Nobody is leaving bitcoin futures even at bear market depths. Here's why that matters",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPU29ucG0yZ1ZxREgwZFR3VGQweC1BLWgzQWtEZXZ5SXMyc3R5ckc0Z0g4a3BqSW1FdjZZVG9uU3h2eHkxVG9HMmk1cnBoZFhZdUhKR2hwZ3JJSVhzMnlwZHBxUXZPYVdYM212VzJuODVRLUtndXdWTUVBMGhTQUhzTnVhVlI1RDRuM25NcXVLX1R6UGZONU91RmdFOWtJd2NySjVOX3M1RGZBRmNEQUljOFZ5YUVwME9rMnpvLWF4bkdDRXZBRnJj?oc=5",
-        "published": "Thu, 17 Dec 2026 09:38:54 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "イーサリアム、S&Pブロックチェーン・リスク・テストで首位、2大ネットワークが後退",
+        "title_en": "Ethereum Tops S&P Blockchain Risk Test as 2 Key Networks Fall Behind",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaFA0RENiMmx1bDBWTmFKZmE4RnpiTmhGdUJuY0dlLU9HbnNsM0xzWTFiUm9pTVduOUlxSDE1TGpvWmdOS0dVakhkandxamZZcnUzVWhBRHhrMWpiNVdnc0tOOGVBMVdCejJlajcwSk9iNUcwdWtCNXlWNUIzTDhmQ1JTX3VBcUxQdDVNYUxOTU5laENCQVo3a05vaHo?oc=5",
+        "published": "Thu, 17 Dec 2026 17:11:35 GMT",
         "category": "その他"
       }
     ],
-    "ETH": [],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "ドージコインが新規コイン発行、XRPが既存コイン放出　XRPとドージコインの新規供給オフセットに必要な需要はどの程度か",
-        "title_en": "Dogecoin Creates New Coins While XRP Releases Existing Ones. How Much More Demand Would XRP and Dogecoin Need to Offset New Supply?",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQaTRvcC0xMDJTXzRNZ25PRnVNUnpIeGxkcW5hdTl6bU9PTUZEZUdJT2JZSXRzWDVRWTBwUy1QVUxHQXQwbkNjNjduUm9vVGZNWnpPUWdVOHFxTnRKNldqZWFxVXJ5NnBKVjUxVVl2eHI2bnc4VEU4OVRfblB4cDZzWU1PV1U3dGU0aWJ0TnBWN3VxdWhTcjlIUDV0VUVJdw?oc=5",
-        "published": "Thu, 17 Dec 2026 02:03:00 GMT",
-        "category": "その他"
+        "title_ja": "エバーノース、5億XRP以上を保有、XRPNシェアあたりのXRP量は",
+        "title_en": "Evernorth Now Holds Over 500 Million XRP. How Much XRP Is Behind Each XRPN Share?",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVlBjWHh6NjU0dWNYSTQ5UVhGREo3N3ROWlpDNFBBMTd3dGw5UC0ybG9YQk9oQWZvRmtUNHpKXzhEYzhLR2h4aGx5UmlkZVZPSFktR2FYLVlFQ29KbmZPZzRwYklFQW9VanAxb0NJQ1Jlb29mSndYN2FaakFjaUFpbmE4X1J2Vy1Dd1VVdWRfQmkweVUtV2hJQg?oc=5",
+        "published": "Thu, 17 Dec 2026 14:31:09 GMT",
+        "category": "大口"
       }
     ],
     "SOL": [
       {
         "source": "The Block",
-        "title_ja": "Solanaの創業者Yakovenko氏、ポスト耐量子コンピュータ性確定のQ1目標は『かなり達成可能』と発言",
+        "title_ja": "ソラナのアナトリー・ヤコベンコ、第1四半期ポスト量子ファイナリティ達成は「非常に容易」と発言",
         "title_en": "Solana's Anatoly Yakovenko says Q1 target for post-quantum finality 'pretty easy'",
         "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQdHRkSElwZXBNUkRpcmZ6eHVSdkc4OUstcTNyOFF3OXMxd2VUVE1BVE1xcy0zQWh6MGFFT1A5czNIQ2ZwbFM3R2NxUW1hM3Rhc2E3aWZseXF2Q3YyWERJd3VHMGZGamxLM2RYcDg3SC0xdGR1Sjc3Um1HeExETW05N3Y2TXNBUVEzczNmMm1LcFVNZHhEVWY2bld3MjdZWV9XUng5cUZpZFY3SnRoNG5HUDRIWQ?oc=5",
         "published": "Thu, 17 Dec 2026 07:16:00 GMT",
@@ -45,8 +62,26 @@
     "ADA": [],
     "DOGE": [],
     "SUI": [],
-    "LINK": [],
+    "LINK": [
+      {
+        "source": "The Block",
+        "title_ja": "オンド・パープス、チェーンリンク・データ・ストリームスを採用、米国株16銘柄先物に対応",
+        "title_en": "Ondo Perps adopts Chainlink Data Streams for 16 US stock perps, including Apple, Coinbase and Tesla",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZlpyckdXM0xqQTFtRUVpTkNKc1JuUi0wSWNKWFNYZ0xfalhhT2JWMFRBUmVkMVg3TlJNcUF2V1V5dEhfaU1xTGEyOVZ6ZnNrX29zRXZObUlhUWFLYmFfcnJMNXRRMVhWbTlhalRlUzdUdHZuR0p5MDRURzJuYURuTHlRTjlXTlV6dTlKZEcwb1dLRUJxTVFkS2NUdmlzOGhDQU5oeUJnbHAtYjdnM0E?oc=5",
+        "published": "Thu, 17 Dec 2026 18:05:00 GMT",
+        "category": "採用"
+      }
+    ],
     "SHIB": [],
-    "AVAX": []
+    "AVAX": [
+      {
+        "source": "The Block",
+        "title_ja": "アバランチ、マルチシグ・ウォレットにポスト量子セキュリティをもたらすキルを発表",
+        "title_en": "Avalanche unveils Quill to bring post-quantum security to multisig wallets",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORm9aZTQ3WnJDUjZWX3M2V0hjRi1LMXFIWlQ5azhjNXVQNlA3X2ctX1lYZVZHbVdaRThleFl2ek81YVFWbVJJR3Bub1dnZFNjeUlDVXRESlB4QS1MS0xfVl91RHV5UXJCT0tfb3FGWnFlVGd3ZEIxR0swYkJicVhsTzQybkxVWFBiX2xtam84T0hmaFlnYUk2N0YyZ1NFLU1yUFNOSkR5U1o4MU9vR0QzRkZrdUJ0SExoUWxTSE9hU21kQk9L?oc=5",
+        "published": "Thu, 17 Dec 2026 14:00:00 GMT",
+        "category": "その他"
+      }
+    ]
   }
 }
