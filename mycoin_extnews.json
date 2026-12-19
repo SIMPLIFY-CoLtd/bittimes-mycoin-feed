@@ -1,42 +1,34 @@
 {
-  "generated_at": "2026-12-18T21:48:12+00:00",
+  "generated_at": "2026-12-19T04:48:38+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
+        "source": "Yahoo Finance",
+        "title_ja": "シティグループ、AI・量子リスクを理由にビットコインの2027年価格目標を半減以上引き下げ",
+        "title_en": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQempUaU5ONFJMRm1YbzNLSUtGQ3lieG82dTFHbU9CVW51czFPU3ZtOUV1dUZoc0RGcWg4MV9CdkdkLW94R1JKWU1pQnZ4UndHaklsUmZhNmdBSWYzLXlzZDZHV2ptM0s2R1RtRkNGdHFmVDFNX3VsR1paVXFhZ2FqRk5RelVEZDc5LS1yMU4wdHNaYmZrZnlxS21fY3VvOFBZ?oc=5",
+        "published": "Sat, 19 Dec 2026 03:52:00 GMT",
+        "category": "発言"
+      },
+      {
         "source": "CoinDesk",
-        "title_ja": "クジラ投資家がビットコインを取引所に送付、送信量が増加",
+        "title_ja": "クジラ投資家、取引所へのビットコイン送金を加速",
         "title_en": "Whale Investors Sending More Bitcoin to Exchanges | CoinDesk Videos",
         "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPWGZKWF9ac3NCQjhXQkN5N1d2aGJjOXlVRUVTOEY3ODY4THpBUmU1N0ZoQXFucW9QMTY1TDhrdkNYNEFMN2RBWlNlcXJNZEc4aWR0YnZMV2FaM2hpTlVmTXRpUndKMS1ZUElELXc2VlZET3dlZEpkdGlUdE9tSHhlZDhnaTNzZ3NIZ2tkUmJjMUVMMExTUnN1Wk1VRlUtVWJhSzBmaVdDRHhhVVhPOGVYeldPNVo1R002RWs1ZWZBdlp1aVFNVUpFVzRfbFY5eVdORlZYTHMwNG9TdHZhSUtmNHBxYzVQNnlzVnRWOGZyTEU2RlhpUWxVTWdWMlVDSVN4Z2w0blhqeDZNUDVaanZ6NWJDT3d5QlJDOUxxZHhlLTdRblFDQTBrRUV4Z3Q4cm1vU1pybmlYdU1tQVYwNm80?oc=5",
         "published": "Fri, 18 Dec 2026 18:26:36 GMT",
-        "category": "大口"
-      },
-      {
-        "source": "Decrypt",
-        "title_ja": "ビットコイン・クジラが15年の休止後に2,300万ドル分を移動",
-        "title_en": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZFd6RDFYN3U3SVJ4SEZiZU5rVVlxVnlGMm8wWUljamE5alRHVTY0WEU5d2dmTHRZbmtXUXJKcFhrT2pvZ1RiTFI2LWFHeDhBVy1yYmR3U0VFYWtxUG9ldEFTZlJWak9EcVpHaGdadllZVldYYmFXY2wwZkZnSWwtQmxUd3E?oc=5",
-        "published": "Fri, 18 Dec 2026 17:08:44 GMT",
         "category": "大口"
       }
     ],
     "ETH": [
       {
-        "source": "Decrypt",
-        "title_ja": "暗号資産の盗難が記録的な100億ドルに、北朝鮮による被害が大半",
-        "title_en": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Uc21jdy1aaFJ5REZrY3E4RVZTaXc3eE9abTVMMHRUMnFVUG9vOFc1b0Z0MTZSTXVuelp3dV9zcldvNzRNR3gzb041U0lZdTltSmJualBZMXFCRUdQbllmVk5xcHZkT3h5dHNYdS1SRkduZGp0WkNDM2cxSlBHZlE?oc=5",
-        "published": "Fri, 18 Dec 2026 21:36:02 GMT",
-        "category": "ハッキング"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "暗号市場12月17日：SECのDeFi展開で、ビットコインが4.5%上昇、イーサリアムが10%近く急伸",
-        "title_en": "Crypto Market Today, Dec. 17: Bitcoin Surges 4.5% as Ethereum Jumps Nearly 10% on Major SEC DeFi Development",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM21rbUY0aWZwbEpIMnhBeHdxeS0zMlVVbXVMTHBwTFBpa1FSS055N05JY3h4WGhKbFhsa0xWczBpakplNUhDN3loMlUyWE1QZElZMlNkcGhwNnFXQTB2QlNyMTZldDlKZUN4YmNNX3cyd1JUakkxaXFEVFAtR1hZZUVzNzJ6YjJXWWFVVUtfZlV5VXRGcHc?oc=5",
-        "published": "Thu, 17 Dec 2026 23:04:06 GMT",
-        "category": "規制"
+        "source": "The Block",
+        "title_ja": "イーサリアム開発者、ポスト量子セキュリティ優先で20のHegotaプロポーザルを廃止",
+        "title_en": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTBBTzEwcE5lTl9NRjJYajA4S09JV2hFVElZMXVEVUUyeXc2c05FSWZIRDR5cl84N1czc18temJsZ1V4Q2VnWHdfQVFJN01JbDU2dFRqVTliN3J6UGRxSXFKT0xGdXQtb192aWlCU3g4UkFPNkdLdkZBYmpQLVR6MjFZelpXYnRIVDN4X3MtbnpPS09KdkxPRWxpQWpidF9BTTVCSENNMUNsNG80cVlKVFVXY0FITE5qV0pmYzJIZ0RUVGg1Q19jSk55LW1SaEtt?oc=5",
+        "published": "Fri, 18 Dec 2026 16:53:00 GMT",
+        "category": "その他"
       }
     ],
     "XRP": [],
@@ -47,7 +39,7 @@
     "LINK": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "Chainlink（LINK）今週上昇した理由、3つの発表が関係か",
+        "title_ja": "チェーンリンク(LINK)価格が今週上昇している理由、3つの発表で説明可能か",
         "title_en": "Why Is the Chainlink (LINK) Price Up This Week? 3 Announcements May Explain It",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcFQzS1hXLWU1NHFrQUtQQ29VbWdFN1FXOWpRVlJfeTk0YWJMZnpVbDNoRXhaMGZwRmdsQlJiV2ZOWExNeVVxTk1OdXYwVlJHMmhrTy1sOXhOOERDUUlPdUtRbzFmcG5rOW9Db0ZOcG5aSi11UzA3RnhWeG1RdTRsQ2plNWxtQy11Ulo5dEtoVk5GLV9LNHc?oc=5",
         "published": "Fri, 18 Dec 2026 08:04:57 GMT",
