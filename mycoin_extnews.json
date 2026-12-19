@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-19T04:48:38+00:00",
+  "generated_at": "2026-12-19T11:47:52+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "シティグループ、AI・量子リスクを理由にビットコインの2027年価格目標を半減以上引き下げ",
-        "title_en": "Citi Slashes Strategy Price Target By More Than Half As AI Quantum Fears Weigh On Bitcoin’s 2027 Outlook",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQempUaU5ONFJMRm1YbzNLSUtGQ3lieG82dTFHbU9CVW51czFPU3ZtOUV1dUZoc0RGcWg4MV9CdkdkLW94R1JKWU1pQnZ4UndHaklsUmZhNmdBSWYzLXlzZDZHV2ptM0s2R1RtRkNGdHFmVDFNX3VsR1paVXFhZ2FqRk5RelVEZDc5LS1yMU4wdHNaYmZrZnlxS21fY3VvOFBZ?oc=5",
-        "published": "Sat, 19 Dec 2026 03:52:00 GMT",
-        "category": "発言"
+        "source": "Forbes",
+        "title_ja": "ビットコイン、『壊滅的な』暗号資産攻撃に備える、『極度の恐怖』がパニック売りを加速",
+        "title_en": "Bitcoin Braced For ‘Devastating’ Crypto Attack As ‘Extreme Fear’ Fuels Price Panic",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcjJzSFBvNGZKb012NHkzRGhNY2xlUXB5aGo4SHR3R05BNnJIZGVRMWlfcmJFZjljeUV4bTRXWk9nMm9GeUpIVGFyYTdpeXRERGs5UjJYMWs4c0hhOU5zbHRtNkVEYUYwdkVyZkt2R3FFU3U5VU9JXzRFbWlDd2dZOHk1dXVUdjdFMHh6c1lhYnZ6YjlTUThJMHBDV0NpUXNUSDByMEFULXMwMXdkenVNcTBxVkRaYkYtX0RiMXVSc1E0WUxoMEhVX0pmcC05a2M?oc=5",
+        "published": "Sat, 19 Dec 2026 09:55:20 GMT",
+        "category": "その他"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "クジラ投資家、取引所へのビットコイン送金を加速",
-        "title_en": "Whale Investors Sending More Bitcoin to Exchanges | CoinDesk Videos",
-        "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxPWGZKWF9ac3NCQjhXQkN5N1d2aGJjOXlVRUVTOEY3ODY4THpBUmU1N0ZoQXFucW9QMTY1TDhrdkNYNEFMN2RBWlNlcXJNZEc4aWR0YnZMV2FaM2hpTlVmTXRpUndKMS1ZUElELXc2VlZET3dlZEpkdGlUdE9tSHhlZDhnaTNzZ3NIZ2tkUmJjMUVMMExTUnN1Wk1VRlUtVWJhSzBmaVdDRHhhVVhPOGVYeldPNVo1R002RWs1ZWZBdlp1aVFNVUpFVzRfbFY5eVdORlZYTHMwNG9TdHZhSUtmNHBxYzVQNnlzVnRWOGZyTEU2RlhpUWxVTWdWMlVDSVN4Z2w0blhqeDZNUDVaanZ6NWJDT3d5QlJDOUxxZHhlLTdRblFDQTBrRUV4Z3Q4cm1vU1pybmlYdU1tQVYwNm80?oc=5",
-        "published": "Fri, 18 Dec 2026 18:26:36 GMT",
-        "category": "大口"
+        "source": "The Block",
+        "title_ja": "ビットコインの『量子耐性計画』がTripwireを廃止、古いBTCウォレットが9200万ドル移動など",
+        "title_en": "Bitcoin's 'Waystone' quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQSnpIa19OdFJqREFSU0szNGNoZUF2ZGZSV041LTZoNW1lZzBWc2t2ZDRhenNJY1FjZFI5MWdxYWNtYWZMUE9TTWdQMWRrbGJfZ1dmWnZ4NWNEWUhtX0FTTlBaSDdYaGdlQzd5c1MtcjFXVl9tcnBDZnpsa19WQVhkT3U3TTRiSWJrSkxJeWRWU2QzWnlGU1NJV2NTWjF0MUkyZDBxa3FqWERYS3Rzb3J3Q1BYTEZQOV82ZTFCMFRUZ2YxX2ZkYXhsUVRwdldrRFlVRFluUExUT2NhaUFtZ05fQ3FuWUQ4dVphRWNMOA?oc=5",
+        "published": "Sat, 19 Dec 2026 05:30:00 GMT",
+        "category": "その他"
       }
     ],
     "ETH": [
       {
         "source": "The Block",
-        "title_ja": "イーサリアム開発者、ポスト量子セキュリティ優先で20のHegotaプロポーザルを廃止",
+        "title_ja": "イーサリアム開発者、20のHeigota提案を廃止し量子耐性セキュリティを優先",
         "title_en": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPTTBBTzEwcE5lTl9NRjJYajA4S09JV2hFVElZMXVEVUUyeXc2c05FSWZIRDR5cl84N1czc18temJsZ1V4Q2VnWHdfQVFJN01JbDU2dFRqVTliN3J6UGRxSXFKT0xGdXQtb192aWlCU3g4UkFPNkdLdkZBYmpQLVR6MjFZelpXYnRIVDN4X3MtbnpPS09KdkxPRWxpQWpidF9BTTVCSENNMUNsNG80cVlKVFVXY0FITE5qV0pmYzJIZ0RUVGg1Q19jSk55LW1SaEtt?oc=5",
         "published": "Fri, 18 Dec 2026 16:53:00 GMT",
@@ -36,16 +36,7 @@
     "ADA": [],
     "DOGE": [],
     "SUI": [],
-    "LINK": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "チェーンリンク(LINK)価格が今週上昇している理由、3つの発表で説明可能か",
-        "title_en": "Why Is the Chainlink (LINK) Price Up This Week? 3 Announcements May Explain It",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPcFQzS1hXLWU1NHFrQUtQQ29VbWdFN1FXOWpRVlJfeTk0YWJMZnpVbDNoRXhaMGZwRmdsQlJiV2ZOWExNeVVxTk1OdXYwVlJHMmhrTy1sOXhOOERDUUlPdUtRbzFmcG5rOW9Db0ZOcG5aSi11UzA3RnhWeG1RdTRsQ2plNWxtQy11Ulo5dEtoVk5GLV9LNHc?oc=5",
-        "published": "Fri, 18 Dec 2026 08:04:57 GMT",
-        "category": "発言"
-      }
-    ],
+    "LINK": [],
     "SHIB": [],
     "AVAX": []
   }
