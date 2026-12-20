@@ -1,31 +1,56 @@
 {
-  "generated_at": "2026-12-19T21:06:38+00:00",
+  "generated_at": "2026-12-20T04:38:13+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン投資家が2011年以来の最悪月間リターンを記録、149万BTCの損失が2018年・2022年の弱気相場を上回る",
+        "title_en": "Bitcoin Investors Record Worst 30-Day Returns Since 2011 As 1.49M BTC Losses Surpass 2018, 2022 Bear Markets",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ2FnZWxxdzVVTVZHanJkM2c5LUZibzVuQU5pZ05rZTl6LVdhYzc2b1RqVHZBQ0RwQmIzU0VQV29NRXNfX3VKdVhxZGRMZzJxZ1FFVXFVbkd5VUF6QmM0UHI4MGtfVHotS2syRDJrbi1rMHJOZTZxS0R3R3RfUUYxNnBtSFI5MFBUZ0hSMGlMRkJNakJFWHNOSWRkeEN1STA?oc=5",
+        "published": "Sun, 20 Dec 2026 03:20:00 GMT",
+        "category": "その他"
+      },
+      {
+        "source": "Forbes JAPAN",
+        "title_ja": "約42兆円分のビットコインが量子攻撃の恐れ、27の暗号資産が対策を急ぐ",
+        "title_en": "約42兆円分のビットコインに量子攻撃の恐れ、27の暗号資産が対策を急ぐ──分散型の仕組みが困難を生む",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5WUkF6NjFYcjlBRFlidEdqR0lWSGkyUFNmemo4ZzYtVU42SmZtbHZENFB0TGxjVndldFFlTnFYQ091MHNZTHlaTXA4djZuTC1OZ3R1Z251UWFoUQ?oc=5",
+        "published": "Sat, 19 Dec 2026 22:00:00 GMT",
+        "category": "その他"
+      }
+    ],
+    "ETH": [
+      {
+        "source": "The Block",
+        "title_ja": "監査済みDeFiプロトコルPanopticとEVAA、150万ドル超が個別の脆弱性攻撃で流出",
+        "title_en": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNaDd4MmlkcFptQnNzWGpnMmZ1bk96Q0k1UFdKRkxyOEJ5WVdKRWN1OGVpZTI4YmtGZFQxVUVsRFhrSmQ0cnpqWE5tVUY0cGNnYTl1aGdvQ01DWUtZUE9WM1hpSktlS0lVcWw2eUpxQmk2cEg5bjJFemdPSW9PSktWVXA0ZGVwVXR1QXMzVXBCS1duWVlDN2luaFRwbkJVY0Y0Z1otVU11cm4tWS11cThxYVNWazVGRWR4eFZ2cVZ2cXM0OGxfQU4yVDZWTVFCZFg0?oc=5",
+        "published": "Sat, 19 Dec 2026 21:47:00 GMT",
+        "category": "ハッキング"
+      },
+      {
         "source": "CoinDesk",
-        "title_ja": "ビットコイン4万7000ドル突破、6%上昇。暗号資産ラリーでBTC・ETH空売り313万ドル清算",
+        "title_ja": "ビットコイン47,000ドルを超え6%上昇、暗号資産ラリーがBTC・ETHショート313百万ドルを清算",
         "title_en": "Bitcoin tops $47,000 in 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
         "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPdFFKNTBxUFlqWGdKdjI5cC1Ld3l1UmRYSzZZbkxsWU9wZ0VXVFVCVzNsUzdYYmdrVk9zY1N6RFJDNUNFME4zVDBxZ2Q4MUgwaVIzMjBtS2tFX0pkcl8wZ1VwMFNOR2w2SUxyNC1vdWF2UWdsaWpHeGJRSWlfQ3pOaWczU1hvM0l0czZTOWJMY0hsU2ZJSHEwNFFoclEzbTQ3MGtSMFphdFpvSHhVeXZ4aHk1U3pmUWVfNkdQMlY0QUZTamlxZjRv?oc=5",
         "published": "Sat, 19 Dec 2026 17:08:11 GMT",
         "category": "その他"
-      },
-      {
-        "source": "CoinDesk",
-        "title_ja": "テザー、金・ビットコイン投資で60億ドルの損失。USDT準備資産に再び懸念",
-        "title_en": "テザー、金・ビットコイン投資で60億ドルの損失 USDT準備資産に再び懸念",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPR0ZLTmdMNEp5SzdfdFprSGRKWEFkNDFzUUR5TWlaaUxWY0d5bGdlcDZ4amRuTnR2N09neHd4N0NzT3lEVUwzVVB4SzY0NHhrN0tCbENueU9WbGVkQUM5Q2lab05FLWswdl9neVItY3NkR3p5XzBaZXBFNzlVLXY4NVNNUUJoLXNSekJNTXBRc0s3TzktUHc4ZmpXZmFVY0w5LUtTSDlNNzdlbnJMalBqekE3aDAwRnRVNW41M1N3emRlcGduZmdEbXRJeXkwSjFybnhiTXh3?oc=5",
-        "published": "Sat, 19 Dec 2026 13:00:00 GMT",
-        "category": "その他"
       }
     ],
-    "ETH": [],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "ETF幹部がBlackRock XRP ETF投入を2027年初頭と予測。BlackRockの現在の発言は",
+        "title_ja": "XRP ETF、過去最悪の月間成績を記録。さらに下落する可能性は",
+        "title_en": "XRP ETFs Record Their Worst Month. Will Price Drop Lower?",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTk4SlhQWGkxVTRmQUliMFF1VDhGbkRWYmZCU1R6V251aVktaTZoN0p1UWNPRjNMUFFNNE9KMUJtWlVianVkcEpCNmhWdFdaQXV2UFI4MVc4cWIyY254ajhjQ3JNWWxwZnBLTnBRMDNGeTh3WDRqU1gtaktSejRtSmhzbWhZWTJ6Z3poTUZ3elhJUU5GZ2lB?oc=5",
+        "published": "Sat, 19 Dec 2026 20:44:56 GMT",
+        "category": "その他"
+      },
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "ETF幹部がBlackRock XRP ETF を2027年初頭までに予想、BlackRockの現在の見解は",
         "title_en": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEdiQ1BaZzVQR0JiWnliS3BUd1I0RzlXZWxqTzF3c3pvNW5SdjBybGRzcVh2bVFGUkRmd3p3Y3VhMG9kY1J2QlRhOWYtaURNa2oxaW9SdGxXVTdxbUh1UkxkaEE3TnM1WkthTUVxbHJ3SW1JN3lObWJoZ0UtY1ExMnNOT1I4Ti1XM01QLW5pT3VjN0Nwd0x2NTMwXzIwc2JDdVN2bg?oc=5",
         "published": "Sat, 19 Dec 2026 17:13:59 GMT",
