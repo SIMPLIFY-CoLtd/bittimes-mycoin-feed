@@ -1,31 +1,31 @@
 {
-  "generated_at": "2026-12-20T11:54:46+00:00",
+  "generated_at": "2026-12-20T17:07:07+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコイン、過去最大の量子移行を記録、エクスポージャーが30％未満に低下",
-        "title_en": "Bitcoin Records Biggest Quantum Migration, Exposure Falls Below 30%",
-        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOLU9mSVhoRW1CR29tejMtNVJPUGl3UTVPaUlZX1d4SUZxdFBFSmRRcnFHc1pxdXBpYlpZYk1vLXp5ajhnbzVYZVhrRVRxMUxRN3JyXzVHYzhFZUg1bnlDbm1WM2ZoU2szY00wNjdkQVQ4WWl2ZnJsak9La3FjTG1iMjBtUDA1RDFSYUplZVJab3gwN3J4QUs1Q2czVVZRTVZDeDVsSXpLYi1IZw?oc=5",
-        "published": "Sun, 20 Dec 2026 10:16:14 GMT",
-        "category": "その他"
+        "source": "Decrypt",
+        "title_ja": "北朝鮮は数分で暗号資産取引所から資金を流出できるが、現金化には数ヶ月要する",
+        "title_en": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNZE9aMll2NHBOb1dSWWFCNG8wMzg2QU5tN2F3alNPeFc1bXNyblZPVGM2LV9BSWttUzJVX2V3UnZuQ3lWQnJGQ3ZIUUdaRmI2Sm1FZDJoakpDVXhMQjREdC1MMjZfYzRRV3I0ZEFVVE5lN3lrai1RMkZUQVF5UnVJZHlKXzEtZ3RRVG5RbldZRmhudw?oc=5",
+        "published": "Sun, 20 Dec 2026 15:01:04 GMT",
+        "category": "ハッキング"
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "ビットコイン46000ドル上方維持、ETF流出と2027年の弱気予想が重荷に",
-        "title_en": "Bitcoin holds above $46k as ETF outflows and bearish 2027 forecasts weigh",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTk5qYWV3RlZXNzNUYTl1aDRrLTVxXy1SMXk5SFFScGJKWXVnOHZhSnQtOVBaUGxRTHVfMlQzdl8zeF9MWl90UEprWEVUeXdOeGxMZ09KQ1E4dkQ1OVRtdXpJOEcxTF9BR1RrdkxTVzgyMzYzX2daTHFUbkxmZmZVOXZpcFJyOUZEUnIyQ0UyZkFBSUxhQUtB?oc=5",
-        "published": "Sun, 20 Dec 2026 06:18:00 GMT",
-        "category": "マクロ"
+        "title_ja": "ビットコイン鉱業者がAI事業に転換、テキサスの電力を確保—CLSK、WULF等がBTC売却・数十億ドル借り入れ",
+        "title_en": "Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzFuS25vaVkwLWlyNmh2eFlheGozRHdDQzdlX0otMEJBMUw1Z0M1UmtNWnZEd0NFdk1WMnRfUU5ITFY0N2hObEczRUlxTHhPemNCMDh1LWs4VFc4S2lxU0FJcEpJa1lxdW02azBfT2VpRVpSaUlCZ2pFUmhseGpQX3JoQmFLYXphc2dRZnBPVzRVYlFrZTVidi1YV1BSYjA?oc=5",
+        "published": "Sun, 20 Dec 2026 12:07:56 GMT",
+        "category": "大口"
       }
     ],
     "ETH": [],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "XRP ETF、過去最悪の月を記録、さらに価格が下落する可能性は",
+        "title_ja": "XRP ETF過去最悪の月間成績、価格はさらに下落するか",
         "title_en": "XRP ETFs Record Their Worst Month. Will Price Drop Lower?",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxObTk4SlhQWGkxVTRmQUliMFF1VDhGbkRWYmZCU1R6V251aVktaTZoN0p1UWNPRjNMUFFNNE9KMUJtWlVianVkcEpCNmhWdFdaQXV2UFI4MVc4cWIyY254ajhjQ3JNWWxwZnBLTnBRMDNGeTh3WDRqU1gtaktSejRtSmhzbWhZWTJ6Z3poTUZ3elhJUU5GZ2lB?oc=5",
         "published": "Sat, 19 Dec 2026 20:44:56 GMT",
@@ -33,7 +33,7 @@
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "ETF幹部、2027年初旬のBlackRock XRP ETF予測を表明—BlackRockの現在の見解は",
+        "title_ja": "ETF幹部がBlackRock XRP ETF を2027年初までに予測、BlackRockの現在の見方は",
         "title_en": "An ETF Executive Predicted a BlackRock XRP ETF by Early 2027. What Is BlackRock Saying Now?",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxONEdiQ1BaZzVQR0JiWnliS3BUd1I0RzlXZWxqTzF3c3pvNW5SdjBybGRzcVh2bVFGUkRmd3p3Y3VhMG9kY1J2QlRhOWYtaURNa2oxaW9SdGxXVTdxbUh1UkxkaEE3TnM1WkthTUVxbHJ3SW1JN3lObWJoZ0UtY1ExMnNOT1I4Ti1XM01QLW5pT3VjN0Nwd0x2NTMwXzIwc2JDdVN2bg?oc=5",
         "published": "Sat, 19 Dec 2026 17:13:59 GMT",
