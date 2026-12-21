@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-20T21:22:50+00:00",
+  "generated_at": "2026-12-21T05:04:33+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "The Block",
-        "title_ja": "ビットコイン開発者がHashstone量子アップグレードめぐり対立、Waystone共著者が「システミックリスク」を警告",
-        "title_en": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of 'systemic risk'",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOWmdQMkZkU0pnT3pNT1lIOElLTVR2eGVpLW5qVm5wZ18tZ0tkR0J5Y01nSlpJMGJNYkdwb1ZxenF4VHZ0SHNhZmM4UkNrYTF2THFWNG1fQWNrRDZIWGxJWGt1ZE5fNXZjLUNVdmxWMW9kOU5DS0tUTG1FT1FNblBXd3FmcXNTSWJBS1poRFhGTHNlaEx3UFo5VUR5S1hRSzlIZlpsOFVza0ZMbFNzR3pGMF9uUUN3SWMzaG53aDg4QXViYU1PUW1OblVvVngtNm4zZDhqSkVnYWstUURoZ3dsOFdKY3BZS1NJQnlFNXFXSQ?oc=5",
-        "published": "Sun, 20 Dec 2026 18:12:00 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン、ETF流出とセキュリティ懸念で46,000ドル下回る",
+        "title_en": "Bitcoin falls below $46,000 as ETF outflows, security fears weigh",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZkVrNUZXYnJLYndOQV9yWEFkNjZDUHhlZlRGNk5oeDEtR0F5S0RJZ1hjalpiVWFUODB3S3YteXY1UndyeVFjOXFYYm1ieC0wZEZKZ3BrVFhYWVk4cUVvbHluTWJ0YW9nT2FrOUNla0M1WWVTQmUxTWRhQV84SEo5MndCV3BCLWowb0JBNVUtQzBKdU1ZYlE?oc=5",
+        "published": "Mon, 21 Dec 2026 04:40:00 GMT",
         "category": "その他"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコインマイナーがAI企業へ転身、テキサス電力を確保。CLSKはBTC売却、WULFは数十億ドル借入",
-        "title_en": "Bitcoin Miners Turned AI Builders: IREN, CLSK, GLXY Lock In Texas Power As CLSK Sells BTC And WULF Borrows Billions",
-        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdzFuS25vaVkwLWlyNmh2eFlheGozRHdDQzdlX0otMEJBMUw1Z0M1UmtNWnZEd0NFdk1WMnRfUU5ITFY0N2hObEczRUlxTHhPemNCMDh1LWs4VFc4S2lxU0FJcEpJa1lxdW02azBfT2VpRVpSaUlCZ2pFUmhseGpQX3JoQmFLYXphc2dRZnBPVzRVYlFrZTVidi1YV1BSYjA?oc=5",
-        "published": "Sun, 20 Dec 2026 12:07:56 GMT",
-        "category": "大口"
+        "source": "CoinDesk",
+        "title_ja": "アダム・バック氏がサトシのビットコイン移動について言及し推測呼ぶ",
+        "title_en": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMTJJaXdOeXlIQ3hVOGxnSnFNQkQ2VW9NS3ZCMTh5RzlmbVdzWHhYUzV2WTlFVUtWLTRLQ1VrUVlzQ3VBZTRVcWtyalh6TTNwMktUTW1zZGxBX0JjZmJMWnVpOVpGdUpfWEtMNTRtc0ZQdS1oZ2JvYXJrbkd3bFo0bzFNTkpsU04zbW9yRUY4UFpYYVZHWTYyS3lsSVN6VENtSmduRTFHTFU5M2NGWjBEcW8zZXZIRmt5eGxB?oc=5",
+        "published": "Mon, 21 Dec 2026 01:28:00 GMT",
+        "category": "発言"
       }
     ],
     "ETH": [],
@@ -28,7 +28,7 @@
     "DOGE": [
       {
         "source": "The Block",
-        "title_ja": "攻撃者、doge.gayブリッジで70垓枚の偽DOGEをミント、500万ドルを持ち逃げ",
+        "title_ja": "doge.gayブリッジで攻撃者が2septillion個の偽DOGEをミント、500万ドルを盗難",
         "title_en": "Attacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million",
         "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOUFFc01iS3ljMWkwS2swVGk4aWFFRnRQNmdTLVVOd3NIX3ZmLVNvdkt5djJkNUxuSGM2QmpweEVSbTdBM2tNTFM4Y014d3ZKMkEwUVdUQ193LTRhWjRjTVJxOG9MMVBNN0xZR1k5dUJwcXdFM053WHJvc2lJREdzWmlUbzZPWWxTV0xiNHlFSmpVb3JwZTRnMVhUa1Y4MWdVSDhxVVZQTjJySXd2bGlCYXluX211elVjRTItUk00a3JUSXJpLVFQOU1kazhiRHZm?oc=5",
         "published": "Sun, 20 Dec 2026 21:13:00 GMT",
