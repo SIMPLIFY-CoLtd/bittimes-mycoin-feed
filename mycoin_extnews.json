@@ -1,55 +1,63 @@
 {
-  "generated_at": "2026-12-22T06:22:30+00:00",
+  "generated_at": "2026-12-22T16:36:38+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "日本経済新聞",
-        "title_ja": "ビットコイン、量子解読の脅威で下落 2026年は初の2年続落に",
-        "title_en": "ビットコイン、暗号解読の脅威で下げ突出 26年は初の2年続落に",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTZ1p0dTBNeDlUNDlCZEd4Ui1fOTJFUm93ZDl2bGNJdll1YzhIcTlzUmFWdk1HS01VT0JOY2xXRG5XOVJ3Y1FxZUN5cjQtSjJrbXU2SWZ0X2ZYZ1k2SU40NWlfbmZSUGRrLVlQcg?oc=5",
-        "published": "Tue, 22 Dec 2026 02:00:00 GMT",
+        "source": "Decrypt",
+        "title_ja": "「レバレッジは市場に残っている」ビットコインが45000ドル近辺で推移",
+        "title_en": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3ppcl95M29EUnh2TF9XcFFPYnprNkNmN2I0b1pNd1BGWEx6S2FCTzlSM1BaMWFGREprbi1ud2dZOFFFdDdrVnFnY3BBakVZUGR5cHFrOTByVXhJbkQwalRCRGgwc1hjX2pqbS15ZnktazA3dHJCeHJoRGs1MHFyaDJWcF9GNEk2cjlDSw?oc=5",
+        "published": "Tue, 22 Dec 2026 15:18:13 GMT",
         "category": "その他"
       },
       {
-        "source": "Bloomberg.com",
-        "title_ja": "ビットコイン弱含み、AI株の反発がデジタル資産を尻目に",
-        "title_en": "Bitcoin Weakens as AI Stock Rebound Bypasses Digital Assets",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXkyUEMzb3FxU0NpZXNmTjZTNEt1WThVaWtUdXRucU5iVE1NeUs4M3R2dzZEX2dPUHpZTmlXRGowUE1DZklmRmpRY2NxMHZQRkotaE82ZmNBSU44UWo1YU9udkNweE5Sa2I4Um9QeXRQZnZNbzVYWkp1bEx3T2lTU3R2eWNJT05mTGVYQWlxQ1NseXk1SWoxYURzOXhxZVZ3Zk1iUk9xRDR1dXdBODNyTmNRcWc?oc=5",
-        "published": "Mon, 21 Dec 2026 21:13:40 GMT",
-        "category": "マクロ"
+        "source": "Yahoo Finance",
+        "title_ja": "サム・アルトマン、AIがビットコイン投資家を揺さぶった後に暗号技術者と協働したい意向",
+        "title_en": "Sam Altman wants to work with cryptographers after AI rattled Bitcoin investors",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU25tOVltUGtxY05VeXdiR0lNX2pjQ3Q2bTNBTWQyTEVvY3dOSDF4aEtBaXFPaG1TRmlqcUEtZHVxcmUxMnFlcDc5Wk5JaHFSUnhxZkFXRVJRMWExMGc2UlF2aG52UlRfZXFhM2swUkktN0E5UmpKV3ZiekR3NlVMMmVYckQ0N3V5emhZN2U2YmpkaHhTUWJ5TFhwek9XLXFN?oc=5",
+        "published": "Tue, 22 Dec 2026 11:15:39 GMT",
+        "category": "発言"
       }
     ],
     "ETH": [
       {
         "source": "CoinDesk",
-        "title_ja": "イーサリアムの初期購入者、3万1600ドルを1億5500万ドルに 6年ぶりにETHを移動",
-        "title_en": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaW9FekRGa3o3TXhrZkQ5bDJJZ1FUVzZUSnozUnM5c3RRNE9EQkdrWGxlTG9mdEFDU0IydllfWEprYmFqYXgtdG5CV185TGtRRkViZ2hSaW9zWE5xaUZaekpKQVJrT1pneDU4SlA3VGNPS0RPZTNxc3BXMV9rWWROZ0xzbHFZdkU2WkY5S0NRbUNhaW96b2VfbDd1WkpmOUl0enRkVFJhREVyWUtBV1dlX3RyUkg2NmNhbjJoR25vNTJ0Rktf?oc=5",
-        "published": "Tue, 22 Dec 2026 05:28:05 GMT",
+        "title_ja": "トム・リー、110億ドルの損失後、ビットマインのイーサリアム買い入れ停止",
+        "title_en": "Tom Lee ends Bitmine's ETH buying spree after $11B loss",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcnNlVkgwV2hyWS1xeUpQV0pqVTVIV0hjSFhjYUx4YWtNLTBjSEdXNUM3T1JOZTQtZkhJZEV5SV9yelhrRUFrTWt1OWRaWnVKc1gzbm9PQUw5WWt5MEFSazg5c3VoZVVIVlQ4N2VTUFJMeEU5ZU5pT1EyblFnUHk3aHIxcFdrd29ib3pUUQ?oc=5",
+        "published": "Tue, 22 Dec 2026 15:56:38 GMT",
         "category": "大口"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "イーサリアムの初期購入者、3万1600ドルを1億5500万ドルに 6年ぶりにETHを移動",
-        "title_en": "イーサリアムの初期購入者、3万1600ドルを1億5500万ドルに 6年ぶりにETHを移動",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYjBMcUZjYXBQdE82VV81eG8yWHYtbW9sYVFCV1V0ZlAycXFIbVFWUWRFaFE2eFpJNjRPR0xiWW9LZUg2UVpIa3hYbTd3aEJJeDd2NWl0UUlzUG8wOXFZem1CSC0zWGVlM1Etd1FNQWNyVGlNT3hyTUZUU2czMDhYLWhrcGxENG5vcWZHaUZaRDRTVjJWTmVSODlJRV8wSm9QTGJrTHBoX3VkUWtuOVRRU1hrdEhtdHNob1htak1xcTM5X1M4b2JtVw?oc=5",
-        "published": "Tue, 22 Dec 2026 05:28:05 GMT",
+        "source": "Decrypt",
+        "title_ja": "モーニング・ミニッツ：トム・リーのビットマイン、イーサリアムの5%に到達―その次は",
+        "title_en": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2M0WW43TTJVNWNoNGtxbFF0SHJveUFqY0txRDMxRWR0bF9wN2E3SWZVS1FGbUtDaTBBQllzUHRNZG43YXd6RENLMHJkYWgyYnRtSFNZQmI3WTExUDRxRklGc0J1QmRRY21SN1R3Y1JvNGJqSXpJOWpIUlUyb1NlTTJQV3hlZUhtX25pcUdn?oc=5",
+        "published": "Tue, 22 Dec 2026 13:06:49 GMT",
         "category": "大口"
       }
     ],
-    "XRP": [
+    "XRP": [],
+    "SOL": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "トランプ当選から2年、ビットコインは35%下落する一方XRPは47%上昇",
-        "title_en": "Two Years After Trump’s Election, Bitcoin Is Down 35% While XRP Is Up 47%.",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1pDeF8tUkViVkRZWVVjc1lrMTJZSWgxdWpHVXBobDN2LVlLQVdVZnhhb0pmcVVON0VtaURsdXlkdnEwaEZReHFoUUNkZ0xEVEpJV3dJYjEzS0hiLXQ0dHFUal9qWTZlSlQ0cDI5UlU1ME5MOThIY3dmMVBNdEhpUlJnNTl6QnE0X21ESG5tTnEwWnZkYTFyQXplckRUdw?oc=5",
-        "published": "Mon, 21 Dec 2026 16:26:21 GMT",
-        "category": "マクロ"
+        "source": "CoinDesk",
+        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表、10億ドル目標",
+        "title_en": "Kraken's xPO names first issuers for tokenized share offerings on Solana, targeting $1B",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY1ZwR29VR3oxc1FaMlM5STdIRnpING5Zd1pKd3lHUHM3ZEVuWGk1Nm02Qlp5QzAtOV9PTm9MZG9JbHYxNklwTUdFcUxIVTUxZkVsOWJIMU0tT3lDcGNqMm5mS3VUWUY2dDZnU19rTzltTnoyaTFEZy1HS2NpZ19rY0RWbDF3aHRlZTVRdC1NV3psaFQ0TVB3WWdHUXdIdVE3TkdwZ3c1TFN2cDh0TEtGMzYzODUwOFh4QkthV1ZWMy1XM2ZnMnI2U2FHSHFITTFwM3dnUDljVUo?oc=5",
+        "published": "Tue, 22 Dec 2026 13:42:49 GMT",
+        "category": "採用"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表、10億ドル目標",
+        "title_en": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表 10億ドル目標",
+        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWFDSnh0QjZ3UzJBTVYtMktZTXJMRkdSU0hpX3BFaVFRSk81dWJ2Zk95WHVraEJ4aXNaV29RUHVGM3g4MzQ3VzFuUEl5ZXY3clBJYmVldThkc1hiSjJQc1NqT0NGS0d3N25pdnMtcFdqd2pKVWRzS3B6U0EwdzRwcllTeXZaZTU4VXpVWE5XS3E3RTV0Y1AtR0dNQXpGVUpJWDcwbHJCQXhvNWNCN1dCVy00VmJRbzhOUVlmUXd4X1d0dE1SQ2pXWE8yNm1qNy00Vk9ENHVXai1LNWhQ?oc=5",
+        "published": "Tue, 22 Dec 2026 13:42:49 GMT",
+        "category": "採用"
       }
     ],
-    "SOL": [],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
