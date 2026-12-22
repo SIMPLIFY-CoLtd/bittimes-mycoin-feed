@@ -1,65 +1,57 @@
 {
-  "generated_at": "2026-12-21T22:27:54+00:00",
+  "generated_at": "2026-12-22T06:22:30+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "SEC規制611廃止 ウォール街と暗号資産市場の競争が活発化し得る理由",
-        "title_en": "SECのルール611廃止 ウォール街と暗号資産市場の競争が活発化し得る理由",
-        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPaVprLXYyNUQxUkNLY2NhdEowVk0zNkRXaVhEcmRoUm44VmRGMEQyMzR6Vzk2UktaS1F2cTZrb200ZlBJU19ZWlM5NkNBdzVDWFFQQi1iYjhqNV9BY01OUnFDelVvcjZUT1J2c003aGE3cEtlTnNYalNnT21SVHpNWHZWd3NtTmFnYjVZeVRHbUNGZU9QYVQ2LUFGZTJGNF9Jbkl6VUh0UnBPU0xoeHZvUERFMXduNml1WHdHSjNKcnMxa1diLWduYmt5SGppVTgtNEE?oc=5",
-        "published": "Mon, 21 Dec 2026 20:48:37 GMT",
-        "category": "規制"
+        "source": "日本経済新聞",
+        "title_ja": "ビットコイン、量子解読の脅威で下落 2026年は初の2年続落に",
+        "title_en": "ビットコイン、暗号解読の脅威で下げ突出 26年は初の2年続落に",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBTZ1p0dTBNeDlUNDlCZEd4Ui1fOTJFUm93ZDl2bGNJdll1YzhIcTlzUmFWdk1HS01VT0JOY2xXRG5XOVJ3Y1FxZUN5cjQtSjJrbXU2SWZ0X2ZYZ1k2SU40NWlfbmZSUGRrLVlQcg?oc=5",
+        "published": "Tue, 22 Dec 2026 02:00:00 GMT",
+        "category": "その他"
       },
       {
-        "source": "The Block",
-        "title_ja": "Strategy社が1,500 BTC購入 ビットコイン投資額が855,000枚に Striveも追加購入",
-        "title_en": "Strategy buys 1,500 BTC, lifting bitcoin treasury holdings to 855,000 as Strive adds 40 more",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQMldqQzVnVFdEaGhPd3F3SERSaFZvOU9RYWRyQ3BmMWNzVU1aX0s3Z1FxRFcwWVJOMXQtdHN1aWhBcnlxbTRYRzlyZUJxZXMyUUN1YVFVT0Z2cE51ZGlwbUdRdDhEdXZLV0poVXpHV1pzSDc2WGxJZERRalA3QXdRQ1JwaHJpcHJOY3cyZDg3SkFXVXczdkg1SG5oek1lUFI3VEQ2cXEyaUZFUWs?oc=5",
-        "published": "Mon, 21 Dec 2026 15:57:00 GMT",
-        "category": "大口"
+        "source": "Bloomberg.com",
+        "title_ja": "ビットコイン弱含み、AI株の反発がデジタル資産を尻目に",
+        "title_en": "Bitcoin Weakens as AI Stock Rebound Bypasses Digital Assets",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNQXkyUEMzb3FxU0NpZXNmTjZTNEt1WThVaWtUdXRucU5iVE1NeUs4M3R2dzZEX2dPUHpZTmlXRGowUE1DZklmRmpRY2NxMHZQRkotaE82ZmNBSU44UWo1YU9udkNweE5Sa2I4Um9QeXRQZnZNbzVYWkp1bEx3T2lTU3R2eWNJT05mTGVYQWlxQ1NseXk1SWoxYURzOXhxZVZ3Zk1iUk9xRDR1dXdBODNyTmNRcWc?oc=5",
+        "published": "Mon, 21 Dec 2026 21:13:40 GMT",
+        "category": "マクロ"
       }
     ],
     "ETH": [
       {
         "source": "CoinDesk",
-        "title_ja": "Bitmine(BMNR)が供給量5%達成後のイーサリアム(ETH)購入停止 トム・リー氏が言及",
-        "title_en": "Bitmine (BMNR) stops buying Ethereum (ETH) after reaching 5% supply goal, Tom Lee says",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOSGlIVDhVcjV3Y2RQdUJkUnlFUmJXckR3aGZ1SnRJSjdDbzdNY0FsRUJaaWYyYjh1YXhXREhnaUk5S2liRGVFR1ZoMEkzblAwZHA0Z0dpdU5uemh2b29aUjBPeTlPTVBiSm5mNXh2Qmk3Q0xnd1BpM21LRG5Gd09SZGRxVWFFRy1iVUpBYkZUSXZTWWpDQVU3bzh5clFGczRNaHUwT01DdGNMWVhHLXdjcUtpY3hjVnJhV3dhNGVMM0NGSG8yMDhfVlhRYkJrekRZVzl2Mw?oc=5",
-        "published": "Mon, 21 Dec 2026 16:49:54 GMT",
+        "title_ja": "イーサリアムの初期購入者、3万1600ドルを1億5500万ドルに 6年ぶりにETHを移動",
+        "title_en": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQaW9FekRGa3o3TXhrZkQ5bDJJZ1FUVzZUSnozUnM5c3RRNE9EQkdrWGxlTG9mdEFDU0IydllfWEprYmFqYXgtdG5CV185TGtRRkViZ2hSaW9zWE5xaUZaekpKQVJrT1pneDU4SlA3VGNPS0RPZTNxc3BXMV9rWWROZ0xzbHFZdkU2WkY5S0NRbUNhaW96b2VfbDd1WkpmOUl0enRkVFJhREVyWUtBV1dlX3RyUkg2NmNhbjJoR25vNTJ0Rktf?oc=5",
+        "published": "Tue, 22 Dec 2026 05:28:05 GMT",
         "category": "大口"
       },
       {
-        "source": "The Block",
-        "title_ja": "トム・リー氏のBitmine イーサリアム供給量の5%達成 17ヶ月の継続購入の成果",
-        "title_en": "Tom Lee's Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
-        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQSjd1N2ZnMXlaMmgxLWxyUk5tSWRabkxYVWFNRjBBZmRmY0JUaUhSWktuYTI1Mm9GUEkwOEVuc2pXS3ZENXZvcS1HTHhTNk84WExJWF9GOGJUQ1JuMEtEa01kZ25JOTVrU2NHZmQ2eEFWcU1oYndHWTQ5cGgtXzZjemxXbWEyZ0FDMjMwcTcwR21GT0FCRGdKbHlBcFQ0emNYQ3pjdXNJOS1pNHU0bTViX3VURHlRTFphNW5aNTEwZzRBdFNlc1ZaZmpHeTJ6RVpnWU9PY1o1a0o1Zw?oc=5",
-        "published": "Mon, 21 Dec 2026 14:40:00 GMT",
+        "source": "CoinDesk",
+        "title_ja": "イーサリアムの初期購入者、3万1600ドルを1億5500万ドルに 6年ぶりにETHを移動",
+        "title_en": "イーサリアムの初期購入者、3万1600ドルを1億5500万ドルに 6年ぶりにETHを移動",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYjBMcUZjYXBQdE82VV81eG8yWHYtbW9sYVFCV1V0ZlAycXFIbVFWUWRFaFE2eFpJNjRPR0xiWW9LZUg2UVpIa3hYbTd3aEJJeDd2NWl0UUlzUG8wOXFZem1CSC0zWGVlM1Etd1FNQWNyVGlNT3hyTUZUU2czMDhYLWhrcGxENG5vcWZHaUZaRDRTVjJWTmVSODlJRV8wSm9QTGJrTHBoX3VkUWtuOVRRU1hrdEhtdHNob1htak1xcTM5X1M4b2JtVw?oc=5",
+        "published": "Tue, 22 Dec 2026 05:28:05 GMT",
         "category": "大口"
       }
     ],
-    "XRP": [],
+    "XRP": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "トランプ当選から2年、ビットコインは35%下落する一方XRPは47%上昇",
+        "title_en": "Two Years After Trump’s Election, Bitcoin Is Down 35% While XRP Is Up 47%.",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPV1pDeF8tUkViVkRZWVVjc1lrMTJZSWgxdWpHVXBobDN2LVlLQVdVZnhhb0pmcVVON0VtaURsdXlkdnEwaEZReHFoUUNkZ0xEVEpJV3dJYjEzS0hiLXQ0dHFUal9qWTZlSlQ0cDI5UlU1ME5MOThIY3dmMVBNdEhpUlJnNTl6QnE0X21ESG5tTnEwWnZkYTFyQXplckRUdw?oc=5",
+        "published": "Mon, 21 Dec 2026 16:26:21 GMT",
+        "category": "マクロ"
+      }
+    ],
     "SOL": [],
     "ADA": [],
-    "DOGE": [
-      {
-        "source": "CoinDesk",
-        "title_ja": "ドージコインブリッジが500万ドルの損失 攻撃者が2秭枚の偽DOGEを鋳造",
-        "title_en": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa05VZTJfSUtiUjkwVTBpV3d6cTU5MVdsajFLX2IzZnMxMHBraEtiS2thakhKaEhoam4zT0h5LXQxN0sxWUVoSjFRZ2l5Tk8xT1NnZlEwYVRiWWNhemNKeFRFZ3hiR3pQdG5ydzNEQVlZTnh0eG1DQ0R2UGZVbDZzWUpHQjE1VjhaM2VLMWFUTWdfd2NaRkJ4U1dyYl9yR1JmTUxvaE4wVWtwNkFSMkNLamxQaU5lMHdzV3Nr?oc=5",
-        "published": "Mon, 21 Dec 2026 05:34:26 GMT",
-        "category": "ハッキング"
-      },
-      {
-        "source": "CoinDesk",
-        "title_ja": "ドージコインのブリッジで500万ドルの損失 攻撃者が2秭枚の偽DOGE発行",
-        "title_en": "ドージコインのブリッジで500万ドルの損失 攻撃者が偽DOGEを2秭枚発行",
-        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTUFPNVZGRzFwXzliUENpZ0VhTE1iZlozN25wbFpzSmpKY19sNVJxRzJhREJCeHppM2JBM09waFhtUTJic3FJSXJERUdxdGJsRnJmTGwxR29MTWVWRFRGYm82Nm1pdkNVeWJYNERhVkJydHkzMUFTLVpVZ3JfRms1OU9OZHMtQ1lGVDZVZ0ZoOVhVamc3eXJyeDEwR0RzaXhFN0F1cW5Nc2VSOXZCcEVrSV8xN0dJQVA1OElFaGlOaw?oc=5",
-        "published": "Mon, 21 Dec 2026 05:34:26 GMT",
-        "category": "ハッキング"
-      }
-    ],
+    "DOGE": [],
     "SUI": [],
     "LINK": [],
     "SHIB": [],
