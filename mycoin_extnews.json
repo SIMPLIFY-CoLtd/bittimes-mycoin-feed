@@ -1,41 +1,41 @@
 {
-  "generated_at": "2026-12-22T16:36:38+00:00",
+  "generated_at": "2026-12-22T22:54:19+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Decrypt",
-        "title_ja": "「レバレッジは市場に残っている」ビットコインが45000ドル近辺で推移",
-        "title_en": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ3ppcl95M29EUnh2TF9XcFFPYnprNkNmN2I0b1pNd1BGWEx6S2FCTzlSM1BaMWFGREprbi1ud2dZOFFFdDdrVnFnY3BBakVZUGR5cHFrOTByVXhJbkQwalRCRGgwc1hjX2pqbS15ZnktazA3dHJCeHJoRGs1MHFyaDJWcF9GNEk2cjlDSw?oc=5",
-        "published": "Tue, 22 Dec 2026 15:18:13 GMT",
-        "category": "その他"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン、Anthropicの量子脅威に関する暗号資産研究公表後に4万8000ドルを上回る",
+        "title_en": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
+        "published": "Tue, 22 Dec 2026 22:04:29 GMT",
+        "category": "発言"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "サム・アルトマン、AIがビットコイン投資家を揺さぶった後に暗号技術者と協働したい意向",
-        "title_en": "Sam Altman wants to work with cryptographers after AI rattled Bitcoin investors",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNU25tOVltUGtxY05VeXdiR0lNX2pjQ3Q2bTNBTWQyTEVvY3dOSDF4aEtBaXFPaG1TRmlqcUEtZHVxcmUxMnFlcDc5Wk5JaHFSUnhxZkFXRVJRMWExMGc2UlF2aG52UlRfZXFhM2swUkktN0E5UmpKV3ZiekR3NlVMMmVYckQ0N3V5emhZN2U2YmpkaHhTUWJ5TFhwek9XLXFN?oc=5",
-        "published": "Tue, 22 Dec 2026 11:15:39 GMT",
+        "source": "The Block",
+        "title_ja": "Anthropicの耐量子暗号研究公表後、Zcashが25%急騰、ビットコインも堅調",
+        "title_en": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUTJQTkdESTk5VE1HTElkRmFaTkprbmd2UHZJSXdDNFUyRlA3YmxWQjFLdWc4M0VQVTAwN0dXbFlrd0lNRWUxR3RLb2tFLVhJd2tVM0FRM2h4TjlWYzhadnJjWW5CZGJzMmg0QmU3RmRqVW5FVm9BVGQxNFRYQXUwOHQtdjViMnRjZmpXbTJZZFlpMVNUd3duc19mNzJfMVhFR09SR05EQ3NEc3NzMTVNOGw1RmFNaXdUc1VFX1lERjhYQ0pBUlhyUVY3NnJlODZpN2gxaTYtaVdpWGtpd1c5LW53?oc=5",
+        "published": "Tue, 22 Dec 2026 21:28:00 GMT",
         "category": "発言"
       }
     ],
     "ETH": [
       {
-        "source": "CoinDesk",
-        "title_ja": "トム・リー、110億ドルの損失後、ビットマインのイーサリアム買い入れ停止",
-        "title_en": "Tom Lee ends Bitmine's ETH buying spree after $11B loss",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOcnNlVkgwV2hyWS1xeUpQV0pqVTVIV0hjSFhjYUx4YWtNLTBjSEdXNUM3T1JOZTQtZkhJZEV5SV9yelhrRUFrTWt1OWRaWnVKc1gzbm9PQUw5WWt5MEFSazg5c3VoZVVIVlQ4N2VTUFJMeEU5ZU5pT1EyblFnUHk3aHIxcFdrd29ib3pUUQ?oc=5",
-        "published": "Tue, 22 Dec 2026 15:56:38 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "トム・リーのBitmine、イーサリアム供給量の5%保有目標を達成",
+        "title_en": "Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXRLTkZzU01ZelFwR0FENmJqX3JoZWpnZE1qSFFZemhIMzVvcTljWC1ueUVYZXI3VTFMY2FZN0xrMkFDVWtJQlNodzZKNlFlYzJ5NnpPOFRzSC1xSnVMVncyaS1hZVdCTXpJLWxEckQ1Z3d1MUZQaFZ0VVZLMkR5UXhKMS1Wb3A4WE9lOU5STWdXa2FRekE?oc=5",
+        "published": "Tue, 22 Dec 2026 19:35:24 GMT",
         "category": "大口"
       },
       {
-        "source": "Decrypt",
-        "title_ja": "モーニング・ミニッツ：トム・リーのビットマイン、イーサリアムの5%に到達―その次は",
-        "title_en": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2M0WW43TTJVNWNoNGtxbFF0SHJveUFqY0txRDMxRWR0bF9wN2E3SWZVS1FGbUtDaTBBQllzUHRNZG43YXd6RENLMHJkYWgyYnRtSFNZQmI3WTExUDRxRklGc0J1QmRRY21SN1R3Y1JvNGJqSXpJOWpIUlUyb1NlTTJQV3hlZUhtX25pcUdn?oc=5",
-        "published": "Tue, 22 Dec 2026 13:06:49 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "Bitmine、5%保有目標達成でイーサリアム買付終了の見通し",
+        "title_en": "Bitmine may be done buying ethereum after reaching 5% goal",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFByalpMTVo0dTFyekY5VVE5T0lJSW1KMEVwMVFXa2FXMlNWWmhaaURFR3p1bGJldlZEZnVhek9KR3RrdU4zeHltZHdkRmZFQzBueDAwS2VIMTFReEdVTDV4R2Vyd2E5c01DeVdiUV92a1R5NGgyMGpOMFVzZTZDVkNaRnVidw?oc=5",
+        "published": "Tue, 22 Dec 2026 19:00:00 GMT",
         "category": "大口"
       }
     ],
@@ -43,7 +43,7 @@
     "SOL": [
       {
         "source": "CoinDesk",
-        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表、10億ドル目標",
+        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾発行体を発表、10億ドル目標",
         "title_en": "Kraken's xPO names first issuers for tokenized share offerings on Solana, targeting $1B",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY1ZwR29VR3oxc1FaMlM5STdIRnpING5Zd1pKd3lHUHM3ZEVuWGk1Nm02Qlp5QzAtOV9PTm9MZG9JbHYxNklwTUdFcUxIVTUxZkVsOWJIMU0tT3lDcGNqMm5mS3VUWUY2dDZnU19rTzltTnoyaTFEZy1HS2NpZ19rY0RWbDF3aHRlZTVRdC1NV3psaFQ0TVB3WWdHUXdIdVE3TkdwZ3c1TFN2cDh0TEtGMzYzODUwOFh4QkthV1ZWMy1XM2ZnMnI2U2FHSHFITTFwM3dnUDljVUo?oc=5",
         "published": "Tue, 22 Dec 2026 13:42:49 GMT",
@@ -51,7 +51,7 @@
       },
       {
         "source": "CoinDesk",
-        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表、10億ドル目標",
+        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表 10億ドル目標",
         "title_en": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表 10億ドル目標",
         "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWFDSnh0QjZ3UzJBTVYtMktZTXJMRkdSU0hpX3BFaVFRSk81dWJ2Zk95WHVraEJ4aXNaV29RUHVGM3g4MzQ3VzFuUEl5ZXY3clBJYmVldThkc1hiSjJQc1NqT0NGS0d3N25pdnMtcFdqd2pKVWRzS3B6U0EwdzRwcllTeXZaZTU4VXpVWE5XS3E3RTV0Y1AtR0dNQXpGVUpJWDcwbHJCQXhvNWNCN1dCVy00VmJRbzhOUVlmUXd4X1d0dE1SQ2pXWE8yNm1qNy00Vk9ENHVXai1LNWhQ?oc=5",
         "published": "Tue, 22 Dec 2026 13:42:49 GMT",
