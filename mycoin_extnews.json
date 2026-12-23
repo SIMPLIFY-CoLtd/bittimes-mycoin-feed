@@ -1,63 +1,46 @@
 {
-  "generated_at": "2026-12-23T13:30:09+00:00",
+  "generated_at": "2026-12-23T20:31:43+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコイン取引者、106億ドル規模の満期控え3万5000ドルまでの下落に備えヘッジを継続",
-        "title_en": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZUFoWksza1djaEIzcUpoWVVBMmhlVUN0XzlIMU1QMERCNl9sMzFUM1hJclA5QXpvUDI2aDFYT3poQkFVRGp2dVRkS0RudFFhdnhjZmU0NzFxX1pWbDNNTVk3ZVVzQldtdU1qdFBRME05OWttZUtxVEVaLVdYdHVWSFJfeE12R0ExZURaODBEQlM5QmFWMlZranVVY3AzSnlOcmRvS21YR0ZDLVZyZGV2QWpPdXVMMktELXdIanZ6SXF3UW8?oc=5",
-        "published": "Wed, 23 Dec 2026 11:05:30 GMT",
-        "category": "大口"
+        "source": "Decrypt",
+        "title_ja": "2026年のビットコイン回顧：戦争と暗号化の脅威が投資家を不安に",
+        "title_en": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUxDVzBjdkJGLVFieWRySzZvUzk2VEZ1bTJCVTJza1hnWEpIbERmeVNsOGZkNno5c3EwdU5TMDhNTHZkc1pFTkNTZ3NrU1NQRkFMSmxlc2VhdFdOS2JwWDExbnFaQzVkeDdnT3AzSWVTcVB2UUswQzRDa0NiakczZUhGajh1cVNjU3F3eDA0MFU0a0JGb00xOHNrZw?oc=5",
+        "published": "Wed, 23 Dec 2026 20:01:02 GMT",
+        "category": "その他"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコイン、106億ドル規模の満期迫る トレーダーは3万5000ドルまでの下落に備えヘッジ維持",
-        "title_en": "ビットコイン、106億ドル規模の満期迫る トレーダーは3万5000ドルまでの下落に備えヘッジ維持",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWUdNRGFOVW9DQUtkY2MxY3JhLVdkZEdaM1U5TmFmZWh6eV9oN0tpcG9hWUlSNnM1b1FCdTl4aGxOLWI2enVuX3c1T1hDRXE1b3VNeDZqZWFsTF9LQ3VOdmRiMjVDZWRxV1JBRFdMeGVNbkdLQkxzYmVjbHhTd2t4aW9uOW9pLTRFOTFiM3VUMDJmeDdvRlF2d2M4dTBOLW9HTTI1QXhFMC1GdjBGWG1aODU3aTFBeF9kbGQ5ZW9UdUdnd2lRWXJj?oc=5",
-        "published": "Wed, 23 Dec 2026 11:05:30 GMT",
-        "category": "大口"
+        "source": "CNBC",
+        "title_ja": "ビットコインの4年サイクルが2027年に試練を迎える、利上げと量子耐性の懸念が機関投資家需要に課題",
+        "title_en": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SMlZEalFuN2dmTmJLM1FRMm9waWpTcEJ0c0pmMUluVnByWVoyRGZGSkQ1SE53VnNpRkdVZm94azdyR1E1bC1JTDl4ekczMEdqMWdfd01sZWdmZ0REdEQzRWhOdUFLNWNBRVRzWlBZZGIxaWgzMG90Yk5LaUJSUdIBgwFBVV95cUxQVlpzSmdOb2NwcmZGYk45UTRjUms5aDlUd3FVZmZZOFhMdmF5d2VINEJDVC0xc2dlQmVEdXllUDhYNGlya0EzYlc2ckpNRFhYc1hNTDFCX1hWZVoyZ1JLcEx5YjhsRUxiSFlCVXNGd3FYTUxQam93d2QtU25PZGFXMEpNTQ?oc=5",
+        "published": "Wed, 23 Dec 2026 17:48:13 GMT",
+        "category": "マクロ"
       }
     ],
     "ETH": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "BMNRが数十億ドル規模のステーキングETH保有、Coinbase・BNYと量子セキュリティ推進を主導",
-        "title_en": "BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNajdLeXhDX09xOEp5SjM4YjFpSXRZRzlORjVZbU5Tcy1fMlo5Rm1felNmYnJ0NERlTWhBMENfVERFNkc2WkJwczVPdjlEMFJpUlhOdFNhVzB1MlZtUXM1Mng1aU5BcDFqalFMVEZUMGZ2SlkyYVVRZVU2OE9wTzdHNkQ0MENpSnFuYzdsUk1FYUhZZHRtSDBRVG1HaXgwOFBtYmc?oc=5",
-        "published": "Wed, 23 Dec 2026 06:39:00 GMT",
-        "category": "採用"
+        "title_ja": "イーサリアムのポスト量子耐性計画、暗号資産投資家が注視すべき点",
+        "title_en": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanZQUHl2WXFIb1lkcHNCWkhQTDNRM01nLW5nM2FDYmdOSzdhS1Vib1MzX01aOWwzazhUR3dZVUNYcEp4cFpOeUhReDhHVkZnV2Z2dXFfRTJOXzFrM3RHa3FfRTZPSmpVZjRrdmNqMXEwRE9oam5LSi1fVXpoUjNjODZTV2ZVX1Aycy1qLV9MUTdJaVBMWVBmMzVULU1KZw?oc=5",
+        "published": "Wed, 23 Dec 2026 19:20:02 GMT",
+        "category": "その他"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "イーサリアムの量子コンピューター対策構想、最大級のETHステーカーに優位性",
-        "title_en": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHFiaXRDOHRSOThOeG9vUGdra2gzRFFQeHdkZVltd3dKOXVzd1JIV2w0VG9PYVliYUMwNUZTN3c2QjI2TG9VRV83QzJKZWk1MmlSTk5GSU1OTmxoODdiUGlrcU00b2NSeHlLd285Q0JzWHFNS0FrUnh3dDN2dDI0OWQzZHZGQXN4YlFjaTlUY0hzMlVwb1BvVm13M2tuVGV0TWFQNUFZSkg1cy1iS09SUlMxLV9HZm8?oc=5",
-        "published": "Wed, 23 Dec 2026 06:02:31 GMT",
-        "category": "その他"
+        "source": "Yahoo Finance",
+        "title_ja": "Bitmineがイーサリアムバリデーターの保護を目指すポスト量子耐性アライアンスを設立",
+        "title_en": "Bitmine forms post-quantum alliance to secure Ethereum validators",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdTV3TXk4WTVnODBnUkdDM2JONE5sdWJyNV9nNHBuZFh4UHF6YkRTa2xPejZjZFA5UVhpREtTLTJFcy1HVEtjRWMxWWNSbnJianFoMXVsZjlmcHZPeTJtS3h5UnVEMXlDZHYzcWRaenNRUHNuTU8xSEVCUndoOFV0UWRPdXBBQjZadm1qMTEteFpUOFFMYS1fZFZkOG5wb1ZZZXc?oc=5",
+        "published": "Wed, 23 Dec 2026 16:57:17 GMT",
+        "category": "提携"
       }
     ],
     "XRP": [],
-    "SOL": [
-      {
-        "source": "CoinDesk",
-        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表 10億ドル目標",
-        "title_en": "Kraken's xPO names first issuers for tokenized share offerings on Solana, targeting $1B",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY1ZwR29VR3oxc1FaMlM5STdIRnpING5Zd1pKd3lHUHM3ZEVuWGk1Nm02Qlp5QzAtOV9PTm9MZG9JbHYxNklwTUdFcUxIVTUxZkVsOWJIMU0tT3lDcGNqMm5mS3VUWUY2dDZnU19rTzltTnoyaTFEZy1HS2NpZ19rY0RWbDF3aHRlZTVRdC1NV3psaFQ0TVB3WWdHUXdIdVE3TkdwZ3c1TFN2cDh0TEtGMzYzODUwOFh4QkthV1ZWMy1XM2ZnMnI2U2FHSHFITTFwM3dnUDljVUo?oc=5",
-        "published": "Tue, 22 Dec 2026 13:42:49 GMT",
-        "category": "採用"
-      },
-      {
-        "source": "CoinDesk",
-        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表 10億ドル目標",
-        "title_en": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表 10億ドル目標",
-        "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOdWFDSnh0QjZ3UzJBTVYtMktZTXJMRkdSU0hpX3BFaVFRSk81dWJ2Zk95WHVraEJ4aXNaV29RUHVGM3g4MzQ3VzFuUEl5ZXY3clBJYmVldThkc1hiSjJQc1NqT0NGS0d3N25pdnMtcFdqd2pKVWRzS3B6U0EwdzRwcllTeXZaZTU4VXpVWE5XS3E3RTV0Y1AtR0dNQXpGVUpJWDcwbHJCQXhvNWNCN1dCVy00VmJRbzhOUVlmUXd4X1d0dE1SQ2pXWE8yNm1qNy00Vk9ENHVXai1LNWhQ?oc=5",
-        "published": "Tue, 22 Dec 2026 13:42:49 GMT",
-        "category": "採用"
-      }
-    ],
+    "SOL": [],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
