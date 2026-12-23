@@ -1,42 +1,42 @@
 {
-  "generated_at": "2026-12-23T05:42:15+00:00",
+  "generated_at": "2026-12-23T13:30:09+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "日本経済新聞",
-        "title_ja": "コインベース株が高い、米時間外取引でビットコイン急伸受け",
-        "title_en": "コインベース株が高い、米時間外取引で ビットコイン急伸受け",
-        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44YmhERjFZQ29ubGozaTZkY0ItM0JhU0xnLVhKTUtGVmM4Vy1pVWgwc2FlV0xvbHVndlNFa093RTUxZ2ctdzZSNmtnZHp3WkY2dDRMMk1rX24wcUlKTEdhN29RaFhseEp5V09KZg?oc=5",
-        "published": "Wed, 23 Dec 2026 03:02:47 GMT",
-        "category": "マクロ"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン取引者、106億ドル規模の満期控え3万5000ドルまでの下落に備えヘッジを継続",
+        "title_en": "Bitcoin traders cling to hedges down to $35,000 as $10.6 billion expiry nears",
+        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZUFoWksza1djaEIzcUpoWVVBMmhlVUN0XzlIMU1QMERCNl9sMzFUM1hJclA5QXpvUDI2aDFYT3poQkFVRGp2dVRkS0RudFFhdnhjZmU0NzFxX1pWbDNNTVk3ZVVzQldtdU1qdFBRME05OWttZUtxVEVaLVdYdHVWSFJfeE12R0ExZURaODBEQlM5QmFWMlZranVVY3AzSnlOcmRvS21YR0ZDLVZyZGV2QWpPdXVMMktELXdIanZ6SXF3UW8?oc=5",
+        "published": "Wed, 23 Dec 2026 11:05:30 GMT",
+        "category": "大口"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ピーター・シフがマイクロストラテジーに対しビットコイン売却とETF化で破産回避を提言 セイラーは優先株の買い戻しを実施",
-        "title_en": "Peter Schiff Says Strategy Should Sell Its Bitcoin And Become An ETF To 'Avoid Bankruptcy' – Saylor Is Buying Back Preferred Shares",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9ERWQzX1RoXzBpZDA0XzNZeDNuRlpXcll3NkRRaUkyanR5aE0zQl9QbkZETzdpYjBYQjhTekRtNzFVVXZNS0xqdDNYMWlXM0JoWVItbERUMWdEOFc3VEYzNlhfMjRXeU1heGp6Tlp2TDlNTUN0S2JtaFhvdl9xNXNNaDRyYkZ0TjVzWnFTSUEyX1J2c2U3SUhyNkc?oc=5",
-        "published": "Wed, 23 Dec 2026 02:57:00 GMT",
-        "category": "発言"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン、106億ドル規模の満期迫る トレーダーは3万5000ドルまでの下落に備えヘッジ維持",
+        "title_en": "ビットコイン、106億ドル規模の満期迫る トレーダーは3万5000ドルまでの下落に備えヘッジ維持",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWUdNRGFOVW9DQUtkY2MxY3JhLVdkZEdaM1U5TmFmZWh6eV9oN0tpcG9hWUlSNnM1b1FCdTl4aGxOLWI2enVuX3c1T1hDRXE1b3VNeDZqZWFsTF9LQ3VOdmRiMjVDZWRxV1JBRFdMeGVNbkdLQkxzYmVjbHhTd2t4aW9uOW9pLTRFOTFiM3VUMDJmeDdvRlF2d2M4dTBOLW9HTTI1QXhFMC1GdjBGWG1aODU3aTFBeF9kbGQ5ZW9UdUdnd2lRWXJj?oc=5",
+        "published": "Wed, 23 Dec 2026 11:05:30 GMT",
+        "category": "大口"
       }
     ],
     "ETH": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "トム・リーのBitmineがETH供給の5%保有という目標を達成",
-        "title_en": "Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply",
-        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXRLTkZzU01ZelFwR0FENmJqX3JoZWpnZE1qSFFZemhIMzVvcTljWC1ueUVYZXI3VTFMY2FZN0xrMkFDVWtJQlNodzZKNlFlYzJ5NnpPOFRzSC1xSnVMVncyaS1hZVdCTXpJLWxEckQ1Z3d1MUZQaFZ0VVZLMkR5UXhKMS1Wb3A4WE9lOU5STWdXa2FRekE?oc=5",
-        "published": "Tue, 22 Dec 2026 19:35:24 GMT",
-        "category": "大口"
+        "title_ja": "BMNRが数十億ドル規模のステーキングETH保有、Coinbase・BNYと量子セキュリティ推進を主導",
+        "title_en": "BMNR Has Billions In Staked Ethereum At Stake As It Leads Quantum Security Push With Coinbase, BNY",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNajdLeXhDX09xOEp5SjM4YjFpSXRZRzlORjVZbU5Tcy1fMlo5Rm1felNmYnJ0NERlTWhBMENfVERFNkc2WkJwczVPdjlEMFJpUlhOdFNhVzB1MlZtUXM1Mng1aU5BcDFqalFMVEZUMGZ2SlkyYVVRZVU2OE9wTzdHNkQ0MENpSnFuYzdsUk1FYUhZZHRtSDBRVG1HaXgwOFBtYmc?oc=5",
+        "published": "Wed, 23 Dec 2026 06:39:00 GMT",
+        "category": "採用"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "Bitmine、5%の目標達成後のイーサリアム買い増しは終了の見通し",
-        "title_en": "Bitmine may be done buying ethereum after reaching 5% goal",
-        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFByalpMTVo0dTFyekY5VVE5T0lJSW1KMEVwMVFXa2FXMlNWWmhaaURFR3p1bGJldlZEZnVhek9KR3RrdU4zeHltZHdkRmZFQzBueDAwS2VIMTFReEdVTDV4R2Vyd2E5c01DeVdiUV92a1R5NGgyMGpOMFVzZTZDVkNaRnVidw?oc=5",
-        "published": "Tue, 22 Dec 2026 19:00:00 GMT",
-        "category": "大口"
+        "source": "CoinDesk",
+        "title_ja": "イーサリアムの量子コンピューター対策構想、最大級のETHステーカーに優位性",
+        "title_en": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMHFiaXRDOHRSOThOeG9vUGdra2gzRFFQeHdkZVltd3dKOXVzd1JIV2w0VG9PYVliYUMwNUZTN3c2QjI2TG9VRV83QzJKZWk1MmlSTk5GSU1OTmxoODdiUGlrcU00b2NSeHlLd285Q0JzWHFNS0FrUnh3dDN2dDI0OWQzZHZGQXN4YlFjaTlUY0hzMlVwb1BvVm13M2tuVGV0TWFQNUFZSkg1cy1iS09SUlMxLV9HZm8?oc=5",
+        "published": "Wed, 23 Dec 2026 06:02:31 GMT",
+        "category": "その他"
       }
     ],
     "XRP": [],
