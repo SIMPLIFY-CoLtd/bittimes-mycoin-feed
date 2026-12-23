@@ -1,30 +1,30 @@
 {
-  "generated_at": "2026-12-22T22:54:19+00:00",
+  "generated_at": "2026-12-23T05:42:15+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコイン、Anthropicの量子脅威に関する暗号資産研究公表後に4万8000ドルを上回る",
-        "title_en": "Bitcoin rallies to top $48,000 after Anthropic publishes Claude’s crypto notes on quantum threat",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNWDRLVXUzRVpJTnNzeU9aaF9WVW4wNV9wc2lMZHZvMkFNVEZMNmtNc1l6VUk1V21zaGV4UGtUNExxc1ZiQmwzZ096eUp0NkxoYkp4anpkUVlBLTBYckhmMHlZNUxDdU1ILUdBTnZnVHdrMHRNVEJadXVzSG9NdUpVMU51UXpWVFRZYVZHMFFsNmEzWlZqREdzRkh3eEVoZVBPck9hUFdIUHNfcThyWVJ6R1JLMU9Zd0UzQk1SMHJqQ3FWWGRUbnMwd200b2VxalFrZG9tU0hHbw?oc=5",
-        "published": "Tue, 22 Dec 2026 22:04:29 GMT",
-        "category": "発言"
+        "source": "日本経済新聞",
+        "title_ja": "コインベース株が高い、米時間外取引でビットコイン急伸受け",
+        "title_en": "コインベース株が高い、米時間外取引で ビットコイン急伸受け",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44YmhERjFZQ29ubGozaTZkY0ItM0JhU0xnLVhKTUtGVmM4Vy1pVWgwc2FlV0xvbHVndlNFa093RTUxZ2ctdzZSNmtnZHp3WkY2dDRMMk1rX24wcUlKTEdhN29RaFhseEp5V09KZg?oc=5",
+        "published": "Wed, 23 Dec 2026 03:02:47 GMT",
+        "category": "マクロ"
       },
       {
-        "source": "The Block",
-        "title_ja": "Anthropicの耐量子暗号研究公表後、Zcashが25%急騰、ビットコインも堅調",
-        "title_en": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNUTJQTkdESTk5VE1HTElkRmFaTkprbmd2UHZJSXdDNFUyRlA3YmxWQjFLdWc4M0VQVTAwN0dXbFlrd0lNRWUxR3RLb2tFLVhJd2tVM0FRM2h4TjlWYzhadnJjWW5CZGJzMmg0QmU3RmRqVW5FVm9BVGQxNFRYQXUwOHQtdjViMnRjZmpXbTJZZFlpMVNUd3duc19mNzJfMVhFR09SR05EQ3NEc3NzMTVNOGw1RmFNaXdUc1VFX1lERjhYQ0pBUlhyUVY3NnJlODZpN2gxaTYtaVdpWGtpd1c5LW53?oc=5",
-        "published": "Tue, 22 Dec 2026 21:28:00 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "ピーター・シフがマイクロストラテジーに対しビットコイン売却とETF化で破産回避を提言 セイラーは優先株の買い戻しを実施",
+        "title_en": "Peter Schiff Says Strategy Should Sell Its Bitcoin And Become An ETF To 'Avoid Bankruptcy' – Saylor Is Buying Back Preferred Shares",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYV9ERWQzX1RoXzBpZDA0XzNZeDNuRlpXcll3NkRRaUkyanR5aE0zQl9QbkZETzdpYjBYQjhTekRtNzFVVXZNS0xqdDNYMWlXM0JoWVItbERUMWdEOFc3VEYzNlhfMjRXeU1heGp6Tlp2TDlNTUN0S2JtaFhvdl9xNXNNaDRyYkZ0TjVzWnFTSUEyX1J2c2U3SUhyNkc?oc=5",
+        "published": "Wed, 23 Dec 2026 02:57:00 GMT",
         "category": "発言"
       }
     ],
     "ETH": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "トム・リーのBitmine、イーサリアム供給量の5%保有目標を達成",
+        "title_ja": "トム・リーのBitmineがETH供給の5%保有という目標を達成",
         "title_en": "Tom Lee's Bitmine Hits Its Goal of Owning 5% of ETH Supply",
         "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUXRLTkZzU01ZelFwR0FENmJqX3JoZWpnZE1qSFFZemhIMzVvcTljWC1ueUVYZXI3VTFMY2FZN0xrMkFDVWtJQlNodzZKNlFlYzJ5NnpPOFRzSC1xSnVMVncyaS1hZVdCTXpJLWxEckQ1Z3d1MUZQaFZ0VVZLMkR5UXhKMS1Wb3A4WE9lOU5STWdXa2FRekE?oc=5",
         "published": "Tue, 22 Dec 2026 19:35:24 GMT",
@@ -32,7 +32,7 @@
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "Bitmine、5%保有目標達成でイーサリアム買付終了の見通し",
+        "title_ja": "Bitmine、5%の目標達成後のイーサリアム買い増しは終了の見通し",
         "title_en": "Bitmine may be done buying ethereum after reaching 5% goal",
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOaFByalpMTVo0dTFyekY5VVE5T0lJSW1KMEVwMVFXa2FXMlNWWmhaaURFR3p1bGJldlZEZnVhek9KR3RrdU4zeHltZHdkRmZFQzBueDAwS2VIMTFReEdVTDV4R2Vyd2E5c01DeVdiUV92a1R5NGgyMGpOMFVzZTZDVkNaRnVidw?oc=5",
         "published": "Tue, 22 Dec 2026 19:00:00 GMT",
@@ -43,7 +43,7 @@
     "SOL": [
       {
         "source": "CoinDesk",
-        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾発行体を発表、10億ドル目標",
+        "title_ja": "クラーケンのxPO、ソラナ上でのトークン化株式募集で第1弾の発行体を発表 10億ドル目標",
         "title_en": "Kraken's xPO names first issuers for tokenized share offerings on Solana, targeting $1B",
         "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQY1ZwR29VR3oxc1FaMlM5STdIRnpING5Zd1pKd3lHUHM3ZEVuWGk1Nm02Qlp5QzAtOV9PTm9MZG9JbHYxNklwTUdFcUxIVTUxZkVsOWJIMU0tT3lDcGNqMm5mS3VUWUY2dDZnU19rTzltTnoyaTFEZy1HS2NpZ19rY0RWbDF3aHRlZTVRdC1NV3psaFQ0TVB3WWdHUXdIdVE3TkdwZ3c1TFN2cDh0TEtGMzYzODUwOFh4QkthV1ZWMy1XM2ZnMnI2U2FHSHFITTFwM3dnUDljVUo?oc=5",
         "published": "Tue, 22 Dec 2026 13:42:49 GMT",
