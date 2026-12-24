@@ -1,46 +1,55 @@
 {
-  "generated_at": "2026-12-24T01:17:36+00:00",
+  "generated_at": "2026-12-24T10:01:31+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Bloomberg.com",
-        "title_ja": "ビットコイン、米スポットETF開始後の上昇帳消し－2年連続値下がりへ",
-        "title_en": "ビットコイン、米スポットETF開始後の上昇帳消し－2年連続値下がりへ",
-        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTm1jck5UdmVOQ3ctdlVIR2UwRW92alBLcTlPQmdsQ3VTU1hXUjdDa3pqT1Q4VUVINHlpVjdHeW80N1ZyWjY5aWdPT2dWTXJMaGd6aElPOVZkLWZGSVkyWTR4MjBhdGJQdktPNFcwY2VLUVRYeDhlRTZiSHZCSHpIQVYyNEE5NWQ4dGFhX2pR?oc=5",
-        "published": "Thu, 24 Dec 2026 00:02:00 GMT",
-        "category": "マクロ"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン量子耐性対策、少額残高に1ドルの手数料が課題",
+        "title_en": "BTC news: Bitcoin’s quantum security plans face a $1 fee for small balances",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQmpVdFVodWpNeXUxa1lHeFpURktBLVpoV1djMEFadXo4QWtUT3o3Z2VWMUc4UFdTRExkOFd1UGVrRU1NblRsbVppTFNGdEduMXdaMEFJSzc1S1ZWaTJpc0pxajNoZkx6UmVLOFpPS2Y1M2tpaVVHWmVzRW5DVFM3YXhqVmxKVHRMV2RjZjRaMGRoMndmZ0duTTdDczJkci0xUU5ha3BfQTFlTE5ZNHppa2NaeTdiNU1LdGZIMw?oc=5",
+        "published": "Thu, 24 Dec 2026 06:03:32 GMT",
+        "category": "規制"
       },
       {
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン量子耐性対策、少額残高に1ドルの手数料が課題",
+        "title_en": "BTCニュース ビットコインの量子コンピューター対策、少額残高にかかる1ドルの手数料が課題",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQd3pOWUN3UGRWQ0lWNTR3aWxzdVRXbGJfT25CcHFnZVlsZmhkRkMwVEMzOTNJSzJ1RG52Y29YSTlsU0t5X20xd3pnS2diUWpaNHl2cnBqVldDdkZTbDliRjJ5WjE5NXliVjZsNzZ1REk2VHNLcXJITnRubEt3UlBQX1JzOGtZdDVtaGgwR2ZJd2RrYzFobURST0R2SHBmcUlsSFc1VERUNUFVQlZJQVZtc3hqd0d4NEc0RjFHMVBOcjI?oc=5",
+        "published": "Thu, 24 Dec 2026 06:03:32 GMT",
+        "category": "規制"
+      }
+    ],
+    "ETH": [],
+    "XRP": [
+      {
         "source": "Yahoo Finance",
-        "title_ja": "テスラは本当にビットコイン保有量の75%を売却したのか",
-        "title_en": "Did Tesla Really Sell 75% of Its Bitcoin?",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQVFuVzRFZ0JwNkJRRXJ1aWR6bGswbTcyU1p2VVBiRFF3LWstMC1qcWREb0ZTZ3hWNU9Yd3NRNlFxVUI0bGxnbGtZQ2d3TWowa3NZUE56eW9VU3RzeHdjSTZxenVEWGxQSUl3Y2dQMmFUVk9iejNTd2k2dW9hZVpTUEF1cXlMZlFSTXcxQ3d1VTdzeDg?oc=5",
-        "published": "Wed, 23 Dec 2026 22:39:03 GMT",
+        "title_ja": "チャールズ・シュワブ、XRPを「実績を待つべき案件」と評価、見方を変える要因は",
+        "title_en": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View?",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3dkUFNZazctQzkyanF6YlY0WC1YcTR2cGIwN01aMjlnb0JiMGtLeHdQTG5ZYUdicXlVeE1UeGFjY1ZldERKdWlXcXRTWHk5YnlGNzZ1cWtsQnNheVFRTENWTlM0WXJIdm53X2ZSdmxLMmc4cVRpdjZsQ2wwc0kzd3R1Rk1lTmlUd0Q2TnZfcXlwclpCa2hqVHhn?oc=5",
+        "published": "Wed, 23 Dec 2026 21:32:46 GMT",
+        "category": "発言"
+      }
+    ],
+    "SOL": [
+      {
+        "source": "CoinDesk",
+        "title_ja": "SOLストラテジーズ、貸し手への支払いのため9月以降にSOL保有量の35％を売却",
+        "title_en": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmxwcXV0TWtULXhTWV84LXhuUEpXNl9hRjZpYWs0ekNQWTItVFV0em12Y0MtTWlPeWlCdTlPX2dkNS1QWUlRR0dJNzdYWkRLdWotX3VMRDJTVVVhd1lmRGZfYTZqcHJ1elBuYVEtUFVYZW1SRHVwY3hiMjB6TjdwVHQ0NTN4SnA3LUlUb2pSdGhZODJWQmFMb3VRTXB3U0FHTjFXTzRZemFqV0hZR1M0SjZaUkEwd2lPSTZWRTJ6bGM0cV9LQnRlSEVtOXA?oc=5",
+        "published": "Thu, 24 Dec 2026 05:28:15 GMT",
+        "category": "大口"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "SOLストラテジーズ、貸し手への支払いのため9月以降にSOL保有量の35％を売却",
+        "title_en": "SOLストラテジーズ、貸し手への支払いを続けるため9月以降に保有SOLの35％を売却",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZUM3ZXJQdmN2bTFzMXd1cnZvOFhfdUc4ek1UN2c5eVhuaG9hUE5qVmYtSFlfM3VUc0hySExuOFdobE8yeU1ZRE1EZkVuSnhmbF8yRzBlWk8ydUVjV0FSNy1wakFtZ29tYmRDdWVidzBlRk43TlJpTDJNRngtbE8waExOeS1TTmk5cDEwZkZoM29HT3lfMHNKcDVTdU9US3pIQ2ZRcTFxdUhtUHJfVm84WWtrM1BiWVVnQi1HT1ZRSDFlZzJWNTFSQVFmVlg0VmIt?oc=5",
+        "published": "Thu, 24 Dec 2026 05:28:15 GMT",
         "category": "大口"
       }
     ],
-    "ETH": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "イーサリアムはポスト量子計画を策定。暗号資産投資家が注視すべきポイント",
-        "title_en": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanZQUHl2WXFIb1lkcHNCWkhQTDNRM01nLW5nM2FDYmdOSzdhS1Vib1MzX01aOWwzazhUR3dZVUNYcEp4cFpOeUhReDhHVkZnV2Z2dXFfRTJOXzFrM3RHa3FfRTZPSmpVZjRrdmNqMXEwRE9oam5LSi1fVXpoUjNjODZTV2ZVX1Aycy1qLV9MUTdJaVBMWVBmMzVULU1KZw?oc=5",
-        "published": "Wed, 23 Dec 2026 19:20:02 GMT",
-        "category": "採用"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "Bitmineがイーサリアムバリデーター保護のためポスト量子同盟を設立",
-        "title_en": "Bitmine forms post-quantum alliance to secure Ethereum validators",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdTV3TXk4WTVnODBnUkdDM2JONE5sdWJyNV9nNHBuZFh4UHF6YkRTa2xPejZjZFA5UVhpREtTLTJFcy1HVEtjRWMxWWNSbnJianFoMXVsZjlmcHZPeTJtS3h5UnVEMXlDZHYzcWRaenNRUHNuTU8xSEVCUndoOFV0UWRPdXBBQjZadm1qMTEteFpUOFFMYS1fZFZkOG5wb1ZZZXc?oc=5",
-        "published": "Wed, 23 Dec 2026 16:57:17 GMT",
-        "category": "提携"
-      }
-    ],
-    "XRP": [],
-    "SOL": [],
     "ADA": [],
     "DOGE": [],
     "SUI": [],
@@ -48,7 +57,7 @@
     "SHIB": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "柴犬インが初のガスレス支払いをShiberiumネットワークで完了",
+        "title_ja": "シバイヌ、Shibariumネットワークでガスレス手数料の初決済を完了",
         "title_en": "Shiba Inu Completes First Gasless x402 Payment on Shibarium Network",
         "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzA5VG5icFY0YThrSmMtcUhHSVpPVXQtd2t3eUNsMkxmQkQtU3BKanB4UmhkakprdzQ5Q2VvdGo4U3Jfdk9GRFRLRno3cDM5RUJKcVg5WDl1by16T3Njd0tNelU3TVZtLXFUVUVZQnVkOHBXVDJ2X1QzbEJPTE9iUExVejRzTlFpYWNZaU1naUlWUTA0dFk0SXVyc2ZWUW8?oc=5",
         "published": "Wed, 23 Dec 2026 20:17:42 GMT",
