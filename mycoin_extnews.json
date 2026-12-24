@@ -1,38 +1,38 @@
 {
-  "generated_at": "2026-12-23T20:31:43+00:00",
+  "generated_at": "2026-12-24T01:17:36+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Decrypt",
-        "title_ja": "2026年のビットコイン回顧：戦争と暗号化の脅威が投資家を不安に",
-        "title_en": "The Year in Bitcoin 2026: War and Cryptography Threats Scare Investors",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNSUxDVzBjdkJGLVFieWRySzZvUzk2VEZ1bTJCVTJza1hnWEpIbERmeVNsOGZkNno5c3EwdU5TMDhNTHZkc1pFTkNTZ3NrU1NQRkFMSmxlc2VhdFdOS2JwWDExbnFaQzVkeDdnT3AzSWVTcVB2UUswQzRDa0NiakczZUhGajh1cVNjU3F3eDA0MFU0a0JGb00xOHNrZw?oc=5",
-        "published": "Wed, 23 Dec 2026 20:01:02 GMT",
-        "category": "その他"
+        "source": "Bloomberg.com",
+        "title_ja": "ビットコイン、米スポットETF開始後の上昇帳消し－2年連続値下がりへ",
+        "title_en": "ビットコイン、米スポットETF開始後の上昇帳消し－2年連続値下がりへ",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTm1jck5UdmVOQ3ctdlVIR2UwRW92alBLcTlPQmdsQ3VTU1hXUjdDa3pqT1Q4VUVINHlpVjdHeW80N1ZyWjY5aWdPT2dWTXJMaGd6aElPOVZkLWZGSVkyWTR4MjBhdGJQdktPNFcwY2VLUVRYeDhlRTZiSHZCSHpIQVYyNEE5NWQ4dGFhX2pR?oc=5",
+        "published": "Thu, 24 Dec 2026 00:02:00 GMT",
+        "category": "マクロ"
       },
       {
-        "source": "CNBC",
-        "title_ja": "ビットコインの4年サイクルが2027年に試練を迎える、利上げと量子耐性の懸念が機関投資家需要に課題",
-        "title_en": "Bitcoin's four-year cycle faces a major test in 2027 as rate hikes, quantum concerns challenge institutional demand",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1SMlZEalFuN2dmTmJLM1FRMm9waWpTcEJ0c0pmMUluVnByWVoyRGZGSkQ1SE53VnNpRkdVZm94azdyR1E1bC1JTDl4ekczMEdqMWdfd01sZWdmZ0REdEQzRWhOdUFLNWNBRVRzWlBZZGIxaWgzMG90Yk5LaUJSUdIBgwFBVV95cUxQVlpzSmdOb2NwcmZGYk45UTRjUms5aDlUd3FVZmZZOFhMdmF5d2VINEJDVC0xc2dlQmVEdXllUDhYNGlya0EzYlc2ckpNRFhYc1hNTDFCX1hWZVoyZ1JLcEx5YjhsRUxiSFlCVXNGd3FYTUxQam93d2QtU25PZGFXMEpNTQ?oc=5",
-        "published": "Wed, 23 Dec 2026 17:48:13 GMT",
-        "category": "マクロ"
+        "source": "Yahoo Finance",
+        "title_ja": "テスラは本当にビットコイン保有量の75%を売却したのか",
+        "title_en": "Did Tesla Really Sell 75% of Its Bitcoin?",
+        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPQVFuVzRFZ0JwNkJRRXJ1aWR6bGswbTcyU1p2VVBiRFF3LWstMC1qcWREb0ZTZ3hWNU9Yd3NRNlFxVUI0bGxnbGtZQ2d3TWowa3NZUE56eW9VU3RzeHdjSTZxenVEWGxQSUl3Y2dQMmFUVk9iejNTd2k2dW9hZVpTUEF1cXlMZlFSTXcxQ3d1VTdzeDg?oc=5",
+        "published": "Wed, 23 Dec 2026 22:39:03 GMT",
+        "category": "大口"
       }
     ],
     "ETH": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "イーサリアムのポスト量子耐性計画、暗号資産投資家が注視すべき点",
+        "title_ja": "イーサリアムはポスト量子計画を策定。暗号資産投資家が注視すべきポイント",
         "title_en": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanZQUHl2WXFIb1lkcHNCWkhQTDNRM01nLW5nM2FDYmdOSzdhS1Vib1MzX01aOWwzazhUR3dZVUNYcEp4cFpOeUhReDhHVkZnV2Z2dXFfRTJOXzFrM3RHa3FfRTZPSmpVZjRrdmNqMXEwRE9oam5LSi1fVXpoUjNjODZTV2ZVX1Aycy1qLV9MUTdJaVBMWVBmMzVULU1KZw?oc=5",
         "published": "Wed, 23 Dec 2026 19:20:02 GMT",
-        "category": "その他"
+        "category": "採用"
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "Bitmineがイーサリアムバリデーターの保護を目指すポスト量子耐性アライアンスを設立",
+        "title_ja": "Bitmineがイーサリアムバリデーター保護のためポスト量子同盟を設立",
         "title_en": "Bitmine forms post-quantum alliance to secure Ethereum validators",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNdTV3TXk4WTVnODBnUkdDM2JONE5sdWJyNV9nNHBuZFh4UHF6YkRTa2xPejZjZFA5UVhpREtTLTJFcy1HVEtjRWMxWWNSbnJianFoMXVsZjlmcHZPeTJtS3h5UnVEMXlDZHYzcWRaenNRUHNuTU8xSEVCUndoOFV0UWRPdXBBQjZadm1qMTEteFpUOFFMYS1fZFZkOG5wb1ZZZXc?oc=5",
         "published": "Wed, 23 Dec 2026 16:57:17 GMT",
@@ -45,7 +45,16 @@
     "DOGE": [],
     "SUI": [],
     "LINK": [],
-    "SHIB": [],
+    "SHIB": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "柴犬インが初のガスレス支払いをShiberiumネットワークで完了",
+        "title_en": "Shiba Inu Completes First Gasless x402 Payment on Shibarium Network",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMzA5VG5icFY0YThrSmMtcUhHSVpPVXQtd2t3eUNsMkxmQkQtU3BKanB4UmhkakprdzQ5Q2VvdGo4U3Jfdk9GRFRLRno3cDM5RUJKcVg5WDl1by16T3Njd0tNelU3TVZtLXFUVUVZQnVkOHBXVDJ2X1QzbEJPTE9iUExVejRzTlFpYWNZaU1naUlWUTA0dFk0SXVyc2ZWUW8?oc=5",
+        "published": "Wed, 23 Dec 2026 20:17:42 GMT",
+        "category": "採用"
+      }
+    ],
     "AVAX": []
   }
 }
