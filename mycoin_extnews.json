@@ -1,60 +1,51 @@
 {
-  "generated_at": "2026-12-24T18:36:12+00:00",
+  "generated_at": "2026-12-25T01:12:01+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
+        "source": "Forbes JAPAN",
+        "title_ja": "マイクロストラテジーが「買い増し」から「財務防衛」へ転換 2027年はビットコイン・トレジャリー企業に再編の波",
+        "title_en": "ストラテジーが「買い増し」から「財務防衛」へ転換 2027年はビットコイン・トレジャリー企業に再編の波",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2bHBIUHdSVUtwMmhmS1J2TFN6Mm9ZZ1o3aHFBZVJtSEYxT2l0c29xa1l1ZnhydUJkMHppandjWkpjTHg5SGMxRnVxUlNoUGh1RTN2U0FRRFVWdw?oc=5",
+        "published": "Thu, 24 Dec 2026 22:30:00 GMT",
+        "category": "大口"
+      },
+      {
         "source": "Yahoo Finance",
-        "title_ja": "マイケル・セイラーの買い増し戦略、週間で株価7%上昇、1週間で23%上昇",
+        "title_ja": "マイケル・セイラーの買い増し戦略で今週も購入、株価は7%上昇・週間では23%上昇",
         "title_en": "Michael Saylor’s Strategy Kept Buying Bitcoin This Week. Today the Stock Is Rising 7% and Is Up 23% in a Week",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNeGJVTE93bmhCUlZ2RVpjZXZveXUxV3VtMXNzUFNqQlJPTmQzUUhFUENTTjg2cEZTMzNlM1hubHFBdHMyRGd4ek5KakM2WEJBWG9WMHN0MDdnLVRtMGJWa0htVm51WjdJQzNLZm5VUlU1OTdIbklvWG0zZUtOb3EyRlUyeHhqQUZmTnVfQ2ttWDhRNnZqTXFDUk5tUDBRRlNGWHc?oc=5",
         "published": "Thu, 24 Dec 2026 16:50:26 GMT",
         "category": "大口"
-      },
-      {
-        "source": "Bloomberg.com",
-        "title_ja": "ビットコイン上昇、4万8400ドル超、原油安とテック株高でリスク選好",
-        "title_en": "ビットコイン上昇、4万8400ドル超－原油安とテック株高でリスク選好",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBadTNjdmdJWjVMN0dNTldEdjU0Nno1TWlUbmJnaFVZam1hWk5IQWVDRFViWFV6VTFkMFdoOTRCWDZsM2I5Y3pWWUFTVjNFaVZlNTBGbU5zZmswUURyUlFjUG5iRkNyT2t5NV9vYkk4SnhEMklXLTJj?oc=5",
-        "published": "Thu, 24 Dec 2026 14:46:34 GMT",
-        "category": "マクロ"
       }
     ],
-    "ETH": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "イーサリアムが耐量子計算計画を策定、暗号投資家が注視すべき点",
-        "title_en": "Ethereum Has a Post-Quantum Plan. Here's What Crypto Investors Need to Watch.",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOanZQUHl2WXFIb1lkcHNCWkhQTDNRM01nLW5nM2FDYmdOSzdhS1Vib1MzX01aOWwzazhUR3dZVUNYcEp4cFpOeUhReDhHVkZnV2Z2dXFfRTJOXzFrM3RHa3FfRTZPSmpVZjRrdmNqMXEwRE9oam5LSi1fVXpoUjNjODZTV2ZVX1Aycy1qLV9MUTdJaVBMWVBmMzVULU1KZw?oc=5",
-        "published": "Wed, 23 Dec 2026 19:20:02 GMT",
-        "category": "その他"
-      }
-    ],
+    "ETH": [],
     "XRP": [
       {
         "source": "The Block",
-        "title_ja": "XRPとSOLが2026年アルトコイン現物ETF流入を支配、ZECとHYPEが新興勢力として台頭",
+        "title_ja": "XRPとSOLが2026年アルトコインETFの流入を支配、ZECとHYPEが新興勢力として浮上",
         "title_en": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
         "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkV0R0VHUjJaNDBRM193THdHWTRZblROdXlBb01EN0NYTEV6M0JRTFV4WmM0Y1VNQVRELXNRYzlrVXpQRDFUbFVQMTVFdHZ0MVRKRU9oSzV0Q3RCc1had09qeUpmX2hYdmpUMFVsNlpRZi11QVVxeTMyd2FkVm83MkdoSkhjSVVTejRXRS1NN3hCWDBOeUg3UkpQM3MxMFBPTWJDMFBYbTNRR3F4YURIY2JRV0hRS1BBX3JLU01kNDRWSXc?oc=5",
         "published": "Thu, 24 Dec 2026 17:01:00 GMT",
         "category": "上場"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "チャールズ・シュワブがXRPを『成績を見守るべき銘柄』と評価、見方を変える要因は",
-        "title_en": "Charles Schwab Calls XRP a “Show-Me Story.” What Would Change Its View?",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR3dkUFNZazctQzkyanF6YlY0WC1YcTR2cGIwN01aMjlnb0JiMGtLeHdQTG5ZYUdicXlVeE1UeGFjY1ZldERKdWlXcXRTWHk5YnlGNzZ1cWtsQnNheVFRTENWTlM0WXJIdm53X2ZSdmxLMmc4cVRpdjZsQ2wwc0kzd3R1Rk1lTmlUd0Q2TnZfcXlwclpCa2hqVHhn?oc=5",
-        "published": "Wed, 23 Dec 2026 21:32:46 GMT",
-        "category": "発言"
       }
     ],
     "SOL": [
       {
+        "source": "Yahoo Finance",
+        "title_ja": "SOL Strategiesがソラナ保有の35%を売却、負債返済へ",
+        "title_en": "SOL Strategies Sells 35% of its Solana Holdings to Repay Debt",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVFBQW4zOW1PRHRkcjlReXlvZFJrS25IUW1SRV9mcld0cG9FZUtLYmVwakQxcURXUFdnb0Zib0FaYUNlTHU4WHFrVHNyOUNSR2kxTG15dHZFU0dZUW8tWjBkdW1GbDJTTGdFYTlDREpNaXFic28xTTZMZm50bVhhMDA1MXBYOXBDa0VKWHJ6X1pKc0E5Uy0yRXc3VQ?oc=5",
+        "published": "Thu, 24 Dec 2026 17:08:00 GMT",
+        "category": "大口"
+      },
+      {
         "source": "CoinDesk",
-        "title_ja": "SOLストラテジーズ、9月以降に保有ソラナの35%を売却、返済資金確保へ",
-        "title_en": "SOLストラテジーズ、9月以降に保有ソラナの35%を売却 返済資金の確保へ",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQZUM3ZXJQdmN2bTFzMXd1cnZvOFhfdUc4ek1UN2c5eVhuaG9hUE5qVmYtSFlfM3VUc0hySExuOFdobE8yeU1ZRE1EZkVuSnhmbF8yRzBlWk8ydUVjV0FSNy1wakFtZ29tYmRDdWVidzBlRk43TlJpTDJNRngtbE8waExOeS1TTmk5cDEwZkZoM29HT3lfMHNKcDVTdU9US3pIQ2ZRcTFxdUhtUHJfVm84WWtrM1BiWVVnQi1HT1ZRSDFlZzJWNTFSQVFmVlg0VmIt?oc=5",
+        "title_ja": "SOL Strategiesが9月以降にソラナ保有の35%を売却、貸し手への返済資金確保へ",
+        "title_en": "SOL Strategies has sold 35% of its Solana tokens since September to keep its lenders paid",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNWmxwcXV0TWtULXhTWV84LXhuUEpXNl9hRjZpYWs0ekNQWTItVFV0em12Y0MtTWlPeWlCdTlPX2dkNS1QWUlRR0dJNzdYWkRLdWotX3VMRDJTVVVhd1lmRGZfYTZqcHJ1elBuYVEtUFVYZW1SRHVwY3hiMjB6TjdwVHQ0NTN4SnA3LUlUb2pSdGhZODJWQmFMb3VRTXB3U0FHTjFXTzRZemFqV0hZR1M0SjZaUkEwd2lPSTZWRTJ6bGM0cV9LQnRlSEVtOXA?oc=5",
         "published": "Thu, 24 Dec 2026 05:28:15 GMT",
         "category": "大口"
       }
