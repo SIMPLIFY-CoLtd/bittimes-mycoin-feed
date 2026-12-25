@@ -1,55 +1,54 @@
 {
-  "generated_at": "2026-12-25T10:08:29+00:00",
+  "generated_at": "2026-12-25T18:36:55+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
-    "BTC": [
+    "BTC": [],
+    "ETH": [
       {
         "source": "CoinDesk",
-        "title_ja": "BTC価格ニュース：クリスマスラリーでビットコインが5万ドルを突破",
-        "title_en": "BTC price news: Bitcoin zooms above $50,000 in Christmas rally",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaUVMVkdndWJJWm5yVVRPbUY1VGxPOWdMbzZxWDUzZDczSEVRdURfWTUxYmw0S0NYeXFERU50S1F1YnAxSjRYWVRiMnJfUmdBbzRFS3JkSl8xcURHaWJXTmJrRGFUZzR1ZjhfWjhGY2EteDZva1RfMnk4QUo1VFMzd09GU01USnNMWHhKUXVYYzVNZzhhRVhHelVYN3RyOS01MUxvZC15UW1UTmpGd3ZuU29n?oc=5",
-        "published": "Fri, 25 Dec 2026 08:12:34 GMT",
-        "category": "マクロ"
+        "title_ja": "ロシア最大手銀行、ビットコインおよびイーサリアムの取引を全顧客に開放",
+        "title_en": "Russia’s largest bank opens bitcoin and ether trading to all clients",
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5",
+        "published": "Fri, 25 Dec 2026 12:30:00 GMT",
+        "category": "採用"
+      }
+    ],
+    "XRP": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "XRP ETF、10株を1株に統合。10株未満のXRP ETF保有者はどうなるか",
+        "title_en": "An XRP ETF Is Combining Every 10 Shares Into One. What Happens to XRP ETF Investors Who Own Fewer Than 10 Shares?",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNZWppYVB4enk5cTNZMUVvUnNQYTBQcXlxQUJLeUdEYTM4cW1hakh4eXRLMVJwRFp2b2xUa0MzOWxFQlYxUFBjbGdybGgzNG9Kek8tRG1ldFpYNDNrcHZ2WTdvSEVhdWNnVkYybDZrVC02YXcza1Q0VXlzMDJDVFdZdE5YbV8yRGwtVFlwMGpnTlNuLU03NlE?oc=5",
+        "published": "Fri, 25 Dec 2026 14:29:36 GMT",
+        "category": "上場"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "ビットコイン（BTC）価格速報 クリスマスラリーで急伸、5万ドル突破",
-        "title_en": "ビットコイン（BTC）価格速報 クリスマスラリーで急伸、5万ドル突破",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTzVYVEdtd0w1ZWc3Ql9MNTF3RzV2eF9FU002NTVvQXRiWXluVjRiMlF5bFNDSDc5Q3pQMVAzaW5TSHlQZGcxUWtQQ0RrRHE4MU1od0RvYldKRm5xLV9ZeDRlOExBdXFfMm9UYjhpTms1ZWlvdHdILWxHdGpUdzlvXy1yeHZnVXFxQ194SmQ4U0NMclhicEJEUktvRm4ydURRd19TNDVXSVlvRHYyX3MtR3JWVTk0QQ?oc=5",
-        "published": "Fri, 25 Dec 2026 08:12:34 GMT",
-        "category": "マクロ"
+        "title_ja": "リップル、XRPの耐量子アップグレードを前倒し　2027年3月の投票目指す",
+        "title_en": "リップル、XRPの耐量子アップグレードを前倒し 2027年3月の投票目指す",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMno5WlhaeWtvNENqZ0Nhakh4SHRsZWVZbmRmWnlIc3dLcVRqSml4YlItQlpyRHBLeldmbXpkNWxraHpLSy1MMmx6V1FlM0ZkVnVQZEduUnhVNmhTN0R6UEJ0dFRVYU9MeS1vRlU1MDJRa3FGemRDTkVyVE9JSDJBMk1iV2YxeUU5SFNlWWRyd1R2NXczdGY3NGFZa1BUcFQ2SnJMU2NWa0UzY2I1NFFVRWZLZV9zczFPYVg0WE9xNFJsQQ?oc=5",
+        "published": "Fri, 25 Dec 2026 07:38:51 GMT",
+        "category": "その他"
       }
     ],
-    "ETH": [],
-    "XRP": [
-      {
-        "source": "The Block",
-        "title_ja": "XRPとSOL、2026年アルトコイン現物ETFフローを独占。ZEC、HYPE新興勢力として台頭",
-        "title_en": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQkV0R0VHUjJaNDBRM193THdHWTRZblROdXlBb01EN0NYTEV6M0JRTFV4WmM0Y1VNQVRELXNRYzlrVXpQRDFUbFVQMTVFdHZ0MVRKRU9oSzV0Q3RCc1had09qeUpmX2hYdmpUMFVsNlpRZi11QVVxeTMyd2FkVm83MkdoSkhjSVVTejRXRS1NN3hCWDBOeUg3UkpQM3MxMFBPTWJDMFBYbTNRR3F4YURIY2JRV0hRS1BBX3JLU01kNDRWSXc?oc=5",
-        "published": "Thu, 24 Dec 2026 17:01:00 GMT",
-        "category": "上場"
-      }
-    ],
-    "SOL": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "SOL Strategies、ソラナ保有の35％を売却し債務返済",
-        "title_en": "SOL Strategies Sells 35% of its Solana Holdings to Repay Debt",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOQVFBQW4zOW1PRHRkcjlReXlvZFJrS25IUW1SRV9mcld0cG9FZUtLYmVwakQxcURXUFdnb0Zib0FaYUNlTHU4WHFrVHNyOUNSR2kxTG15dHZFU0dZUW8tWjBkdW1GbDJTTGdFYTlDREpNaXFic28xTTZMZm50bVhhMDA1MXBYOXBDa0VKWHJ6X1pKc0E5Uy0yRXc3VQ?oc=5",
-        "published": "Thu, 24 Dec 2026 17:08:00 GMT",
-        "category": "大口"
-      }
-    ],
+    "SOL": [],
     "ADA": [
       {
         "source": "CoinDesk",
-        "title_ja": "カルダノ、主要アップグレード控え ADA保有者に憲法更新を要請",
+        "title_ja": "カルダノ、大型アップグレード前にADA投票者に憲法改定を要請",
         "title_en": "Cardano asks ADA voters to update its constitution ahead of a major upgrade",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPLXk4bFRQVHdJa09iT3pwWERaRGJrR2I5WGhkckxfdml6RmtIZ19FaEtIQ2M4T290ZFBvdkpSeFQ2ekJKR3Y1eVpCVTdpVld5UkxrMWVITXBmVHAzR0c1Y29ocFpnMXBHYmRtUWRhV1pfeU1tNGQxbEF1VGZlcHNuR2FjSE8zODE3bzA3eDBGcFlsdm10aUVBTzJpakVEU3Zmd0xhTnZGLXVGejVCTS1IVE4tSzNKb3BnR2c?oc=5",
         "published": "Fri, 25 Dec 2026 09:37:58 GMT",
-        "category": "承認"
+        "category": "その他"
+      },
+      {
+        "source": "CoinDesk",
+        "title_ja": "カルダノ、大型アップグレードを前にADA投票者に憲法改定を要請",
+        "title_en": "カルダノ、大型アップグレードを前にADA投票者に憲法改定を要請",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQm9reVBhbzhabF92RHo2anNDdFN0amRqamprREtMa2hvZjBlOWNrWGxyR3VrZjVfSVc1MDRyZTBUbnU0bzU4cFdRUG9hQkhHb19Wc2NJMXUtN1kzMXpOZXpPMFo5WGtVSExXRVNpdE5kZFZlZ2d4VzlFSjdQdUt0QWtMd25ReC1mNEU3ZHFqWjlneXlWeW9EcjFzMzViSENmZWZ3RzVXMUc4cjF2bjFkSHJCN3c4OUtBTnNyOEhB?oc=5",
+        "published": "Fri, 25 Dec 2026 09:37:58 GMT",
+        "category": "その他"
       }
     ],
     "DOGE": [],
