@@ -1,43 +1,52 @@
 {
-  "generated_at": "2026-12-26T17:35:19+00:00",
+  "generated_at": "2026-12-26T21:37:36+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
+        "source": "Yahoo Finance",
+        "title_ja": "中国、5年ぶりにビットコイン関連の大きな動きを計画",
+        "title_en": "China plans another drastic Bitcoin move after 5 years",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZl9MX0o3c1JTSGM0bXdVVnA0ZVExX21tdVMtUjkyM0VhU3pPZEY4U1VrbjZ0dHpXVFpkQURhLVh3cVlvcENFNWVTZ2FhQUt3NU0tcnUzc19oSzBaYWhIWGVFNDJNd2pKQUxxTzJHel9TZGNMbHRrWDJFbEtSX2xyNW9LX2k0Tl9majVJN0x0MDZtNGhnX0UxRTg4cWJfYjhBa2c?oc=5",
+        "published": "Sat, 26 Dec 2026 18:15:00 GMT",
+        "category": "規制"
+      },
+      {
         "source": "CoinDesk",
         "title_ja": "日本最大の電力会社がビットコイン採掘事業を売却、温泉での再始動も検討",
         "title_en": "日本最大の電力会社がビットコイン採掘事業を売却 温泉で再始動も",
         "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNW5XUTFpY0k3aDQyaEZISWlTNmQ1WGFjR3FOdnd0MDlneklHcXRIcGlxbEtDc3VfWFowUWNuMzNhRFZrZDRRWHBMS2VVeVJ0MGIxbXczWS1BazdJRkxhQzNVZzliY2ZtbkdzYzQwQmhmTWpJem5LVWFtVVRSRWs1WG0yX3Q2QWpnNl9ySEdiZmdyY0RxVEExWm9LNlNpQjVld2swUzNvbFZHRkhsMDFHWHBGRW9Dc2FKLXhvaUVGOVRGREFmZzFhVHBJUzZSVURYN2JaQk9iWQ?oc=5",
-        "published": "Sat, 26 Dec 2026 13:18:41 GMT",
-        "category": "大口"
-      },
+        "published": "Sat, 26 Dec 2026 13:19:31 GMT",
+        "category": "採用"
+      }
+    ],
+    "ETH": [
       {
-        "source": "CoinDesk",
-        "title_ja": "日本最大の電力会社がビットコイン採掘事業を売却、温泉での再始動も検討",
-        "title_en": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5",
-        "published": "Sat, 26 Dec 2026 12:41:30 GMT",
+        "source": "Decrypt",
+        "title_ja": "朝の1分ニュース：トム・リーのBitmineがイーサリアムの5%に到達、今後は",
+        "title_en": "Morning Minute: Tom Lee’s Bitmine Hits 5% of Ethereum—Now What?",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2M0WW43TTJVNWNoNGtxbFF0SHJveUFqY0txRDMxRWR0bF9wN2E3SWZVS1FGbUtDaTBBQllzUHRNZG43YXd6RENLMHJkYWgyYnRtSFNZQmI3WTExUDRxRklGc0J1QmRRY21SN1R3Y1JvNGJqSXpJOWpIUlUyb1NlTTJQV3hlZUhtX25pcUdn?oc=5",
+        "published": "Sat, 26 Dec 2026 09:15:54 GMT",
         "category": "大口"
       }
     ],
-    "ETH": [],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "XRPオープンインタレストが8,000万ドル急増、価格ラリーは来るか",
+        "title_ja": "XRPのオープンインタレスト8000万ドル急増、価格ラリーが来るか",
         "title_en": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming?",
         "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMldoNWVRT0JLU3p4REh0eTEwNTFtYTlEajF2MHpXekRGd3Z5YTZHZG9BYkZtVTVLOG0xcDlQT1FsVk9JeFprWGVfZXM2dmtTbUZZaDIxUi1qSC1jS1JtZTVTT05tQm5jODFkdkFybHBucmRhZkVBTWttdGpvVzlxRGRUYTJfUlpLVHI3Y0R5ZEpGeEVWQllj?oc=5",
         "published": "Sat, 26 Dec 2026 13:19:41 GMT",
-        "category": "その他"
+        "category": "大口"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "リップル、XRPの耐量子アップグレードを前倒し、2027年3月の投票を目指す",
+        "title_ja": "リップル、XRPの耐量子アップグレードを前倒し、2027年3月の投票目指す",
         "title_en": "リップル、XRPの耐量子アップグレードを前倒し 2027年3月の投票目指す",
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMno5WlhaeWtvNENqZ0Nhakh4SHRsZWVZbmRmWnlIc3dLcVRqSml4YlItQlpyRHBLeldmbXpkNWxraHpLSy1MMmx6V1FlM0ZkVnVQZEduUnhVNmhTN0R6UEJ0dFRVYU9MeS1vRlU1MDJRa3FGemRDTkVyVE9JSDJBMk1iV2YxeUU5SFNlWWRyd1R2NXczdGY3NGFZa1BUcFQ2SnJMU2NWa0UzY2I1NFFVRWZLZV9zczFPYVg0WE9xNFJsQQ?oc=5",
-        "published": "Sat, 26 Dec 2026 12:49:51 GMT",
-        "category": "その他"
+        "published": "Sat, 26 Dec 2026 12:54:52 GMT",
+        "category": "提携"
       }
     ],
     "SOL": [],
