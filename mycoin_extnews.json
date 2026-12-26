@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T09:39:36+00:00",
+  "generated_at": "2026-12-26T17:35:19+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
@@ -7,45 +7,36 @@
       {
         "source": "CoinDesk",
         "title_ja": "日本最大の電力会社がビットコイン採掘事業を売却、温泉での再始動も検討",
-        "title_en": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life",
-        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5",
-        "published": "Sat, 26 Dec 2026 02:00:00 GMT",
+        "title_en": "日本最大の電力会社がビットコイン採掘事業を売却 温泉で再始動も",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNW5XUTFpY0k3aDQyaEZISWlTNmQ1WGFjR3FOdnd0MDlneklHcXRIcGlxbEtDc3VfWFowUWNuMzNhRFZrZDRRWHBMS2VVeVJ0MGIxbXczWS1BazdJRkxhQzNVZzliY2ZtbkdzYzQwQmhmTWpJem5LVWFtVVRSRWs1WG0yX3Q2QWpnNl9ySEdiZmdyY0RxVEExWm9LNlNpQjVld2swUzNvbFZHRkhsMDFHWHBGRW9Dc2FKLXhvaUVGOVRGREFmZzFhVHBJUzZSVURYN2JaQk9iWQ?oc=5",
+        "published": "Sat, 26 Dec 2026 13:18:41 GMT",
         "category": "大口"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "日本最大の電力会社がビットコイン採掘事業を売却 温泉で再始動も",
-        "title_en": "日本最大の電力会社がビットコイン採掘事業を売却 温泉で再始動も",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPNW5XUTFpY0k3aDQyaEZISWlTNmQ1WGFjR3FOdnd0MDlneklHcXRIcGlxbEtDc3VfWFowUWNuMzNhRFZrZDRRWHBMS2VVeVJ0MGIxbXczWS1BazdJRkxhQzNVZzliY2ZtbkdzYzQwQmhmTWpJem5LVWFtVVRSRWs1WG0yX3Q2QWpnNl9ySEdiZmdyY0RxVEExWm9LNlNpQjVld2swUzNvbFZHRkhsMDFHWHBGRW9Dc2FKLXhvaUVGOVRGREFmZzFhVHBJUzZSVURYN2JaQk9iWQ?oc=5",
-        "published": "Sat, 26 Dec 2026 02:00:00 GMT",
+        "title_ja": "日本最大の電力会社がビットコイン採掘事業を売却、温泉での再始動も検討",
+        "title_en": "Japan’s biggest power company sold its bitcoin miner business. An onsen may give it a second life",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUTRtcWhRX2RQelB6ZlVTRDVKcG96S0FBb0hzSXNad001ZlpzWGE3MXc2Y3Y2cGhEZ1Y5MS14WFhDeHZ1N2dZZjhqTjdKQVhZWlNXT0xwN29JZ3hMc0ZVNXc3LVk1RWJ4V3h2d2RyRHpQYWpoa0lFc0RCRU1INzRNWDJFUk92M1NkQXl2NEh4SkxWTzJhOWFucmFhSmtENHZ2RzN4LUJ0LXg2ay1qWUY5NGR0M1N1M1U5OHlSVVdYZE84T2ptTFZKOHJJQWZuRGViOGpZ?oc=5",
+        "published": "Sat, 26 Dec 2026 12:41:30 GMT",
         "category": "大口"
       }
     ],
-    "ETH": [
-      {
-        "source": "CoinDesk",
-        "title_ja": "ロシア最大手銀行、ビットコインとイーサリアム取引を全顧客に開放",
-        "title_en": "Russia’s largest bank opens bitcoin and ether trading to all clients",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPa1RENE9rVktaX1IxZHV4ZVk1VnRoSnI0Y2s1aF9KRGd5RTE5OUNyOU9rVU54dlpNdENhb2hUNjREbEV4TkQ1eHNfQUQtbmxkbTRiLWl2NXlGY2o2Z3JzQjlqZ2Q5OUhoZ25pSWxtengyWk0zMFBfaDNYQm9TNFhidU5xdzB5bmxDS3hmb3J4OUFNVm01dGRBNnotVW5PcGNDaTNNTlRnUGZTR1oyUm1VV0Y0OXFYMFR4ZEs0Rkpwb0tPSVNk?oc=5",
-        "published": "Fri, 25 Dec 2026 12:30:00 GMT",
-        "category": "採用"
-      }
-    ],
+    "ETH": [],
     "XRP": [
       {
-        "source": "CoinDesk",
-        "title_ja": "リップル、XRPの耐量子アップグレードを前倒し 2027年3月の投票目指す",
-        "title_en": "リップル、XRPの耐量子アップグレードを前倒し 2027年3月の投票目指す",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMno5WlhaeWtvNENqZ0Nhakh4SHRsZWVZbmRmWnlIc3dLcVRqSml4YlItQlpyRHBLeldmbXpkNWxraHpLSy1MMmx6V1FlM0ZkVnVQZEduUnhVNmhTN0R6UEJ0dFRVYU9MeS1vRlU1MDJRa3FGemRDTkVyVE9JSDJBMk1iV2YxeUU5SFNlWWRyd1R2NXczdGY3NGFZa1BUcFQ2SnJMU2NWa0UzY2I1NFFVRWZLZV9zczFPYVg0WE9xNFJsQQ?oc=5",
-        "published": "Sat, 26 Dec 2026 02:42:46 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "XRPオープンインタレストが8,000万ドル急増、価格ラリーは来るか",
+        "title_en": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming?",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMldoNWVRT0JLU3p4REh0eTEwNTFtYTlEajF2MHpXekRGd3Z5YTZHZG9BYkZtVTVLOG0xcDlQT1FsVk9JeFprWGVfZXM2dmtTbUZZaDIxUi1qSC1jS1JtZTVTT05tQm5jODFkdkFybHBucmRhZkVBTWttdGpvVzlxRGRUYTJfUlpLVHI3Y0R5ZEpGeEVWQllj?oc=5",
+        "published": "Sat, 26 Dec 2026 13:19:41 GMT",
         "category": "その他"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "リップル、XRPの耐量子セキュリティアップグレードを前倒し 2027年3月投票目指す",
-        "title_en": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNaHE4U1NnY2c4YjZTY2hMVWZqWVY3M0VHbkRnVmpNVmZYZmdGNjRrckFxY0JvN2N0NzlkWE93U3luLVVTUjhveDR2YmltYjc4cjNQQWhXd1gwX2VJRnBaMFN1aHcxNmFfSklQS3h4Q3BjUmNqbDZfOFpjanNFYXVMeGJJVS0zV3dZWk1xeTJxdmRuOGkwOGJlbDVVbGsydlhrVUlhRFRzajB4ZjBob0FvNHZiajFvQ2pkb1ppZEtR?oc=5",
-        "published": "Sat, 26 Dec 2026 02:29:02 GMT",
+        "title_ja": "リップル、XRPの耐量子アップグレードを前倒し、2027年3月の投票を目指す",
+        "title_en": "リップル、XRPの耐量子アップグレードを前倒し 2027年3月の投票目指す",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMno5WlhaeWtvNENqZ0Nhakh4SHRsZWVZbmRmWnlIc3dLcVRqSml4YlItQlpyRHBLeldmbXpkNWxraHpLSy1MMmx6V1FlM0ZkVnVQZEduUnhVNmhTN0R6UEJ0dFRVYU9MeS1vRlU1MDJRa3FGemRDTkVyVE9JSDJBMk1iV2YxeUU5SFNlWWRyd1R2NXczdGY3NGFZa1BUcFQ2SnJMU2NWa0UzY2I1NFFVRWZLZV9zczFPYVg0WE9xNFJsQQ?oc=5",
+        "published": "Sat, 26 Dec 2026 12:49:51 GMT",
         "category": "その他"
       }
     ],
