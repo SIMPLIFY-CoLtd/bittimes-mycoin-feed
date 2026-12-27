@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-27T05:20:14+00:00",
+  "generated_at": "2026-12-27T12:58:22+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "ビットコイン下落は株価を引き下げる可能性、米国債利回りが2001年以来の年末高水準に迫る＝マグルーン",
-        "title_en": "Bitcoin’s Slide Could Drag Stocks Lower As Treasury Yields Near Highest Year-End Level Since 2001, McGlone Warns",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2h5eTRIQVdvUTdxVF90UXlnSkR1dlItX0t1bU90Vk4tOTFtaVJIbDVEdUZOUnktTlpENmswWWFwVzJ4QjJsZk9fQllWdVFMek1Lbi1HbVFaS0dURHNBYjdzeGRPWmRPWFh3d2MxTlF6WEpyM2h2djJHMHpoMzNCSlgwSThVcGV3UGpCWFczaEl6SW5WaTdial9aYUQ?oc=5",
-        "published": "Sun, 27 Dec 2026 03:28:00 GMT",
+        "title_ja": "ビットコイン、金利見通しと流動性懸念が重し、49000ドル近辺で推移",
+        "title_en": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc084bFRBWmptd04wNjdjZHp6RFNWZ19IUENEUGt2cDhfaWNpVkhzQW9fMHBhaTFuSnkxR0M1eVVUOUVoM3RvSkhOYUd2ZGp3cTl6NnBDRG1HanhqVnA2VG1ncDEtR01oZkZ4a3RwVXRnaFlQNDVJVS1SYnFhWVFlZDE1dU42VnFBTmx3Nk5xdVA5N2M2?oc=5",
+        "published": "Sun, 27 Dec 2026 04:12:00 GMT",
         "category": "マクロ"
       },
       {
@@ -25,18 +25,18 @@
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "リップルがエスクローに預けるXRPをバーンしようとの新提案、30.8億XRPがバーンされたら価格はどうなるか",
+        "title_ja": "リップル保有のエスクロー済みXRPを焼却する新提案、308億XRP焼却時の価格影響は",
         "title_en": "A New Proposal Wants to Burn Ripple’s Escrowed XRP. What Would Happen to XRP’s Price if the 30.8 Billion Escrowed XRP Were Burned?",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZWF1cC1VYU1TSThDN0lVRTQyQzdQVDlyTWt3N1ZpQzVCU09uNEVsalpkM09PRVFkNGc1U1ZqT21zZnAwekhvWFVKa3R6NkViYmJ2RUxpN19lX2NIejl4TGYxOXN1ZXJBLXQ3SjE3YmtGdkQ2UzBVejFlNHBDQ2pycjNMMmlhNVktWjh0S2ZZNzF2U1RvVlVlQ3dzN2w3OGROV2c?oc=5",
         "published": "Sat, 26 Dec 2026 15:16:43 GMT",
-        "category": "その他"
+        "category": "提携"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "リップル、XRPの耐量子アップグレードを前倒し 2027年3月の投票目指す",
-        "title_en": "リップル、XRPの耐量子アップグレードを前倒し 2027年3月の投票目指す",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOMno5WlhaeWtvNENqZ0Nhakh4SHRsZWVZbmRmWnlIc3dLcVRqSml4YlItQlpyRHBLeldmbXpkNWxraHpLSy1MMmx6V1FlM0ZkVnVQZEduUnhVNmhTN0R6UEJ0dFRVYU9MeS1vRlU1MDJRa3FGemRDTkVyVE9JSDJBMk1iV2YxeUU5SFNlWWRyd1R2NXczdGY3NGFZa1BUcFQ2SnJMU2NWa0UzY2I1NFFVRWZLZV9zczFPYVg0WE9xNFJsQQ?oc=5",
-        "published": "Sat, 26 Dec 2026 13:07:53 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "XRP建玉が8000万ドル急増、価格上昇は近いか",
+        "title_en": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming?",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMldoNWVRT0JLU3p4REh0eTEwNTFtYTlEajF2MHpXekRGd3Z5YTZHZG9BYkZtVTVLOG0xcDlQT1FsVk9JeFprWGVfZXM2dmtTbUZZaDIxUi1qSC1jS1JtZTVTT05tQm5jODFkdkFybHBucmRhZkVBTWttdGpvVzlxRGRUYTJfUlpLVHI3Y0R5ZEpGeEVWQllj?oc=5",
+        "published": "Sat, 26 Dec 2026 13:19:41 GMT",
         "category": "その他"
       }
     ],
