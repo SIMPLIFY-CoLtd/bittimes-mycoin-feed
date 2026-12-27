@@ -1,45 +1,28 @@
 {
-  "generated_at": "2026-12-27T12:58:22+00:00",
+  "generated_at": "2026-12-27T19:33:03+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
+        "source": "The Block",
+        "title_ja": "ビットコイン現物ETFがクリスマスイブに2.82億ドルのリバウンド、Zcashファンドがトップに",
+        "title_en": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
+        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2diT0NrQ1BxWnpkZ25QYlNUcVc2YllLNk0wRVo3T3FJeGgtY3F0SmFUVVV2d2V2ZFhBRWp1WWJLUm5fVjFFRk5pUjRjZGtsa2RRM2VnQ0ZnNms0QnUzT2kybzR5aW9IWXppM3l1dVJ0UHVfU3lxMEpoZnZlajA4bGtOWUoxT0xCcC1VdkkyWE1GSkI2cUxMUGhpN0hNTFVUdUNidTJZZlJxUWI1SWJYX0dOTTVRTUFhRjJlNlVWSXZpUEV2UncyVm80eFpJbkNNUHVwMUVn?oc=5",
+        "published": "Sun, 27 Dec 2026 18:59:19 GMT",
+        "category": "上場"
+      },
+      {
         "source": "Yahoo Finance",
-        "title_ja": "ビットコイン、金利見通しと流動性懸念が重し、49000ドル近辺で推移",
+        "title_ja": "ビットコイン、金利見通しと流動性懸念で49,000ドル付近を保持",
         "title_en": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc084bFRBWmptd04wNjdjZHp6RFNWZ19IUENEUGt2cDhfaWNpVkhzQW9fMHBhaTFuSnkxR0M1eVVUOUVoM3RvSkhOYUd2ZGp3cTl6NnBDRG1HanhqVnA2VG1ncDEtR01oZkZ4a3RwVXRnaFlQNDVJVS1SYnFhWVFlZDE1dU42VnFBTmx3Nk5xdVA5N2M2?oc=5",
         "published": "Sun, 27 Dec 2026 04:12:00 GMT",
         "category": "マクロ"
-      },
-      {
-        "source": "Forbes JAPAN",
-        "title_ja": "サトシ・ナカモトが8兆円相当の資産移動か、ビットコイン暴落の現実味",
-        "title_en": "サトシ・ナカモトが8兆円相当の資産移動か、ビットコイン暴落の現実味",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MeGdtQzJwSm92MktrN2J0cVNVSmhTc1VJd2hFS1RNNkNTVVJkSTdoQ1BPeHZkTllCVTFEMVdOUXB6akFNcElkYm1HNk5KdUlLSVFhWFp0SGlIdw?oc=5",
-        "published": "Sun, 27 Dec 2026 02:30:00 GMT",
-        "category": "大口"
       }
     ],
     "ETH": [],
-    "XRP": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "リップル保有のエスクロー済みXRPを焼却する新提案、308億XRP焼却時の価格影響は",
-        "title_en": "A New Proposal Wants to Burn Ripple’s Escrowed XRP. What Would Happen to XRP’s Price if the 30.8 Billion Escrowed XRP Were Burned?",
-        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZWF1cC1VYU1TSThDN0lVRTQyQzdQVDlyTWt3N1ZpQzVCU09uNEVsalpkM09PRVFkNGc1U1ZqT21zZnAwekhvWFVKa3R6NkViYmJ2RUxpN19lX2NIejl4TGYxOXN1ZXJBLXQ3SjE3YmtGdkQ2UzBVejFlNHBDQ2pycjNMMmlhNVktWjh0S2ZZNzF2U1RvVlVlQ3dzN2w3OGROV2c?oc=5",
-        "published": "Sat, 26 Dec 2026 15:16:43 GMT",
-        "category": "提携"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "XRP建玉が8000万ドル急増、価格上昇は近いか",
-        "title_en": "XRP Open Interest Surges $80 Million. Is a Price Rally Coming?",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMldoNWVRT0JLU3p4REh0eTEwNTFtYTlEajF2MHpXekRGd3Z5YTZHZG9BYkZtVTVLOG0xcDlQT1FsVk9JeFprWGVfZXM2dmtTbUZZaDIxUi1qSC1jS1JtZTVTT05tQm5jODFkdkFybHBucmRhZkVBTWttdGpvVzlxRGRUYTJfUlpLVHI3Y0R5ZEpGeEVWQllj?oc=5",
-        "published": "Sat, 26 Dec 2026 13:19:41 GMT",
-        "category": "その他"
-      }
-    ],
+    "XRP": [],
     "SOL": [],
     "ADA": [],
     "DOGE": [],
