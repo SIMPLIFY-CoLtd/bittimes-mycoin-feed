@@ -1,33 +1,33 @@
 {
-  "generated_at": "2026-12-28T00:51:14+00:00",
+  "generated_at": "2026-12-28T11:06:18+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "The Block",
-        "title_ja": "ビットコイン採掘難易度が5.9%低下、2026年は初のマイナス年に",
-        "title_en": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
-        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHNpZTFkRlQwSG5VanpHbENUZkV0RTJvU2hoUldVTm5QN1hNcUpyc3NqSllGOFBRSGR2a1luNmhFMi1Ib3VEZ1FQNWVnUi1VX2FnMHJfY0tGcDJBamt1M2lmWFRrRnJwOFJWcnRpV0xubDJ6d2U1UTFoRTVuSmhQdjdDb3Rfbzdad09HTldTOE5TQmhCb2FzYUFRemRKbXIwc0V3cTJHc1NZeHdTR2FWRFd6dkNEYVdZVjY2WU9iT2dYOHhFdDYyNDNB?oc=5",
-        "published": "Sun, 27 Dec 2026 21:20:35 GMT",
-        "category": "その他"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン48,500ドル割れ、トランプ大統領が対中半導体規制を推進",
+        "title_en": "Bitcoin slips under $48,500 as Trump clears way for China chip curbs",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcHR3c3ZPTHQ2eDhQbUYxN3ppTTIxRzJzUkNUR2NiUEsxeVBSWXltaDFrSE1vWS1uMVhjUmRYMUNKMUgxeVhMZ3k2MVlWdUZUY2U0SHpidWlxd0hNQlJxSzdtbGdqTFNJWkxrXy1ySTQyMDQ0eVdnRHFQUDdsY3dYdGZIZU1OenI4ekw3VzNkVldtT1lpdExYenQ5WERpMXVDUGFHV1A2Q1JuQVhfUUdxMWJ5eG0?oc=5",
+        "published": "Mon, 28 Dec 2026 10:21:21 GMT",
+        "category": "マクロ"
       },
       {
-        "source": "The Block",
-        "title_ja": "ビットコインETFがクリスマスイブに2億8200万ドルのリバウンド、Zcashファンドが最高成績",
-        "title_en": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2diT0NrQ1BxWnpkZ25QYlNUcVc2YllLNk0wRVo3T3FJeGgtY3F0SmFUVVV2d2V2ZFhBRWp1WWJLUm5fVjFFRk5pUjRjZGtsa2RRM2VnQ0ZnNms0QnUzT2kybzR5aW9IWXppM3l1dVJ0UHVfU3lxMEpoZnZlajA4bGtOWUoxT0xCcC1VdkkyWE1GSkI2cUxMUGhpN0hNTFVUdUNidTJZZlJxUWI1SWJYX0dOTTVRTUFhRjJlNlVWSXZpUEV2UncyVm80eFpJbkNNUHVwMUVn?oc=5",
-        "published": "Sun, 27 Dec 2026 18:59:19 GMT",
-        "category": "上場"
+        "source": "Bloomberg.com",
+        "title_ja": "ビットコイン下落、5万ドル大きく割り込む－地政学的リスク高まる",
+        "title_en": "ビットコイン下落、5万ドル大きく割り込む－地政学的リスク高まる",
+        "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOS1l1RHU5U0hscEJhOFFMbnJmaFVqdjg5ZEFCcFFSeG5mODRfYjk2SlgwTG5tdks2Tk5NV1d4SDdmVU50c2U3UEt3OTlXVy1CVzRBWjZ2c3NtakFiRWppSklldzF6a2dRa2JnNjVEdUFCNE05N2FaWVRzV0RiNjZERjd5UkFxNXdDUzRNVXJR?oc=5",
+        "published": "Mon, 28 Dec 2026 09:20:58 GMT",
+        "category": "マクロ"
       }
     ],
     "ETH": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "イーサリアムユーザーが送信していない『Hi』により資金を失った",
-        "title_en": "Ethereum Users Lost Money to a “Hi” They Say They Never Sent",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFZZc2FoZzBMOWpjM3JZYkRBcGxGcUlKR1c3TWZLXzhUb3ItVmVDOVFzWWpoWmNud1lYLTk4NFc0N1UyX3otNUZ0LW1FdTctNzlqc0s1UXI1VHFNSEFEWVh1TWVDS3FBeUF0MjBzU3FOMnpGWWlYcGlqblZ4Y1R0NzJ5ZVdHWDVBUTM1WURqQWdfZ3REeTk2Sw?oc=5",
-        "published": "Sun, 27 Dec 2026 20:30:00 GMT",
+        "source": "CoinDesk",
+        "title_ja": "Lido、セキュリティ懸念受けLaunchnodesから4億ドル相当のETHを引き出し",
+        "title_en": "ETH news: Lido pulls $400 million in ether (ETH) from Launchnodes after security scare",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdmRURkxib1JuaUNxRUZxMzQydFladFVoVjJoUEZ4b1QzT0FXdndWcGZVU1JJRW04bzViYl9OT2lXMFhOUW1vQTAzTnVWMTRGVTFaQ3Ztc2o1bHhoa251aUc3RVZkOTlhd0NqYWd4SEhlVW1URWVTbG45UkRDOFg2SDhwZmVhU3hDcDZfcnVsVlA2ckxXdGNHQWpqT1VsSHFsWHRob2pRR0JwV29XUjB4cjRTMG5CTzVfWlZiUDdHS0w?oc=5",
+        "published": "Mon, 28 Dec 2026 10:20:49 GMT",
         "category": "ハッキング"
       }
     ],
