@@ -1,27 +1,36 @@
 {
-  "generated_at": "2026-12-27T19:33:03+00:00",
+  "generated_at": "2026-12-28T00:51:14+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
         "source": "The Block",
-        "title_ja": "ビットコイン現物ETFがクリスマスイブに2.82億ドルのリバウンド、Zcashファンドがトップに",
+        "title_ja": "ビットコイン採掘難易度が5.9%低下、2026年は初のマイナス年に",
+        "title_en": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPWHNpZTFkRlQwSG5VanpHbENUZkV0RTJvU2hoUldVTm5QN1hNcUpyc3NqSllGOFBRSGR2a1luNmhFMi1Ib3VEZ1FQNWVnUi1VX2FnMHJfY0tGcDJBamt1M2lmWFRrRnJwOFJWcnRpV0xubDJ6d2U1UTFoRTVuSmhQdjdDb3Rfbzdad09HTldTOE5TQmhCb2FzYUFRemRKbXIwc0V3cTJHc1NZeHdTR2FWRFd6dkNEYVdZVjY2WU9iT2dYOHhFdDYyNDNB?oc=5",
+        "published": "Sun, 27 Dec 2026 21:20:35 GMT",
+        "category": "その他"
+      },
+      {
+        "source": "The Block",
+        "title_ja": "ビットコインETFがクリスマスイブに2億8200万ドルのリバウンド、Zcashファンドが最高成績",
         "title_en": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash's fund takes the crown",
         "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQa2diT0NrQ1BxWnpkZ25QYlNUcVc2YllLNk0wRVo3T3FJeGgtY3F0SmFUVVV2d2V2ZFhBRWp1WWJLUm5fVjFFRk5pUjRjZGtsa2RRM2VnQ0ZnNms0QnUzT2kybzR5aW9IWXppM3l1dVJ0UHVfU3lxMEpoZnZlajA4bGtOWUoxT0xCcC1VdkkyWE1GSkI2cUxMUGhpN0hNTFVUdUNidTJZZlJxUWI1SWJYX0dOTTVRTUFhRjJlNlVWSXZpUEV2UncyVm80eFpJbkNNUHVwMUVn?oc=5",
         "published": "Sun, 27 Dec 2026 18:59:19 GMT",
         "category": "上場"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコイン、金利見通しと流動性懸念で49,000ドル付近を保持",
-        "title_en": "Bitcoin holds near $49,000 as rate outlook, liquidity concerns weigh",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOc084bFRBWmptd04wNjdjZHp6RFNWZ19IUENEUGt2cDhfaWNpVkhzQW9fMHBhaTFuSnkxR0M1eVVUOUVoM3RvSkhOYUd2ZGp3cTl6NnBDRG1HanhqVnA2VG1ncDEtR01oZkZ4a3RwVXRnaFlQNDVJVS1SYnFhWVFlZDE1dU42VnFBTmx3Nk5xdVA5N2M2?oc=5",
-        "published": "Sun, 27 Dec 2026 04:12:00 GMT",
-        "category": "マクロ"
       }
     ],
-    "ETH": [],
+    "ETH": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "イーサリアムユーザーが送信していない『Hi』により資金を失った",
+        "title_en": "Ethereum Users Lost Money to a “Hi” They Say They Never Sent",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdFZZc2FoZzBMOWpjM3JZYkRBcGxGcUlKR1c3TWZLXzhUb3ItVmVDOVFzWWpoWmNud1lYLTk4NFc0N1UyX3otNUZ0LW1FdTctNzlqc0s1UXI1VHFNSEFEWVh1TWVDS3FBeUF0MjBzU3FOMnpGWWlYcGlqblZ4Y1R0NzJ5ZVdHWDVBUTM1WURqQWdfZ3REeTk2Sw?oc=5",
+        "published": "Sun, 27 Dec 2026 20:30:00 GMT",
+        "category": "ハッキング"
+      }
+    ],
     "XRP": [],
     "SOL": [],
     "ADA": [],
