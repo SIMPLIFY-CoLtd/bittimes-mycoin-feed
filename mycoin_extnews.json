@@ -1,45 +1,46 @@
 {
-  "generated_at": "2026-12-29T06:50:22+00:00",
+  "generated_at": "2026-12-29T17:03:19+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコイン ニュース：量子耐性アップグレードにウォレット規則が必要、ドラフト版が登場",
-        "title_en": "BTC news: Quantum upgrade needs wallet rules, and now it has a draft",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQOUJYci1XZXlmbFpTU3FuWTNrMUhzWEFzcVlZRUVFNjA5Z3V6ZXhxejdQd29aUmtfcWVvRjFRbUwxbm5TMGNpbnNCLVJ3ZXFUY0d6VHdtcmxvelFLeUw5Tkw3RmpRZUdKM1VzeUlsSS1DbklMQ1VMUG9hU2xPb3JidzNvczRCcm5Sb2tHNURNQVBjZnFPVl9nWUxlLVNoMjN0amJkM0xGb0lZQ0tSa3RJdA?oc=5",
-        "published": "Tue, 29 Dec 2026 04:55:04 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン現物ETF、キューバ労働争議の影響を受けず流入継続",
+        "title_en": "Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWjdSMTNGak1IN1NhajNVTnhUNC1ieVBSTXU0TWtjRUpPekR3UUJtNW0xU3h3TFdWWnlpbHIyTWliTGswY1U1MDEyZjFHRkVGNzR4elBLZG1UWl9sWXA5ZU5lUHBYckJKWHpJbVMzLWdTSWxOWUFZMkVQd1daN0pEemJTbDJvOE5uRGNCc2o4R25USm01R0hJc3dR?oc=5",
+        "published": "Tue, 29 Dec 2026 16:27:40 GMT",
         "category": "その他"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコイン先物建玉が14ヶ月ぶり高水準、大きな値動きに備える投資家－Glassnode",
-        "title_en": "Bitcoin Futures Open Interest Hits 14-Month High As Traders Brace For A Big Price Move, Glassnode Says",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPblFvVE9uVy1vZUNza2lSZmpXbW9MUHIzT3NueFN4THZpU1RoaU52SlRzb0dBWTg2ZkczSGdlM0o1SjhWRnR2M3ZqdnpoeXhVNF9qcWQ3MWNWVGxuOFU1MXBMLW9sRm9VVkJSeDBZaldPdS1BRTJJZ2lDek1PZmJRRjFpUUF2TlZxcWJfQVU1Vi04aE50cTFPejJQR3ZaTkxN?oc=5",
-        "published": "Tue, 29 Dec 2026 02:58:00 GMT",
-        "category": "大口"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン量子アップグレード、ウォレットルールの草案公開",
+        "title_en": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWhzN1RvTTl2ZlRScnpEMjdkeUhraHg1aWJEOXpaYUZ2blJlXzE1YzJFVDFTaGpVTXJhcVlnOFJVd054Tm8tT21GMk9Fa3RWQlBybkE5a0JEZXMzQW9EYWdrdGJuZ2d3blU3RjZiOGMyNEpRUmgxdVRyS0xraXo2RnZacEpUTWZxN1NMZTRMdHRBM2wyeDNVNjdjTU1GMElCUkNYdThHYkhRMlpj?oc=5",
+        "published": "Tue, 29 Dec 2026 15:54:40 GMT",
+        "category": "その他"
       }
     ],
     "ETH": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "Aave DAOがKelp Exploit残債清算のため最大39,639 ETHを承認",
-        "title_en": "Aave DAO Approves Up to 39,639 ETH to Clear Remaining Kelp Exploit Debt",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNaFNoSHR2RS1CM19VM3BJWGJzWUQySld3TkJuX2lDbUtlYVBZeFZySjlUVDNwcGtfYmVLeDBnZ0V5NXBJNDJPeWVqbTlfSE9HOExtaHIyWUFKWWNQckw2Y3g3NVFUdUh6SmJMQmc1cjFaaFkza2tfSjVlX2k4U0NuX2cyT3lEZlhBWjhha3diN0t0Wk0?oc=5",
-        "published": "Tue, 29 Dec 2026 01:34:00 GMT",
-        "category": "その他"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "Bitmineのイーサリアム買い増しは終わったのか、休場か買い支えの終焉か",
-        "title_en": "Is Bitmine Done Buying Ethereum? Holiday Pause or the End of the Bid",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbXdGU0FUNjRBU1RYUlAtS0NHaHBfRW1Fb3ZWUF9aZHVVN3FaSU5LR3hSMWZXLVlMclBSRlI5REVDSmR5cnN0c09jV1AyMXFwQ3o0Tk1pZThrWko0NUc4SGpKcFhieXJfbkJnTlp3NGdnWjl5UEtQR3VMSmdoYWJOS3BmcjhBd0RDY3ZhMmEwaVBmRklmUlFMVDBqcDI2MG1YdTJF?oc=5",
-        "published": "Mon, 28 Dec 2026 14:16:56 GMT",
+        "source": "Decrypt",
+        "title_ja": "Bitmine、イーサリアム76週連続買いの終焉後、自社株買いと利回りで対応",
+        "title_en": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
+        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVDdNTVh1NExCZS1NdHl6MVVYQWhrU1piRTVYQWxmT3ZFdS0xa0hOSzhTT2tDeEJBWk83TUg2WFpyYnRzVldoMW1sYXpxaUxJQWdCb20wYm56cFQyTnJOTmVzQWpYMDNZRDlURURiZW9ITVBydHhiSWRSdGtESTlRZDFn?oc=5",
+        "published": "Tue, 29 Dec 2026 16:34:37 GMT",
         "category": "大口"
       }
     ],
-    "XRP": [],
+    "XRP": [
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "リップル、XRPブロックチェーンの量子セキュリティを新優先事項に、買い時か",
+        "title_en": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now?",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSmh1OWJLWks3T0ZVUzlJWWNQaDNza2YwTGNUSzNMM3A0X3RSamVnOTRUNWF3bGt3LWRNUHY5bnQ0bXRPd3E5YmZTZGRXSEhyRE1ZSXFvX3ZiRGwyLUVwNE03TEFLR0lKajV1VFpWeW5DVW9PWkc3NWdMR20tVkNvc3NmUkYta0VkQ3RrLTVNSFkxb0RpWEpGXzFhUlBwaUlzUml3eDdB?oc=5",
+        "published": "Tue, 29 Dec 2026 09:50:02 GMT",
+        "category": "その他"
+      }
+    ],
     "SOL": [],
     "ADA": [],
     "DOGE": [],
