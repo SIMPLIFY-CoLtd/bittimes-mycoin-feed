@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-29T17:03:19+00:00",
+  "generated_at": "2026-12-29T23:22:16+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコイン現物ETF、キューバ労働争議の影響を受けず流入継続",
-        "title_en": "Before the bell: Cuba strike fails to derail Bitcoin ETF inflows",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWjdSMTNGak1IN1NhajNVTnhUNC1ieVBSTXU0TWtjRUpPekR3UUJtNW0xU3h3TFdWWnlpbHIyTWliTGswY1U1MDEyZjFHRkVGNzR4elBLZG1UWl9sWXA5ZU5lUHBYckJKWHpJbVMzLWdTSWxOWUFZMkVQd1daN0pEemJTbDJvOE5uRGNCc2o4R25USm01R0hJc3dR?oc=5",
-        "published": "Tue, 29 Dec 2026 16:27:40 GMT",
-        "category": "その他"
+        "source": "Decrypt",
+        "title_ja": "Coinbaseのハッカーが19ヶ月かけて準備、8700万ドルを盗難か＝アナリスト",
+        "title_en": "Coinbase Hacker Prepped for 19 Months, Stole $87 Million, Analysts Say",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPc1QwTzdRLWxLSDdvazB4T01PblNYY3FESW1PeWFrdkFSUXdiWFBhZUlJVzRXbTN4V0RoMzFQVTRWeDVvV1JpVi1PR0I4SFhIZ2stRkFCNEpnS29hVlZkdUc3QVlPVmo0M2pjd2tMZThSX3RLb29RQTk5MFlZR2NDeDRlaHBJUQ?oc=5",
+        "published": "Tue, 29 Dec 2026 21:36:03 GMT",
+        "category": "ハッキング"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "ビットコイン量子アップグレード、ウォレットルールの草案公開",
-        "title_en": "Bitcoin's quantum upgrade needs wallet rules, and now it has a draft",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxORWhzN1RvTTl2ZlRScnpEMjdkeUhraHg1aWJEOXpaYUZ2blJlXzE1YzJFVDFTaGpVTXJhcVlnOFJVd054Tm8tT21GMk9Fa3RWQlBybkE5a0JEZXMzQW9EYWdrdGJuZ2d3blU3RjZiOGMyNEpRUmgxdVRyS0xraXo2RnZacEpUTWZxN1NMZTRMdHRBM2wyeDNVNjdjTU1GMElCUkNYdThHYkhRMlpj?oc=5",
-        "published": "Tue, 29 Dec 2026 15:54:40 GMT",
-        "category": "その他"
+        "source": "Yahoo Finance",
+        "title_ja": "カザフスタンが国営ビットコイン採掘プロジェクトを開始、採掘量の10%を徴収",
+        "title_en": "Kazakhstan Launches State-Backed Bitcoin Mining Project, Taking 10% of Every BTC Mined",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNV2FzWnFDSGw1Z0pVZE42d1lSTlBCRDVFMVRJblNnWFZZVzVCNXFqOFNoVVdCS0tEYU5qQ2lyUzlNMEx5SWFuYTduSVNBMDEwTW9PbVNGT0FDQmVFN2dwTVBPcW5BLXVGREJSQ2Y0Y3ZwMFk2eXdSakZxb2pXY3BnMWhkd2gyVlZtX0JmOXEwWDFlZnFsY0Flakk1TWZacFZ3LXIwa0FRc2Q?oc=5",
+        "published": "Tue, 29 Dec 2026 19:44:55 GMT",
+        "category": "採用"
       }
     ],
     "ETH": [
       {
-        "source": "Decrypt",
-        "title_ja": "Bitmine、イーサリアム76週連続買いの終焉後、自社株買いと利回りで対応",
-        "title_en": "Bitmine Leans on Buybacks, Yield as Ethereum Buying Streak Ends After 76 Weeks",
-        "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNVDdNTVh1NExCZS1NdHl6MVVYQWhrU1piRTVYQWxmT3ZFdS0xa0hOSzhTT2tDeEJBWk83TUg2WFpyYnRzVldoMW1sYXpxaUxJQWdCb20wYm56cFQyTnJOTmVzQWpYMDNZRDlURURiZW9ITVBydHhiSWRSdGtESTlRZDFn?oc=5",
-        "published": "Tue, 29 Dec 2026 16:34:37 GMT",
-        "category": "大口"
+        "source": "The Block",
+        "title_ja": "Initiaブロックチェーン、複数エクスプロイトで680万ドル喪失後サンセット、トークンをEthereumに移行",
+        "title_en": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOVl2RnNSMXptV2RTakRIRjV1dlFLajhRaFNVdXV3X3dQQldoMGVBa3dRTHktRlhsbV9mT0t4MWpzbVhJME52VWpTa21JSU4xdVNMU0x2Q3c1UG1hQnVlN003dllybkZpWFdwcEdoWnpJMEpjMVVlNmlLdnQzb21jM2RJdTlDVjEwZENwYWY1b3dPejJUbVpsUHFZdkVYVmtHTUpZRE02and1WmdGZjdrOGVXZ1J5WG5vWTk1Uk1PX1U0QlNZT0pDQi1mQWdYV1JzeUFlZ0Z3NDZ3Zw?oc=5",
+        "published": "Tue, 29 Dec 2026 16:17:58 GMT",
+        "category": "ハッキング"
       }
     ],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "リップル、XRPブロックチェーンの量子セキュリティを新優先事項に、買い時か",
+        "title_ja": "Ripple、XRPブロックチェーンの量子耐性を新たな優先事項に。XRPは買いか",
         "title_en": "Ripple Makes Quantum Security a New Priority for the XRP Blockchain. Is XRP a Buy Now?",
         "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSmh1OWJLWks3T0ZVUzlJWWNQaDNza2YwTGNUSzNMM3A0X3RSamVnOTRUNWF3bGt3LWRNUHY5bnQ0bXRPd3E5YmZTZGRXSEhyRE1ZSXFvX3ZiRGwyLUVwNE03TEFLR0lKajV1VFpWeW5DVW9PWkc3NWdMR20tVkNvc3NmUkYta0VkQ3RrLTVNSFkxb0RpWEpGXzFhUlBwaUlzUml3eDdB?oc=5",
         "published": "Tue, 29 Dec 2026 09:50:02 GMT",
-        "category": "その他"
+        "category": "提携"
       }
     ],
     "SOL": [],
