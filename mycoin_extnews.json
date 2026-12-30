@@ -1,72 +1,63 @@
 {
-  "generated_at": "2026-12-30T05:53:17+00:00",
+  "generated_at": "2026-12-30T13:58:41+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコインのCoinbaseディスカウント、過去最長の連続記録を更新—米国バイヤーの買い戻しか",
-        "title_en": "Bitcoin’s Coinbase Discount Just Hit Its Longest Streak On Record— Are US Buyers Finally Coming Back?",
-        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOby03SWRPdmtUei05Y1JmZFlDUnRVTDFzSGlkcXE1Z0U4am8yOXp3Z216LWFmNGpzSWJKVVVjY2RDcGtsYTd4Z1ZXcDVVUExtZU1LQlFDaUdId3E5ZlM2dV9uZWlScDhZOHBleHFEbW54dS1YaVRvZmpWMG9FQ1JwNXkxX0NHNHFfeE9hZnRtLWNtYzRUd1NvbGN3X2JzYkFW?oc=5",
-        "published": "Wed, 30 Dec 2026 03:47:27 GMT",
-        "category": "大口"
+        "source": "Forbes",
+        "title_ja": "コインベースCEOが急変、暗号資産に厳しい警告を発表 ビットコイン2027年価格ショック懸念",
+        "title_en": "It’s ‘Over’—Coinbase CEO Suddenly Flips, Issues Serious Crypto Warning As Bitcoin Braces For 2027 Price Shock",
+        "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPUTRSSEFmUzEtMlVob1YxUW5SaDBtVm5rdlVZVDk2QlpPQmxsVy0yRVAyWElzckNfUzBSdXhxOGdlM1VWNF9vdEFkU25qWjlEYU9QTDgzMU13eVRuVVJUTGI3LVRJcXFtTndILURMaXlvOGNlQ0ZSTThnMkJPazF5aHAwTm02dkJ2WFg1aWN0OHJJeVFmVS1kY1JWUXBBWHloRUJiOXlOSDA0X2pTOC1jSG45b2Y4dHNWVDB3UVdaU01NeVFrWmxBNmVSeEtnOVhoMTkxckFUOEtfYXhWZ0ZNVExxNGN0NlMtQWU3MGZjeXBTRVk?oc=5",
+        "published": "Wed, 30 Dec 2026 13:19:33 GMT",
+        "category": "発言"
       },
       {
-        "source": "Bloomberg.com",
-        "title_ja": "サトシ・ナカモトは動くのか、8.6兆円の休眠ビットコインに市場注目",
-        "title_en": "サトシ・ナカモトは動くのか、8.6兆円の休眠ビットコインに市場注目",
-        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4xOFFsTUF4WmVtRHVjdC1QbmRVX1pCanY3bmJEME1pWVlGZktIeURZSDFsdExfZ18zUGZUeXRpb3NmLTZYM0pMQTdHY2JFU0hSZU9WRjJJTTF4dUpxV3RrNDh4b2ZLNE1jVEtqdmdOTkpDbTNCUURB?oc=5",
-        "published": "Wed, 30 Dec 2026 03:13:00 GMT",
-        "category": "大口"
+        "source": "CoinDesk",
+        "title_ja": "暗号資産取引所が欧州ユーザーに取引・出金制限を警告 税務期限が迫る",
+        "title_en": "Crypto exchanges warn European users of trading and withdrawal restrictions as tax deadline looms",
+        "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWF95OUo0VkhBQWc5eTFNS3ZwY1BSWFh6NjIzSDZBWUJEeHI4b1ZVRnpya3p6YTlHektqWHY2ZmFoR0tFd0RxVU12Y01QM3NCckhzWFNwamFIS2ZxellhaWhFNkk4YzU1c3A0LWpMUGQybWExNC1iVWQtSmg4b0psMVpsUHVfclphZ3dZa05LSm02eU5obENqdEMtZnI1Y1BfcER3Ym1XWU5odDlyMjAwNHFjdXNxUEZQeHNNRUc4QzNLWDUtd0pRSmNwMHdyTmJrMFE?oc=5",
+        "published": "Wed, 30 Dec 2026 11:55:26 GMT",
+        "category": "規制"
       }
     ],
     "ETH": [
       {
         "source": "CoinDesk",
-        "title_ja": "21シェアーズ、ドージコイン・イーサ・SOLのETFを閉鎖—米国商品の大半を削減",
+        "title_ja": "21シェアーズ、ドージコイン・イーサ・SOL ETFを閉鎖 米国向けラインアップを大幅削減",
         "title_en": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVhqcUJNR1g2RGpwVjJjQ3VTb2U0MzZMS2RwWkxJZkExM1RTcmlSd0FDLWFfdE9LY3FNV3Nla0lIdGczZVRZWGEtc1JOclJxVFNSbU0yYktFS2h6ZHlTOTZIUTA4bF9xaEpjMWwzcmFuTWhBSlRQZUxsbHp1SVhvZkdwRjI1WG94LUJKMXN1WGRiZVZqeTRSVG5rNHFJM2t1blVxYjkwOHhaSl9XWVV4VHZta1U5S1lLeEFYcA?oc=5",
         "published": "Wed, 30 Dec 2026 05:04:37 GMT",
-        "category": "上場廃止"
+        "category": "上場"
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "21シェアーズ、イーサリアム・ソラナ・ドージコインETFを閉鎖—1月の閉鎖数は9件に",
+        "title_ja": "21シェアーズがイーサリアム・ソラナ・ドージコイン ETFを閉鎖へ 1月閉鎖案件は9件に",
         "title_en": "21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVU2andveGg3eUJkcU5vWS16OE1WaFpZRnZEQW52d1BwYjktUm96amtjeThJcTQ2T0RQTURLczRIT0Q4OXlQZG1tOTRmY0Y3M09BbER5TFpfOUtUaldWYnRjaTFGdWVpUndfTkNSalZ1Wkw2Mkxwb180VDQ2LUtCd3JzX04tOVVfTnZuWmJCM2ppZEtmLWVhYUZsT2FyY1VKSFZDLThCNA?oc=5",
         "published": "Tue, 29 Dec 2026 23:48:00 GMT",
-        "category": "上場廃止"
+        "category": "上場"
       }
     ],
     "XRP": [],
-    "SOL": [
-      {
-        "source": "CoinDesk",
-        "title_ja": "21シェアーズ、ドージコイン・イーサ・SOLのETFを閉鎖—米国商品の大半を削減",
-        "title_en": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVhqcUJNR1g2RGpwVjJjQ3VTb2U0MzZMS2RwWkxJZkExM1RTcmlSd0FDLWFfdE9LY3FNV3Nla0lIdGczZVRZWGEtc1JOclJxVFNSbU0yYktFS2h6ZHlTOTZIUTA4bF9xaEpjMWwzcmFuTWhBSlRQZUxsbHp1SVhvZkdwRjI1WG94LUJKMXN1WGRiZVZqeTRSVG5rNHFJM2t1blVxYjkwOHhaSl9XWVV4VHZta1U5S1lLeEFYcA?oc=5",
-        "published": "Wed, 30 Dec 2026 05:04:37 GMT",
-        "category": "上場廃止"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "21シェアーズ、イーサリアム・ソラナ・ドージコインETFを閉鎖—1月の閉鎖数は9件に",
-        "title_en": "21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVU2andveGg3eUJkcU5vWS16OE1WaFpZRnZEQW52d1BwYjktUm96amtjeThJcTQ2T0RQTURLczRIT0Q4OXlQZG1tOTRmY0Y3M09BbER5TFpfOUtUaldWYnRjaTFGdWVpUndfTkNSalZ1Wkw2Mkxwb180VDQ2LUtCd3JzX04tOVVfTnZuWmJCM2ppZEtmLWVhYUZsT2FyY1VKSFZDLThCNA?oc=5",
-        "published": "Tue, 29 Dec 2026 23:48:00 GMT",
-        "category": "上場廃止"
-      }
-    ],
+    "SOL": [],
     "ADA": [],
     "DOGE": [
       {
+        "source": "CoinDesk",
+        "title_ja": "21シェアーズ、ドージコイン・イーサ・SOLのETFを閉鎖 米国向け商品の大半を削減",
+        "title_en": "21シェアーズ、ドージコイン・イーサ・SOLのETFを閉鎖 米国向け商品の大半を削減",
+        "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNQ0xiZVpaWFR6VGFVbExaeXhLV054TGVDMExRcWpDRDlFZWhXcWZHNmgwd2VfSElZWDBCQzFIRE1tX1BGeGxtYjY3aEdKLVlkYWYtWDJyNm5fYjNEbjAwNnJmUzlsaUg3UzB2bnl0LXo5U0JmZ3RfeGk0VXlHQ3d4RHdFNmRQcDFPR3JvTFJtbXd2cWhWaDlOR0tkZmdxSjJEdUtqV3ZpbHZvZ3hxNmRPUkJ4Q1BGbTlQM1JLZDJnRTU?oc=5",
+        "published": "Wed, 30 Dec 2026 05:04:37 GMT",
+        "category": "上場"
+      },
+      {
         "source": "Yahoo Finance",
-        "title_ja": "21シェアーズ、イーサリアム・ソラナ・ドージコインETFを閉鎖—1月の閉鎖数は9件に",
+        "title_ja": "21シェアーズがイーサリアム・ソラナ・ドージコイン ETFを閉鎖へ 1月閉鎖案件は9件に",
         "title_en": "21shares to Close Ethereum, Solana and Dogecoin ETFs, Bringing January Closures to Nine",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeVU2andveGg3eUJkcU5vWS16OE1WaFpZRnZEQW52d1BwYjktUm96amtjeThJcTQ2T0RQTURLczRIT0Q4OXlQZG1tOTRmY0Y3M09BbER5TFpfOUtUaldWYnRjaTFGdWVpUndfTkNSalZ1Wkw2Mkxwb180VDQ2LUtCd3JzX04tOVVfTnZuWmJCM2ppZEtmLWVhYUZsT2FyY1VKSFZDLThCNA?oc=5",
         "published": "Tue, 29 Dec 2026 23:48:00 GMT",
-        "category": "上場廃止"
+        "category": "上場"
       }
     ],
     "SUI": [],
