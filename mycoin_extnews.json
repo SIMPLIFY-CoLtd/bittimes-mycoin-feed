@@ -1,66 +1,65 @@
 {
-  "generated_at": "2026-12-31T14:13:59+00:00",
+  "generated_at": "2026-12-31T21:16:46+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコイン45%下落でエリック・トランプが9.7億ドルの損失、仮想通貨ポートフォリオが大打撃",
-        "title_en": "Eric Trump lost $970M as Bitcoin crashed 45% — and portfolios heavy on crypto faced the same brutal wipeout",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVk04RmtiQXp5amJiTHZRLWJuT0dDc2VCcE9tUFZ4RGJ3Z3BTd2JjbG5YOFRZajdDT0hqaXAwTlBSdWMxa0xJRnZwbzBhN3RDeC1Tcjlaa3l3OWEzUGtaREs3bnZwdEFZS05jZks2MUk5d0xVcnp0Y0hWMlJOaTZtS2xEdGZZX0hpamw1dnlZMUlWaWhjaUR2Qw?oc=5",
-        "published": "Thu, 31 Dec 2026 14:00:00 GMT",
-        "category": "その他"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン急伸、5万1000ドル突破 ZECとDASHに脚光",
+        "title_en": "ビットコイン急伸、5万1000ドル突破 ZECとDASHに脚光",
+        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDRWWWZzY0Uwa3V0UVdiRkFPNlFVMTJsc0l0M3U2cWctOFdPMGI4UWxqeGlpQ2tKZnpneEF0b2JnUUhsZWFSbG9LUjNwTkhheTZJRmdqSjhlVjN1TTN1NlRadjcyQzVxNDJDa1lRX1NIRHk0OEdHMERjNTE0MmRsZjl6d0p4QXppN0dkRWtGRDNiLW1tUjZQQnBQU2NRall3THQtNzhPUTZsWUYz?oc=5",
+        "published": "Thu, 31 Dec 2026 16:52:06 GMT",
+        "category": "マクロ"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコイン5万1000ドルを突破、ショートスクイーズで価格上昇",
-        "title_en": "Bitcoin Briefly Tops $51,000 as Short Sellers Get Squeezed, Zcash and Dash Rally",
-        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQ3VDRmxiTGpkSmZQVjlhU1E5T1J4T2hrZGZna080bV83bEhjT2FfZEtsRDNlMEVpYmV6SU5xWHhHQXo5VGhmWENKWWRVYWI5cnFsRnFQWjJLcHhIU2sxMC1vVHRqT0d4TmQ4WW1FcGpjOHRiQk45YlRQM0xvSWFPTFNDSld4ZWhjdjRRbnprT3NSNk9uNkxn?oc=5",
-        "published": "Thu, 31 Dec 2026 13:43:00 GMT",
-        "category": "その他"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン5万1000ドル上回る、ZECとDASHが注目集める",
+        "title_en": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5",
+        "published": "Thu, 31 Dec 2026 16:13:58 GMT",
+        "category": "マクロ"
       }
     ],
     "ETH": [
       {
+        "source": "Yahoo Finance",
+        "title_ja": "イーサリアム研究者：5億ドルの仮想通貨プライバシープールが危機にさらされる可能性を警告",
+        "title_en": "Ethereum Researcher Warns $500M in Crypto Privacy Pools Could Be at Risk",
+        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbC1NRUlaa05OWVFNNC1GakNBNkh0Q1Vna3hpQWFEZDFTV1RqUmNTTEc3V1N2VU1aYlU0YmprWkRCYjk4Y0xOMjZuYmt6bkNLTlpGZndQbTV2cXJvSXRkdWZVWHJFa25ZWGpCQXBkNUVJX3NvTHJzb1Q3VjU2cE5Ec3ZTd3B4RG9WZWUzTWpEbEJWeG5GTWdEbHdvX3dfaURNNDBQWg?oc=5",
+        "published": "Thu, 31 Dec 2026 19:08:00 GMT",
+        "category": "その他"
+      },
+      {
         "source": "The Block",
-        "title_ja": "ヴィタリック・ブテリン、イーサリアムの耐量子計算ウォレット移行計画を詳述",
+        "title_ja": "ヴィタリック・ブテリン、イーサリアムの量子耐性ウォレットへの移行計画を詳述",
         "title_en": "'All done behind the scenes': Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
         "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdjYzZDlLX0RyWFN4THZGOEJmUHJJcXhSQ1BCZHZNOVVLd3U1WC0za2pJT25Ha1JicmI2UkJYOE5VeU1ZRXJ2b0hUdDY2VVZZODVPQTNncnRUOXR6OWlWdzJPaE93LVlFQ0dNTmhJVE9mUjk0bE9Zc0I4dThmY3BQZVR5aXJkZVFqMjdaVEl3RVlsaTV2X2t0MkJ0RUE1TUU3bEJNN3ZfME1MTElZdkpBRmlRYlNFM3lpeEdLZi16c1AtRU42R1J5RTdwNUhoa3JHQ3pqNHZHRGhGT1FLVTVhbmJ5NzIyUHRWa3hhUzJn?oc=5",
         "published": "Wed, 30 Dec 2026 22:00:42 GMT",
-        "category": "採用"
+        "category": "発言"
       }
     ],
-    "XRP": [],
-    "SOL": [
+    "XRP": [
       {
-        "source": "CoinDesk",
-        "title_ja": "コインベース、ソラナ入金処理の不具合が原因で自社資金8750万ドルが不正流出",
-        "title_en": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZWUlctbTdpT2lkSkVfTllLV01XbXRib09md1J4czlxd3RXaWhQLXhCaGh6QU5DTUdXVjY0WkNBMV9naDBYYllyY2tWNDJVTUtTaEhlc24yeHlqbXkyNnFCSVBYeEFsdXhReUtCNnBpQUM5b0wxR1BfSjdMUE52WF81ODlyTFNNWEwzSVJ5cGVIT05RSXRITWFjYkNySTJEcnFudEtzZ3hzOFBFbUIxY0d4VVNfZE5zU1B5Sk90T1IyUQ?oc=5",
-        "published": "Wed, 30 Dec 2026 15:11:40 GMT",
-        "category": "ハッキング"
+        "source": "Yahoo Finance",
+        "title_ja": "米国の新ステーブルコイン規制がXRPのリップル決済での役割を変える可能性",
+        "title_en": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2xWRFg5WU54cl9yZ0V3R0lyYUpxVFFKam85NFNLLVQ5ZkQyVnlRc3F3RkJQRDMzUUNCQVZfalVWazdFN1dLS3EzcnllV3FCdGxuUnVOYVNrVU00RlN3U2s1RmlwT0Q0d0xrRThvYzZmZFNMMjZNcnI3U3hqd05lNlNldG80dmlUMkdXT2xrOUZ0d0ZYam81NUE5ZHpQZw?oc=5",
+        "published": "Thu, 31 Dec 2026 18:16:58 GMT",
+        "category": "規制"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "コインベース、自社資金8750万ドルが不正流出 ソラナの入金処理の不具合が原因と説明",
-        "title_en": "コインベース、自社資金8750万ドルが不正流出 ソラナの入金処理の不具合が原因と説明",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRnUtRF9JMEllOFBRWEZiNzRzZ013Q1R5eDFiUjVsTWR4U251eFNDZnZ2NUhsdzVLYW1xbU1XZjZfdnFGYkxfZkRlSmNqRHpWeG5nM3pLYU5SeUN0YU9wdmpVVFFsVEctRTJTMHczV0xUeXBiMjhiQzBtdm5Ha0x5SG92OEJ0ZGNQeUVBZEx5d0lfamgxajVUcDhERVNTaUVtenRZSUZxN3BseGhhSkJwa25Mck5BYzVtMG4tdnU4ZUVQSmtCNkE?oc=5",
-        "published": "Wed, 30 Dec 2026 15:11:40 GMT",
-        "category": "ハッキング"
+        "source": "Yahoo Finance",
+        "title_ja": "リップルの銀行ライセンス取得がXRPに連邦準備制度へのアクセスをもたらす可能性",
+        "title_en": "Could Ripple’s Banking License Give XRP Access to the Federal Reserve?",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON25YaGtnVWs5eWIzai1zV2RRX1BXeXBkWm9iVm12YXo0Ykx2Yy1OSVBDV0VMOUhLLUZVRFVmZWszTDZWenJnT2hjYnA0REtZNXViVmp5TTAtcFFxZW9jcENwOTAyOWhOYnZCZ1R1QTZJbmZlX3kxRGI3ckY2el9SM2w5SnNWaDA4YmhlMTNiaXp4VjR0ZEhSNFNoUkdEdw?oc=5",
+        "published": "Thu, 31 Dec 2026 16:42:39 GMT",
+        "category": "承認"
       }
     ],
+    "SOL": [],
     "ADA": [],
-    "DOGE": [
-      {
-        "source": "Decrypt",
-        "title_ja": "21Shares、ドージコイン、イーサリアム、ソラナのETFを運用終了",
-        "title_en": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-        "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5wRW9iX3RnLXJjNjBSU0U1M2p2eVhtX0tTMHBGSEVabVY1ZG4zS25uVUV3d3duYzZlemNBY2pIU2YwU252c0E4M29jNjc4b1pBbUVRSmZ6c0l1U05HTl9XZkwwQkRxU3o5X3VkRVp6OUZfem5wLTIwbGJ5VEo?oc=5",
-        "published": "Wed, 30 Dec 2026 17:01:02 GMT",
-        "category": "上場"
-      }
-    ],
+    "DOGE": [],
     "SUI": [],
     "LINK": [],
     "SHIB": [],
