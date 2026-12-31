@@ -1,44 +1,44 @@
 {
-  "generated_at": "2026-12-30T21:10:10+00:00",
+  "generated_at": "2026-12-31T05:55:26+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "コインベース幹部の調査、サトシのビットコイン保有額を10億ドル上方修正",
-        "title_en": "New Research by Coinbase Exec Adds $1B to Estimated Satoshi Bitcoin Stash",
-        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSWpKQVpiVXh3SDFMLW1SdmNycXVkRG05ZEFGelVtaXNQSkhqRFp3dkJWa050dU9wZngxc3VRS2stTEMzLWI0QmpOcG1XTm9obVhERHNtQWtOT3EtMTNQWUdsdTdUSVZBbzJZbTlpam55Q0dkd25FYTV6Z3ZacmNhUG5ac0VmM3FKRDhTMUVXbDdMRTZFOHdoRXpWYw?oc=5",
-        "published": "Wed, 30 Dec 2026 16:18:00 GMT",
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン5万1000ドル上回る、ZECとDASHが注目集める",
+        "title_en": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5",
+        "published": "Thu, 31 Dec 2026 04:39:00 GMT",
         "category": "その他"
+      },
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン26日ぶり高値、量子耐性巡り開発者が合意",
+        "title_en": "Bitcoin Climbs To 26-Day High As Developers Draw The Line On Quantum Security",
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNM1dsVjZOZHUtNzFhalZUdTM2UTBPaVhBSDBzbXpYaWYzeGdWZWdFSEw2WFJidFN5TGdyUU9tSi1DdmF6UDh6d0JaTEg0T2xIbnY2V19fUTU2X01oVzAyakRlZmFFdk1ieGo3ZWhVQVpTVHdyZFFoTVFSeXF5b1lSVGhNNHZsZ19IWHpSVTJ2R1pSb1ZDLXc?oc=5",
+        "published": "Thu, 31 Dec 2026 03:17:00 GMT",
+        "category": "発言"
       }
     ],
     "ETH": [
       {
-        "source": "CoinDesk",
-        "title_ja": "21Shares、ドージコイン・イーサ・SOL ETFを閉鎖、米国商品ラインの大部分削減",
-        "title_en": "21Shares shuts dogecoin, ether and SOL ETFs as it cuts most of its U.S. lineup",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbVhqcUJNR1g2RGpwVjJjQ3VTb2U0MzZMS2RwWkxJZkExM1RTcmlSd0FDLWFfdE9LY3FNV3Nla0lIdGczZVRZWGEtc1JOclJxVFNSbU0yYktFS2h6ZHlTOTZIUTA4bF9xaEpjMWwzcmFuTWhBSlRQZUxsbHp1SVhvZkdwRjI1WG94LUJKMXN1WGRiZVZqeTRSVG5rNHFJM2t1blVxYjkwOHhaSl9XWVV4VHZta1U5S1lLeEFYcA?oc=5",
-        "published": "Wed, 30 Dec 2026 05:04:37 GMT",
-        "category": "上場"
+        "source": "The Block",
+        "title_ja": "ヴィタリック・ブテリン、イーサリアムの量子耐性ウォレット移行計画の詳細を説明",
+        "title_en": "'All done behind the scenes': Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
+        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdjYzZDlLX0RyWFN4THZGOEJmUHJJcXhSQ1BCZHZNOVVLd3U1WC0za2pJT25Ha1JicmI2UkJYOE5VeU1ZRXJ2b0hUdDY2VVZZODVPQTNncnRUOXR6OWlWdzJPaE93LVlFQ0dNTmhJVE9mUjk0bE9Zc0I4dThmY3BQZVR5aXJkZVFqMjdaVEl3RVlsaTV2X2t0MkJ0RUE1TUU3bEJNN3ZfME1MTElZdkpBRmlRYlNFM3lpeEdLZi16c1AtRU42R1J5RTdwNUhoa3JHQ3pqNHZHRGhGT1FLVTVhbmJ5NzIyUHRWa3hhUzJn?oc=5",
+        "published": "Wed, 30 Dec 2026 22:00:42 GMT",
+        "category": "発言"
       }
     ],
     "XRP": [],
     "SOL": [
       {
-        "source": "CoinDesk",
-        "title_ja": "コインベース、ソラナの入金処理の不具合が8750万ドルのハック原因と説明",
-        "title_en": "Coinbase says Solana deposit bug behind $87.5 million hack of corporate funds",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeUZWUlctbTdpT2lkSkVfTllLV01XbXRib09md1J4czlxd3RXaWhQLXhCaGh6QU5DTUdXVjY0WkNBMV9naDBYYllyY2tWNDJVTUtTaEhlc24yeHlqbXkyNnFCSVBYeEFsdXhReUtCNnBpQUM5b0wxR1BfSjdMUE52WF81ODlyTFNNWEwzSVJ5cGVIT05RSXRITWFjYkNySTJEcnFudEtzZ3hzOFBFbUIxY0d4VVNfZE5zU1B5Sk90T1IyUQ?oc=5",
-        "published": "Wed, 30 Dec 2026 15:11:40 GMT",
-        "category": "ハッキング"
-      },
-      {
-        "source": "CoinDesk",
-        "title_ja": "コインベース、自社資金8750万ドルが不正流出 ソラナの入金処理の不具合が原因と説明",
-        "title_en": "コインベース、自社資金8750万ドルが不正流出 ソラナの入金処理の不具合が原因と説明",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQRnUtRF9JMEllOFBRWEZiNzRzZ013Q1R5eDFiUjVsTWR4U251eFNDZnZ2NUhsdzVLYW1xbU1XZjZfdnFGYkxfZkRlSmNqRHpWeG5nM3pLYU5SeUN0YU9wdmpVVFFsVEctRTJTMHczV0xUeXBiMjhiQzBtdm5Ha0x5SG92OEJ0ZGNQeUVBZEx5d0lfamgxajVUcDhERVNTaUVtenRZSUZxN3BseGhhSkJwa25Mck5BYzVtMG4tdnU4ZUVQSmtCNkE?oc=5",
-        "published": "Wed, 30 Dec 2026 15:11:40 GMT",
+        "source": "Yahoo Finance",
+        "title_ja": "ソラナ融資企業Saveが閉鎖、セキュリティ対応能力に限界と説明",
+        "title_en": "Solana Lender Save Is Closing, Saying a Team Its Size ‘Can’t Keep Up’ on Security",
+        "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLTA2ZmhCVnlhMXhCeFBIZ2NNWFZ5aUZoUE5RWTIxbnFmQW5SVzdFT043Z29iSFZRNjYyeXRMX3dtTktaZnVHLWg2Q3MwdkhMdkpreDBBbUREaE01VkpmZHVjTVNNMlhmb3NmOUpScGh1WEdXQXYyYllMM2tId2Qxc2N6a3FFM1JXb3hDYkhnMlBvVGc3bGQyYkJ0dWoyLWs?oc=5",
+        "published": "Wed, 30 Dec 2026 10:40:59 GMT",
         "category": "ハッキング"
       }
     ],
