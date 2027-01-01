@@ -1,51 +1,43 @@
 {
-  "generated_at": "2027-01-01T17:14:40+00:00",
+  "generated_at": "2027-01-01T23:26:57+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "CoinDesk",
-        "title_ja": "米上院銀行委員会が暗号資産規制の重要な関門に、業界が対峙する議員たち",
-        "title_en": "米上院銀行委が再び暗号資産規制の関門となれば 業界が向き合う議員たち",
-        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNUsyR01WY3ljalJ3bmZYVkhlMTdQNFBSd2xpbUpkVEh0YVBlZU5GLW1HYVFpdWc4cmVEMEFMaGFOUkJLTHhEVGowM0xoSG1VTzdLQ2VRMjd1TlVXbXlrajdJWUlhc0s4WnF4RTh6a3BlY1VRdzV0VjJQdmZKQXI5T0NZRFNZbXpTYW53MnJ1V3lVY1VLZ0x4TWxOWkZQdHd3ZGE4SUxVX3lCMnZvV3R5bzV4QTJRWkZYU2NIQl8zTFpvUERCeEZicWMwMzJKUQ?oc=5",
-        "published": "Fri, 01 Jan 2027 16:13:16 GMT",
-        "category": "規制"
+        "source": "Yahoo Finance",
+        "title_ja": "ビットコイン2027年開始時に5万ドル下回る、ETFは年間記録的な72.9億ドルの流出",
+        "title_en": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM01VNzRza2tnMXh4Q2lCQlliaUlLUkN4SlFvb3FUeUdSUkhIRndMemxpQmNuWmhZbzdKUVdKVlgzSVJhbE5WNEc3Y19tSG9pd010MGNpeWV5NENob2JXYTJUTzJWT1lvbTJoNVpINzlqX2lua2lydHF2c293Wlo0eHB2ZkhPTXdsNHFaek5uU3NmRXFMYV9nOWxR?oc=5",
+        "published": "Fri, 01 Jan 2027 18:33:00 GMT",
+        "category": "その他"
       },
       {
-        "source": "Yahoo Finance",
-        "title_ja": "マイケル・セイラー「ビットコイン買い場で常に購入」、MSTRは2026年に58%下落",
-        "title_en": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGVfdEJwSldxVThKTjVBeEtZZldwclFCczNmVlB5cmtOM2hpTVZ1RkN6ekVYekVNbk5hWUFqZkNXME0xc0hjaG5hS0szdnhpY2pBYS1aUTRxM3hUSnZkeFd3bmUwX2NQOFNaNkU3NTIxbVd6OEEtVXFaVVhiUnktWVNWamFCOTFTeFRwNnVjdzd5M0RUMXJ4eg?oc=5",
-        "published": "Fri, 01 Jan 2027 15:09:18 GMT",
+        "source": "Decrypt",
+        "title_ja": "サトシ時代のウォレットが起動し続ける、2026年に誰がビットコインを移動させたか",
+        "title_en": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
+        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRENxdkpDUWRZTVF4UEZGSUtJb1RQM0IwV3Z1a2VVR3JjTmc4d1JhaWJ5VzZrZ1BNTjMzemc0aUVrYlBkOWFSUW1TLURqS20xcHVNRUhSc3pzQTMzeWZVeTNLTEIzeGxnVV9MTUdNcENKMTNUSHdFb2pkY0wxZ1g4V2YzVGY?oc=5",
+        "published": "Fri, 01 Jan 2027 18:01:03 GMT",
         "category": "大口"
       }
     ],
     "ETH": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "イーサリアムが2026年に46%下落、クジラが底値拾いを開始",
+        "title_ja": "イーサリアムは2026年に46%下落、クジラが下げた状況で買いに入る",
         "title_en": "Ethereum Lost 46% in 2026. Whales Are Now Buying the Wreckage",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjh3eVhhMlc4X2pYdUpfbXVwbTZZczRuRktOVGpmeFA4ZVBya1JncS1SRzhnbmNMZmM5TG8xaWxwQlVHLVBjU2E2TVVOWXgwSEtZQXBmU19xd0ZUUXExMDdQZHpCYUUwWERqOU56XzZFV0hDc1duZk1nY1VwU3gtVkxzZ09YNDRLbmIyT1IxSGVwclh2Q0wwNQ?oc=5",
         "published": "Fri, 01 Jan 2027 08:15:24 GMT",
         "category": "大口"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "イーサリアム研究者、5億ドルの暗号プライバシープール危機を警告",
-        "title_en": "Ethereum Researcher Warns $500M in Crypto Privacy Pools Could Be at Risk",
-        "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbC1NRUlaa05OWVFNNC1GakNBNkh0Q1Vna3hpQWFEZDFTV1RqUmNTTEc3V1N2VU1aYlU0YmprWkRCYjk4Y0xOMjZuYmt6bkNLTlpGZndQbTV2cXJvSXRkdWZVWHJFa25ZWGpCQXBkNUVJX3NvTHJzb1Q3VjU2cE5Ec3ZTd3B4RG9WZWUzTWpEbEJWeG5GTWdEbHdvX3dfaURNNDBQWg?oc=5",
-        "published": "Thu, 31 Dec 2026 19:08:00 GMT",
-        "category": "ハッキング"
       }
     ],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "米新ステーブルコイン規制はXRPのリップル決済での役割を変えるか",
-        "title_en": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2xWRFg5WU54cl9yZ0V3R0lyYUpxVFFKam85NFNLLVQ5ZkQyVnlRc3F3RkJQRDMzUUNCQVZfalVWazdFN1dLS3EzcnllV3FCdGxuUnVOYVNrVU00RlN3U2s1RmlwT0Q0d0xrRThvYzZmZFNMMjZNcnI3U3hqd05lNlNldG80dmlUMkdXT2xrOUZ0d0ZYam81NUE5ZHpQZw?oc=5",
-        "published": "Thu, 31 Dec 2026 18:16:58 GMT",
+        "title_ja": "XRP 2027年予測：米国の暗号資産規制停滞でボックス相場へ",
+        "title_en": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls",
+        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGplZFllN1lVSWJHMjVNMUQ2WVpqU0EySUZJdkpqUWJxWEhVMEk4eUJiUmMtTU1UMk1XNEFHUERkQ0pCNUlJdllzNXRxV2JBOWFWS1hWLWdBX3lFbElUbXlBRWdOTHEyeHZrQUxzOERCMzdncXJDN00xNDZ0Qy16SkMwQTJvRUNoa3hadDZaREp2ODVsbHl6SU9tVDc?oc=5",
+        "published": "Fri, 01 Jan 2027 16:09:23 GMT",
         "category": "規制"
       }
     ],
