@@ -1,51 +1,51 @@
 {
-  "generated_at": "2027-01-01T06:21:09+00:00",
+  "generated_at": "2027-01-01T17:14:40+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
         "source": "CoinDesk",
-        "title_ja": "「大みそか相場の大混乱」：債券市場急落でビットコインに打撃 トランプ氏が銅関税を承認、イラン攻撃を検討",
-        "title_en": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5",
-        "published": "Thu, 31 Dec 2026 21:40:32 GMT",
-        "category": "マクロ"
+        "title_ja": "米上院銀行委員会が暗号資産規制の重要な関門に、業界が対峙する議員たち",
+        "title_en": "米上院銀行委が再び暗号資産規制の関門となれば 業界が向き合う議員たち",
+        "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNNUsyR01WY3ljalJ3bmZYVkhlMTdQNFBSd2xpbUpkVEh0YVBlZU5GLW1HYVFpdWc4cmVEMEFMaGFOUkJLTHhEVGowM0xoSG1VTzdLQ2VRMjd1TlVXbXlrajdJWUlhc0s4WnF4RTh6a3BlY1VRdzV0VjJQdmZKQXI5T0NZRFNZbXpTYW53MnJ1V3lVY1VLZ0x4TWxOWkZQdHd3ZGE4SUxVX3lCMnZvV3R5bzV4QTJRWkZYU2NIQl8zTFpvUERCeEZicWMwMzJKUQ?oc=5",
+        "published": "Fri, 01 Jan 2027 16:13:16 GMT",
+        "category": "規制"
       },
       {
-        "source": "CoinDesk",
-        "title_ja": "「大みそかの惨劇」：債券相場急落でビットコインに打撃 トランプ氏は銅関税を承認、イラン攻撃を検討",
-        "title_en": "「大みそかの惨劇」：債券相場急落でビットコインに打撃 トランプ氏は銅関税を承認、イラン攻撃を検討",
-        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWxpempIcGw2R2xZQ0RfMXktckdDc0tueVYtcUx1SjhnWEhDSkVQMzU3OHA5enp0NlR5Y0IxMHh5NG51LWpQa05FOTV5MjNvd3FIWGU2cUd0aHN4ODVuem9oRHpDN2RYN2pBZjE2SzloYXlTNFQ0WXNVV1ltRWhlZWl2Rzd4c0hMM2s5NnZlMzMyLWhfMHlaQ2l5b0YxcG1fczQtT2U4bzNRV1BjM2VrQnVoY3puWjhWRkk0N01JbUFOWW4tUjYzMmh1bm1leXJkQ05tUXJNeXMxU19XTl9IRENlUEU1NkVBMkE?oc=5",
-        "published": "Thu, 31 Dec 2026 21:40:32 GMT",
-        "category": "マクロ"
+        "source": "Yahoo Finance",
+        "title_ja": "マイケル・セイラー「ビットコイン買い場で常に購入」、MSTRは2026年に58%下落",
+        "title_en": "‘I Buy Bitcoin on Every Floor,’ Says Michael Saylor. Strategy Stock Plunged 58% in 2026 as Bitcoin’s Slide Weighed on MSTR",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQSGVfdEJwSldxVThKTjVBeEtZZldwclFCczNmVlB5cmtOM2hpTVZ1RkN6ekVYekVNbk5hWUFqZkNXME0xc0hjaG5hS0szdnhpY2pBYS1aUTRxM3hUSnZkeFd3bmUwX2NQOFNaNkU3NTIxbVd6OEEtVXFaVVhiUnktWVNWamFCOTFTeFRwNnVjdzd5M0RUMXJ4eg?oc=5",
+        "published": "Fri, 01 Jan 2027 15:09:18 GMT",
+        "category": "大口"
       }
     ],
     "ETH": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "イーサリアム研究者が警告、5億ドル相当の暗号資産プライバシープールがリスク下にある",
+        "title_ja": "イーサリアムが2026年に46%下落、クジラが底値拾いを開始",
+        "title_en": "Ethereum Lost 46% in 2026. Whales Are Now Buying the Wreckage",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjh3eVhhMlc4X2pYdUpfbXVwbTZZczRuRktOVGpmeFA4ZVBya1JncS1SRzhnbmNMZmM5TG8xaWxwQlVHLVBjU2E2TVVOWXgwSEtZQXBmU19xd0ZUUXExMDdQZHpCYUUwWERqOU56XzZFV0hDc1duZk1nY1VwU3gtVkxzZ09YNDRLbmIyT1IxSGVwclh2Q0wwNQ?oc=5",
+        "published": "Fri, 01 Jan 2027 08:15:24 GMT",
+        "category": "大口"
+      },
+      {
+        "source": "Yahoo Finance",
+        "title_ja": "イーサリアム研究者、5億ドルの暗号プライバシープール危機を警告",
         "title_en": "Ethereum Researcher Warns $500M in Crypto Privacy Pools Could Be at Risk",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbC1NRUlaa05OWVFNNC1GakNBNkh0Q1Vna3hpQWFEZDFTV1RqUmNTTEc3V1N2VU1aYlU0YmprWkRCYjk4Y0xOMjZuYmt6bkNLTlpGZndQbTV2cXJvSXRkdWZVWHJFa25ZWGpCQXBkNUVJX3NvTHJzb1Q3VjU2cE5Ec3ZTd3B4RG9WZWUzTWpEbEJWeG5GTWdEbHdvX3dfaURNNDBQWg?oc=5",
         "published": "Thu, 31 Dec 2026 19:08:00 GMT",
-        "category": "その他"
+        "category": "ハッキング"
       }
     ],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "米国の新しいステーブルコイン規則がリップルの決済における役割を変える可能性か",
+        "title_ja": "米新ステーブルコイン規制はXRPのリップル決済での役割を変えるか",
         "title_en": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2xWRFg5WU54cl9yZ0V3R0lyYUpxVFFKam85NFNLLVQ5ZkQyVnlRc3F3RkJQRDMzUUNCQVZfalVWazdFN1dLS3EzcnllV3FCdGxuUnVOYVNrVU00RlN3U2s1RmlwT0Q0d0xrRThvYzZmZFNMMjZNcnI3U3hqd05lNlNldG80dmlUMkdXT2xrOUZ0d0ZYam81NUE5ZHpQZw?oc=5",
         "published": "Thu, 31 Dec 2026 18:16:58 GMT",
-        "category": "規制"
-      },
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "リップルの銀行ライセンスがXRPに連邦準備制度へのアクセスをもたらす可能性か",
-        "title_en": "Could Ripple’s Banking License Give XRP Access to the Federal Reserve?",
-        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON25YaGtnVWs5eWIzai1zV2RRX1BXeXBkWm9iVm12YXo0Ykx2Yy1OSVBDV0VMOUhLLUZVRFVmZWszTDZWenJnT2hjYnA0REtZNXViVmp5TTAtcFFxZW9jcENwOTAyOWhOYnZCZ1R1QTZJbmZlX3kxRGI3ckY2el9SM2w5SnNWaDA4YmhlMTNiaXp4VjR0ZEhSNFNoUkdEdw?oc=5",
-        "published": "Thu, 31 Dec 2026 16:42:39 GMT",
         "category": "規制"
       }
     ],
