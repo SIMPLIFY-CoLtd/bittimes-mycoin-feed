@@ -1,48 +1,40 @@
 {
-  "generated_at": "2026-12-31T21:16:46+00:00",
+  "generated_at": "2027-01-01T06:21:09+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
         "source": "CoinDesk",
-        "title_ja": "ビットコイン急伸、5万1000ドル突破 ZECとDASHに脚光",
-        "title_en": "ビットコイン急伸、5万1000ドル突破 ZECとDASHに脚光",
-        "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeDRWWWZzY0Uwa3V0UVdiRkFPNlFVMTJsc0l0M3U2cWctOFdPMGI4UWxqeGlpQ2tKZnpneEF0b2JnUUhsZWFSbG9LUjNwTkhheTZJRmdqSjhlVjN1TTN1NlRadjcyQzVxNDJDa1lRX1NIRHk0OEdHMERjNTE0MmRsZjl6d0p4QXppN0dkRWtGRDNiLW1tUjZQQnBQU2NRall3THQtNzhPUTZsWUYz?oc=5",
-        "published": "Thu, 31 Dec 2026 16:52:06 GMT",
+        "title_ja": "「大みそか相場の大混乱」：債券市場急落でビットコインに打撃 トランプ氏が銅関税を承認、イラン攻撃を検討",
+        "title_en": "'NYE day massacre': Bond market melts down, hitting bitcoin, as Trump approves copper tariffs, mulls Iran strikes",
+        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPZUJKTk9wczBDM2c2Q1hZWlF3VDBiOElaOVR0NEVwUGlkaGcyWVVpQzR2ZFVSUnVzeHJlMk5xNzFFUzdYTDcwTElFRENXNkVDa3RlT3M0aldZNGR6bGtkRHBnNjd0V05pWEt2YU9iMG1nYUFzV2RPR3VlRkIyNExEVHU5elVTZmR3cEZmdHY2NFZIcmdlQWFoWFV6YVlYazAwTUVIeE8tXzhGUGF2RTlTbWwwT2xjRzBrQWpJYWQzczJsNHAyUGo3RXFqLTZFeFNybDZsWUZlYXRzOXBLa0tWaVNZRWREZw?oc=5",
+        "published": "Thu, 31 Dec 2026 21:40:32 GMT",
         "category": "マクロ"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "ビットコイン5万1000ドル上回る、ZECとDASHが注目集める",
-        "title_en": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
-        "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYjczMkxDZnNkVUlfdGVsMF8zUFpqb3hyMGN6UFJHTjA4X0ZVMW91QXhhSl9sZnB4LXh4NFRCRFdGOHY4YVluZzV2RkRWMlQxNllQVVFuRk1Rd2lRYW15dHl4cjdqeEVEV052bEs0RVQtcFhqaHhudHpNdmpvYUtWWi1VUjJzUXBRZnhYc1gxQWV2VnRjTWFsdl9PeGxEcDB3TDV3R3JyLWI?oc=5",
-        "published": "Thu, 31 Dec 2026 16:13:58 GMT",
+        "title_ja": "「大みそかの惨劇」：債券相場急落でビットコインに打撃 トランプ氏は銅関税を承認、イラン攻撃を検討",
+        "title_en": "「大みそかの惨劇」：債券相場急落でビットコインに打撃 トランプ氏は銅関税を承認、イラン攻撃を検討",
+        "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOeWxpempIcGw2R2xZQ0RfMXktckdDc0tueVYtcUx1SjhnWEhDSkVQMzU3OHA5enp0NlR5Y0IxMHh5NG51LWpQa05FOTV5MjNvd3FIWGU2cUd0aHN4ODVuem9oRHpDN2RYN2pBZjE2SzloYXlTNFQ0WXNVV1ltRWhlZWl2Rzd4c0hMM2s5NnZlMzMyLWhfMHlaQ2l5b0YxcG1fczQtT2U4bzNRV1BjM2VrQnVoY3puWjhWRkk0N01JbUFOWW4tUjYzMmh1bm1leXJkQ05tUXJNeXMxU19XTl9IRENlUEU1NkVBMkE?oc=5",
+        "published": "Thu, 31 Dec 2026 21:40:32 GMT",
         "category": "マクロ"
       }
     ],
     "ETH": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "イーサリアム研究者：5億ドルの仮想通貨プライバシープールが危機にさらされる可能性を警告",
+        "title_ja": "イーサリアム研究者が警告、5億ドル相当の暗号資産プライバシープールがリスク下にある",
         "title_en": "Ethereum Researcher Warns $500M in Crypto Privacy Pools Could Be at Risk",
         "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbC1NRUlaa05OWVFNNC1GakNBNkh0Q1Vna3hpQWFEZDFTV1RqUmNTTEc3V1N2VU1aYlU0YmprWkRCYjk4Y0xOMjZuYmt6bkNLTlpGZndQbTV2cXJvSXRkdWZVWHJFa25ZWGpCQXBkNUVJX3NvTHJzb1Q3VjU2cE5Ec3ZTd3B4RG9WZWUzTWpEbEJWeG5GTWdEbHdvX3dfaURNNDBQWg?oc=5",
         "published": "Thu, 31 Dec 2026 19:08:00 GMT",
         "category": "その他"
-      },
-      {
-        "source": "The Block",
-        "title_ja": "ヴィタリック・ブテリン、イーサリアムの量子耐性ウォレットへの移行計画を詳述",
-        "title_en": "'All done behind the scenes': Vitalik Buterin details Ethereum's planned switch to quantum-safe wallets",
-        "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNdjYzZDlLX0RyWFN4THZGOEJmUHJJcXhSQ1BCZHZNOVVLd3U1WC0za2pJT25Ha1JicmI2UkJYOE5VeU1ZRXJ2b0hUdDY2VVZZODVPQTNncnRUOXR6OWlWdzJPaE93LVlFQ0dNTmhJVE9mUjk0bE9Zc0I4dThmY3BQZVR5aXJkZVFqMjdaVEl3RVlsaTV2X2t0MkJ0RUE1TUU3bEJNN3ZfME1MTElZdkpBRmlRYlNFM3lpeEdLZi16c1AtRU42R1J5RTdwNUhoa3JHQ3pqNHZHRGhGT1FLVTVhbmJ5NzIyUHRWa3hhUzJn?oc=5",
-        "published": "Wed, 30 Dec 2026 22:00:42 GMT",
-        "category": "発言"
       }
     ],
     "XRP": [
       {
         "source": "Yahoo Finance",
-        "title_ja": "米国の新ステーブルコイン規制がXRPのリップル決済での役割を変える可能性",
+        "title_ja": "米国の新しいステーブルコイン規則がリップルの決済における役割を変える可能性か",
         "title_en": "Could New US Stablecoin Rules Change XRP’s Role in Ripple Payments?",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNR2xWRFg5WU54cl9yZ0V3R0lyYUpxVFFKam85NFNLLVQ5ZkQyVnlRc3F3RkJQRDMzUUNCQVZfalVWazdFN1dLS3EzcnllV3FCdGxuUnVOYVNrVU00RlN3U2s1RmlwT0Q0d0xrRThvYzZmZFNMMjZNcnI3U3hqd05lNlNldG80dmlUMkdXT2xrOUZ0d0ZYam81NUE5ZHpQZw?oc=5",
         "published": "Thu, 31 Dec 2026 18:16:58 GMT",
@@ -50,11 +42,11 @@
       },
       {
         "source": "Yahoo Finance",
-        "title_ja": "リップルの銀行ライセンス取得がXRPに連邦準備制度へのアクセスをもたらす可能性",
+        "title_ja": "リップルの銀行ライセンスがXRPに連邦準備制度へのアクセスをもたらす可能性か",
         "title_en": "Could Ripple’s Banking License Give XRP Access to the Federal Reserve?",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxON25YaGtnVWs5eWIzai1zV2RRX1BXeXBkWm9iVm12YXo0Ykx2Yy1OSVBDV0VMOUhLLUZVRFVmZWszTDZWenJnT2hjYnA0REtZNXViVmp5TTAtcFFxZW9jcENwOTAyOWhOYnZCZ1R1QTZJbmZlX3kxRGI3ckY2el9SM2w5SnNWaDA4YmhlMTNiaXp4VjR0ZEhSNFNoUkdEdw?oc=5",
         "published": "Thu, 31 Dec 2026 16:42:39 GMT",
-        "category": "承認"
+        "category": "規制"
       }
     ],
     "SOL": [],
