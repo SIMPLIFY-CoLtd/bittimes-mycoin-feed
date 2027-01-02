@@ -1,46 +1,28 @@
 {
-  "generated_at": "2027-01-01T23:26:57+00:00",
+  "generated_at": "2027-01-02T05:45:27+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
-        "source": "Yahoo Finance",
-        "title_ja": "ビットコイン2027年開始時に5万ドル下回る、ETFは年間記録的な72.9億ドルの流出",
-        "title_en": "Bitcoin Starts 2027 Below $50K as ETFs Post Record $7.29B Annual Outflows",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNM01VNzRza2tnMXh4Q2lCQlliaUlLUkN4SlFvb3FUeUdSUkhIRndMemxpQmNuWmhZbzdKUVdKVlgzSVJhbE5WNEc3Y19tSG9pd010MGNpeWV5NENob2JXYTJUTzJWT1lvbTJoNVpINzlqX2lua2lydHF2c293Wlo0eHB2ZkhPTXdsNHFaek5uU3NmRXFMYV9nOWxR?oc=5",
-        "published": "Fri, 01 Jan 2027 18:33:00 GMT",
-        "category": "その他"
+        "source": "CoinDesk",
+        "title_ja": "イランへの新たな攻撃を受けビットコインが4％下落",
+        "title_en": "イランへの新たな一連の攻撃を受け ビットコイン（BTC）が4％下落",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnV2LTBhWVItcXFIbk90LU1WOXlZa0Q0QnpRQWQyaXNYbFZSNzUyVzRFcmtaa2l6cENEVkZRSXIzQXpUMjZicHhxUTcteUZ6OWtnOUtVV2o0VUxCSXpnQXZsLW5DdGdpUlNDVlZxVktVN3J0ZlVvZGJoMUZUZnFGajhnenhiTU9XNE9nMEdfUVQ3ZlBrYVdOUWlxaXpXN2I1NFRaQWFXWWhsaW1Lc0JmNW9n?oc=5",
+        "published": "Sat, 02 Jan 2027 02:45:00 GMT",
+        "category": "マクロ"
       },
       {
-        "source": "Decrypt",
-        "title_ja": "サトシ時代のウォレットが起動し続ける、2026年に誰がビットコインを移動させたか",
-        "title_en": "Satoshi-Era Wallets Keep Waking Up. Here's Who Moved Their Bitcoin in 2026",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRENxdkpDUWRZTVF4UEZGSUtJb1RQM0IwV3Z1a2VVR3JjTmc4d1JhaWJ5VzZrZ1BNTjMzemc0aUVrYlBkOWFSUW1TLURqS20xcHVNRUhSc3pzQTMzeWZVeTNLTEIzeGxnVV9MTUdNcENKMTNUSHdFb2pkY0wxZ1g4V2YzVGY?oc=5",
-        "published": "Fri, 01 Jan 2027 18:01:03 GMT",
-        "category": "大口"
+        "source": "CoinDesk",
+        "title_ja": "ビットコイン価格ニュース：イランへの攻撃を受けBTCが4％下落",
+        "title_en": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5",
+        "published": "Sat, 02 Jan 2027 02:28:00 GMT",
+        "category": "マクロ"
       }
     ],
-    "ETH": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "イーサリアムは2026年に46%下落、クジラが下げた状況で買いに入る",
-        "title_en": "Ethereum Lost 46% in 2026. Whales Are Now Buying the Wreckage",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOVjh3eVhhMlc4X2pYdUpfbXVwbTZZczRuRktOVGpmeFA4ZVBya1JncS1SRzhnbmNMZmM5TG8xaWxwQlVHLVBjU2E2TVVOWXgwSEtZQXBmU19xd0ZUUXExMDdQZHpCYUUwWERqOU56XzZFV0hDc1duZk1nY1VwU3gtVkxzZ09YNDRLbmIyT1IxSGVwclh2Q0wwNQ?oc=5",
-        "published": "Fri, 01 Jan 2027 08:15:24 GMT",
-        "category": "大口"
-      }
-    ],
-    "XRP": [
-      {
-        "source": "Yahoo Finance",
-        "title_ja": "XRP 2027年予測：米国の暗号資産規制停滞でボックス相場へ",
-        "title_en": "XRP Forecast 2027: Back to the Sideways Consolidation as Crypto Regulation in the U.S. Stalls",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeGplZFllN1lVSWJHMjVNMUQ2WVpqU0EySUZJdkpqUWJxWEhVMEk4eUJiUmMtTU1UMk1XNEFHUERkQ0pCNUlJdllzNXRxV2JBOWFWS1hWLWdBX3lFbElUbXlBRWdOTHEyeHZrQUxzOERCMzdncXJDN00xNDZ0Qy16SkMwQTJvRUNoa3hadDZaREp2ODVsbHl6SU9tVDc?oc=5",
-        "published": "Fri, 01 Jan 2027 16:09:23 GMT",
-        "category": "規制"
-      }
-    ],
+    "ETH": [],
+    "XRP": [],
     "SOL": [],
     "ADA": [],
     "DOGE": [],
