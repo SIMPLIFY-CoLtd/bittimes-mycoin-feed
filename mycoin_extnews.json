@@ -1,23 +1,23 @@
 {
-  "generated_at": "2027-01-02T05:45:27+00:00",
+  "generated_at": "2027-01-02T13:25:40+00:00",
   "window_hours": 24,
   "note": "本日の主な材料（直近24h・価格材料の見出しのみ・AI要約なし・出典明記・リンクアウト・非因果）",
   "coins": {
     "BTC": [
       {
         "source": "CoinDesk",
-        "title_ja": "イランへの新たな攻撃を受けビットコインが4％下落",
-        "title_en": "イランへの新たな一連の攻撃を受け ビットコイン（BTC）が4％下落",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnV2LTBhWVItcXFIbk90LU1WOXlZa0Q0QnpRQWQyaXNYbFZSNzUyVzRFcmtaa2l6cENEVkZRSXIzQXpUMjZicHhxUTcteUZ6OWtnOUtVV2o0VUxCSXpnQXZsLW5DdGdpUlNDVlZxVktVN3J0ZlVvZGJoMUZUZnFGajhnenhiTU9XNE9nMEdfUVQ3ZlBrYVdOUWlxaXpXN2I1NFRaQWFXWWhsaW1Lc0JmNW9n?oc=5",
+        "title_ja": "ビットコイン価格ニュース：イランへの攻撃を受けBTCが4％下落",
+        "title_en": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
+        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5",
         "published": "Sat, 02 Jan 2027 02:45:00 GMT",
         "category": "マクロ"
       },
       {
         "source": "CoinDesk",
-        "title_ja": "ビットコイン価格ニュース：イランへの攻撃を受けBTCが4％下落",
-        "title_en": "Bitcoin price news: BTC falls 4% on fresh wave of attacks against Iran",
-        "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNS00yZnY2d1g2WE5UTVdsTWlhV3d2R0hyTnhnS0ZIbTZGLW5TODMxa2hTX1RJZzM2V0FFZWg0T1FXQ2tkV1ExVjR5QS1CZXliUG02U1JzbERNUjNzZEQ2WmFGWnFmTlRJMUJobnU0MjZ4VDhrdXh2b1NPT29rU3gzc1ZMNmFJSmFKdERXZ2h1S0tSTVhHcE5KTmt1RTh3b2tnN1lVUDdKM3FvRDdmM2c?oc=5",
-        "published": "Sat, 02 Jan 2027 02:28:00 GMT",
+        "title_ja": "イランへの新たな一連の攻撃を受けビットコイン（BTC）が4％下落",
+        "title_en": "イランへの新たな一連の攻撃を受け ビットコイン（BTC）が4％下落",
+        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMnV2LTBhWVItcXFIbk90LU1WOXlZa0Q0QnpRQWQyaXNYbFZSNzUyVzRFcmtaa2l6cENEVkZRSXIzQXpUMjZicHhxUTcteUZ6OWtnOUtVV2o0VUxCSXpnQXZsLW5DdGdpUlNDVlZxVktVN3J0ZlVvZGJoMUZUZnFGajhnenhiTU9XNE9nMEdfUVQ3ZlBrYVdOUWlxaXpXN2I1NFRaQWFXWWhsaW1Lc0JmNW9n?oc=5",
+        "published": "Sat, 02 Jan 2027 02:45:00 GMT",
         "category": "マクロ"
       }
     ],
